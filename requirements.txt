@@ -1,0 +1,10 @@
+# AI News Aggregator — Python Scraper Dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+playwright>=1.40.0
+groq>=0.4.0
+supabase>=2.0.0
+python-dotenv>=1.0.0
+newspaper3k>=0.2.8
+feedparser>=6.0.0

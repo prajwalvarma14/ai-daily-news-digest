@@ -1,0 +1,40 @@
+name: Daily AI News Digest
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (7:30 AM IST)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-digest:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml groq python-dotenv feedparser
+
+      - name: Run daily news digest
+        env:
+          YOUR_GROQ_API_KEY: ${{ secrets.YOUR_GROQ_API_KEY }}
+        run: python daily_digest.py
+
+      - name: Commit and push updated README
+        run: |
+          git config user.name "Prajwal Varma"
+          git config user.email "prajwalvarma14@gmail.com"
+          git add README.md archive/
+          git diff --staged --quiet || (git commit -m "Update daily news digest ($(date -u +%Y-%m-%d))" && git push)
