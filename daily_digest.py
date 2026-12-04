@@ -1,10 +1,12 @@
 """
 AI News Aggregator — Daily GitHub README Digest
-Scrapes a balanced mix of Indian & global RSS feeds, fetches full article
-text and verified thumbnails, analyzes with Groq, and writes a clean editorial README.md.
+Scans all English RSS feeds in config.py, enriches full article text and
+verified thumbnails, analyzes articles in batches with Groq, and renders
+a clean editorial README.md + dated archive.
 """
 
 import os
+import json
 import time
 import random
 import html
@@ -26,25 +28,9 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 IST = timezone(timedelta(hours=5, minutes=30))
-MAX_PER_SOURCE = int(os.getenv("DIGEST_PER_SOURCE", "2"))
-MAX_DIGEST_ARTICLES = int(os.getenv("DIGEST_MAX_ARTICLES", "14"))
-
-PREFERRED_SOURCES = [
-    "BBC News",
-    "NDTV",
-    "Hindustan Times",
-    "Times of India",
-    "The Hindu",
-    "The Indian Express",
-    "Gadgets 360",
-    "Livemint",
-    "The Economic Times",
-    "Moneycontrol",
-    "The Print",
-    "ESPNcricinfo",
-    "Firstpost",
-    "News18",
-]
+MAX_PER_SOURCE = int(os.getenv("DIGEST_PER_SOURCE", "4"))
+MAX_DIGEST_ARTICLES = int(os.getenv("DIGEST_MAX_ARTICLES", "45"))
+BATCH_SIZE = 8
 
 
 def extract_image_url(entry) -> str | None:
@@ -70,11 +56,10 @@ def enrich_full_article(article: dict, site_config: dict, headers: dict) -> dict
     body_selector = site_config.get("selectors", {}).get("body")
 
     try:
-        resp = requests.get(url, headers=headers, timeout=10, allow_redirects=True)
+        resp = requests.get(url, headers=headers, timeout=8, allow_redirects=True)
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, "lxml")
 
-        # Try site-specific body selector first, then semantic article/paragraph fallback
         paragraphs: list[str] = []
         if body_selector:
             container = soup.select_one(body_selector)
@@ -99,9 +84,8 @@ def enrich_full_article(article: dict, site_config: dict, headers: dict) -> dict
 
         full_text = " ".join(paragraphs).strip()
         if len(full_text) > len(article.get("content", "")):
-            article["content"] = full_text[:4500]
+            article["content"] = full_text[:3000]
 
-        # Fill missing thumbnail from OpenGraph / Twitter meta tags
         if not article.get("image_url"):
             og = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
             if og and og.get("content"):
@@ -114,20 +98,28 @@ def enrich_full_article(article: dict, site_config: dict, headers: dict) -> dict
 
 
 def is_image_accessible(url: str | None) -> bool:
-    """Verify that a thumbnail URL is publicly reachable and returns an image."""
+    """Verify that a thumbnail URL is publicly reachable and returns a real image."""
     if not url or not url.startswith(("http://", "https://")):
+        return False
+    lower = url.lower()
+    if any(ext in lower for ext in (".svg", ".ico", "1x1", "pixel", "placeholder")):
         return False
     try:
         resp = requests.get(
             url,
             headers={"User-Agent": "Mozilla/5.0"},
-            timeout=5,
+            timeout=4,
             stream=True,
             allow_redirects=True,
         )
         ctype = resp.headers.get("Content-Type", "").lower()
+        clen = resp.headers.get("Content-Length")
         resp.close()
-        return resp.status_code == 200 and ctype.startswith("image/")
+        if resp.status_code != 200 or not ctype.startswith("image/"):
+            return False
+        if clen and int(clen) < 2000:
+            return False
+        return True
     except Exception:
         return False
 
@@ -144,7 +136,7 @@ def fetch_rss_with_requests(site_config: dict, limit: int) -> list[dict]:
 
     for feed_url in site_config.get("rss_feeds", []):
         try:
-            resp = requests.get(feed_url, headers=headers, timeout=12)
+            resp = requests.get(feed_url, headers=headers, timeout=10)
             resp.raise_for_status()
             feed = feedparser.parse(resp.content)
 
@@ -185,19 +177,18 @@ def fetch_rss_with_requests(site_config: dict, limit: int) -> list[dict]:
 
 
 def collect_diverse_articles() -> list[dict]:
-    """Collect a balanced mix of articles across multiple sources and enrich full text."""
+    """Scan all English RSS sources in config.py and collect a balanced mix."""
     from config import SITE_CONFIGS, USER_AGENTS
 
-    by_name = {c["name"]: c for c in SITE_CONFIGS if c.get("rss_feeds")}
-    ordered_configs = [by_name[n] for n in PREFERRED_SOURCES if n in by_name]
-    for cfg in SITE_CONFIGS:
-        if cfg.get("rss_feeds") and cfg["name"] not in PREFERRED_SOURCES and cfg.get("language") == "en":
-            ordered_configs.append(cfg)
+    rss_configs = [
+        cfg for cfg in SITE_CONFIGS
+        if cfg.get("rss_feeds") and cfg.get("language", "en") == "en"
+    ]
 
     seen_urls: set[str] = set()
     buckets: list[list[dict]] = []
 
-    for site in ordered_configs:
+    for site in rss_configs:
         items = fetch_rss_with_requests(site, MAX_PER_SOURCE)
         unique_items = []
         for item in items:
@@ -206,8 +197,6 @@ def collect_diverse_articles() -> list[dict]:
                 unique_items.append(item)
         if unique_items:
             buckets.append(unique_items)
-        if len(buckets) >= 10:
-            break
 
     collected: list[dict] = []
     idx = 0
@@ -221,7 +210,6 @@ def collect_diverse_articles() -> list[dict]:
             break
         idx += 1
 
-    # Enrich each selected article with full page text & verified thumbnail
     headers = {"User-Agent": random.choice(USER_AGENTS)}
     for item in collected:
         site_cfg = item.pop("_site_config", {})
@@ -230,6 +218,69 @@ def collect_diverse_articles() -> list[dict]:
             item["image_url"] = None
 
     return collected
+
+
+def analyze_batch_with_groq(batch: list[dict]) -> list[dict]:
+    """Categorize, flag breaking news, and summarize a batch of articles in 1 Groq call."""
+    from ai_processor import client, MODEL
+    from config import VALID_CATEGORIES
+
+    items_payload = [
+        {
+            "id": i,
+            "source": a["source_name"],
+            "hint": a.get("category_hint", "general"),
+            "title": a["title"],
+            "text": (a.get("content") or a["title"])[:1000],
+        }
+        for i, a in enumerate(batch)
+    ]
+
+    prompt = (
+        "You are a news editor AI. For each article in the JSON list below, return:\n"
+        f"- category: one of {json.dumps(VALID_CATEGORIES)}\n"
+        "- is_breaking: boolean (true ONLY for major breaking events/crises/announcements)\n"
+        "- summary_50w: a crisp, factual 40-55 word summary in active voice (no emojis or hashtags)\n\n"
+        'Return ONLY a JSON object with key "results" containing a list of objects with keys '
+        '"id", "category", "is_breaking", "summary_50w".\n\n'
+        f"Articles:\n{json.dumps(items_payload, ensure_ascii=False)}"
+    )
+
+    for attempt in range(2):
+        try:
+            resp = client.chat.completions.create(
+                messages=[{"role": "user", "content": prompt}],
+                model=MODEL,
+                temperature=0.2,
+                max_tokens=2000,
+                response_format={"type": "json_object"},
+            )
+            data = json.loads(resp.choices[0].message.content)
+            by_id = {int(r["id"]): r for r in data.get("results", []) if "id" in r}
+
+            for i, article in enumerate(batch):
+                res = by_id.get(i, {})
+                cat = res.get("category", article.get("category_hint", "general"))
+                article["category"] = cat if cat in VALID_CATEGORIES else article.get("category_hint", "general")
+                article["is_breaking"] = bool(res.get("is_breaking", False))
+                summary = (res.get("summary_50w") or "").strip()
+                if not summary:
+                    words = (article.get("content") or article["title"]).split()[:45]
+                    summary = " ".join(words) + ("..." if len(words) >= 45 else "")
+                article["summary_50w"] = summary
+            return batch
+
+        except Exception as exc:
+            logger.warning(f"Groq batch attempt {attempt + 1} failed: {exc}")
+            time.sleep(3)
+
+    # Fallback if Groq fails after retry
+    for article in batch:
+        article["category"] = article.get("category_hint", "general")
+        article["is_breaking"] = False
+        words = (article.get("content") or article["title"]).split()[:45]
+        article["summary_50w"] = " ".join(words) + ("..." if len(words) >= 45 else "")
+    return batch
 
 
 def generate_executive_brief(articles: list[dict]) -> str:
@@ -241,7 +292,7 @@ def generate_executive_brief(articles: list[dict]) -> str:
 
     headline_lines = "\n".join(
         f"- [{a['source_name']}] {a['title']} ({a.get('category', 'general')})"
-        for a in articles
+        for a in articles[:25]
     )
     prompt = (
         "You are an editor writing a crisp daily news briefing.\n"
@@ -387,32 +438,20 @@ def main() -> None:
     if not os.getenv("YOUR_GROQ_API_KEY"):
         raise RuntimeError("Missing YOUR_GROQ_API_KEY environment variable.")
 
-    from ai_processor import process_article
-
     now_ist = datetime.now(IST)
     logger.info("Starting daily news digest run...")
 
-    raw_articles = collect_diverse_articles()
-    logger.info(f"Collected {len(raw_articles)} diverse articles.")
+    articles = collect_diverse_articles()
+    logger.info(f"Collected {len(articles)} articles across sources.")
 
-    processed: list[dict] = []
-    for idx, article in enumerate(raw_articles, start=1):
-        logger.info(
-            f"Processing [{idx}/{len(raw_articles)}] ({article['source_name']}, "
-            f"{len(article.get('content', ''))} chars): {article['title'][:55]}..."
-        )
-        ai_result = process_article(
-            headline=article.get("title", ""),
-            body=article.get("content", "") or article.get("title", ""),
-            category_hint=article.get("category_hint", "general"),
-            language=article.get("language", "en"),
-        )
-        article.update(ai_result)
-        processed.append(article)
-        time.sleep(1.5)
+    for start in range(0, len(articles), BATCH_SIZE):
+        batch = articles[start:start + BATCH_SIZE]
+        logger.info(f"Analyzing batch {start // BATCH_SIZE + 1} ({len(batch)} articles) with Groq...")
+        analyze_batch_with_groq(batch)
+        time.sleep(2)
 
-    brief = generate_executive_brief(processed)
-    markdown = build_markdown(processed, brief, now_ist)
+    brief = generate_executive_brief(articles)
+    markdown = build_markdown(articles, brief, now_ist)
 
     Path("README.md").write_text(markdown, encoding="utf-8")
 
