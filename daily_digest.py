@@ -1,8 +1,7 @@
 """
 AI News Aggregator — Daily GitHub README Digest
-Scrapes a balanced mix of Indian & global RSS feeds, analyzes them with Groq,
-and renders a clean, zero-emoji editorial README.md with a Mermaid topic chart,
-scraped article thumbnails, and collapsible category sections.
+Scrapes a balanced mix of Indian & global RSS feeds, fetches full article
+text and verified thumbnails, analyzes with Groq, and writes a clean editorial README.md.
 """
 
 import os
@@ -12,6 +11,7 @@ import html
 import logging
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from urllib.parse import urljoin
 import requests
 import feedparser
 from bs4 import BeautifulSoup
@@ -64,8 +64,76 @@ def extract_image_url(entry) -> str | None:
     return None
 
 
+def enrich_full_article(article: dict, site_config: dict, headers: dict) -> dict:
+    """Fetch the full article page to extract complete body text and og:image."""
+    url = article["source_url"]
+    body_selector = site_config.get("selectors", {}).get("body")
+
+    try:
+        resp = requests.get(url, headers=headers, timeout=10, allow_redirects=True)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "lxml")
+
+        # Try site-specific body selector first, then semantic article/paragraph fallback
+        paragraphs: list[str] = []
+        if body_selector:
+            container = soup.select_one(body_selector)
+            if container:
+                paragraphs = [
+                    p.get_text(" ", strip=True)
+                    for p in container.find_all("p")
+                    if len(p.get_text(strip=True)) > 30
+                ]
+                if not paragraphs:
+                    text = container.get_text(" ", strip=True)
+                    if len(text) > 100:
+                        paragraphs = [text]
+
+        if not paragraphs:
+            article_tag = soup.find("article") or soup
+            paragraphs = [
+                p.get_text(" ", strip=True)
+                for p in article_tag.find_all("p")
+                if len(p.get_text(strip=True)) > 40
+            ]
+
+        full_text = " ".join(paragraphs).strip()
+        if len(full_text) > len(article.get("content", "")):
+            article["content"] = full_text[:4500]
+
+        # Fill missing thumbnail from OpenGraph / Twitter meta tags
+        if not article.get("image_url"):
+            og = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "twitter:image"})
+            if og and og.get("content"):
+                article["image_url"] = urljoin(url, og["content"].strip())
+
+    except Exception as exc:
+        logger.debug(f"Full-article fetch skipped for {url}: {exc}")
+
+    return article
+
+
+def is_image_accessible(url: str | None) -> bool:
+    """Verify that a thumbnail URL is publicly reachable and returns an image."""
+    if not url or not url.startswith(("http://", "https://")):
+        return False
+    try:
+        resp = requests.get(
+            url,
+            headers={"User-Agent": "Mozilla/5.0"},
+            timeout=5,
+            stream=True,
+            allow_redirects=True,
+        )
+        ctype = resp.headers.get("Content-Type", "").lower()
+        resp.close()
+        return resp.status_code == 200 and ctype.startswith("image/")
+    except Exception:
+        return False
+
+
 def fetch_rss_with_requests(site_config: dict, limit: int) -> list[dict]:
-    """Fetch RSS feed via requests (with timeout & browser headers) and parse with feedparser."""
+    """Fetch RSS feed via requests and parse entries with feedparser."""
     from config import USER_AGENTS
 
     articles: list[dict] = []
@@ -106,6 +174,7 @@ def fetch_rss_with_requests(site_config: dict, limit: int) -> list[dict]:
                     "image_url": extract_image_url(entry),
                     "language": site_config.get("language", "en"),
                     "category_hint": site_config.get("category_hint", "general"),
+                    "_site_config": site_config,
                 })
 
             logger.info(f"[RSS] {site_config['name']}: fetched {len(articles)} items")
@@ -116,8 +185,8 @@ def fetch_rss_with_requests(site_config: dict, limit: int) -> list[dict]:
 
 
 def collect_diverse_articles() -> list[dict]:
-    """Collect a balanced mix of articles across multiple sources and categories."""
-    from config import SITE_CONFIGS
+    """Collect a balanced mix of articles across multiple sources and enrich full text."""
+    from config import SITE_CONFIGS, USER_AGENTS
 
     by_name = {c["name"]: c for c in SITE_CONFIGS if c.get("rss_feeds")}
     ordered_configs = [by_name[n] for n in PREFERRED_SOURCES if n in by_name]
@@ -151,6 +220,14 @@ def collect_diverse_articles() -> list[dict]:
         if not added_any:
             break
         idx += 1
+
+    # Enrich each selected article with full page text & verified thumbnail
+    headers = {"User-Agent": random.choice(USER_AGENTS)}
+    for item in collected:
+        site_cfg = item.pop("_site_config", {})
+        enrich_full_article(item, site_cfg, headers)
+        if not is_image_accessible(item.get("image_url")):
+            item["image_url"] = None
 
     return collected
 
@@ -188,7 +265,7 @@ def generate_executive_brief(articles: list[dict]) -> str:
 
 
 def render_story_card(article: dict) -> list[str]:
-    """Render a clean HTML media card for a single news story (supported natively by GitHub)."""
+    """Render a clean HTML media card for a single news story."""
     cat = html.escape(article.get("category", "general").replace("_", " ").upper())
     source = html.escape(article["source_name"])
     title = html.escape(article["title"])
@@ -197,12 +274,12 @@ def render_story_card(article: dict) -> list[str]:
     img = article.get("image_url")
     badge = " · <strong>BREAKING</strong>" if article.get("is_breaking") else ""
 
-    if img and img.startswith(("http://", "https://")):
+    if img:
         safe_img = html.escape(img)
         return [
             "<table>",
             "  <tr>",
-            f'    <td width="190" valign="top"><a href="{url}"><img src="{safe_img}" width="180" alt="{title}" /></a></td>',
+            f'    <td width="190" valign="top"><a href="{url}"><img src="{safe_img}" width="180" alt="" /></a></td>',
             '    <td valign="top">',
             f"      <sub>{cat} · {source}{badge}</sub><br />",
             f'      <strong><a href="{url}">{title}</a></strong>',
@@ -320,7 +397,10 @@ def main() -> None:
 
     processed: list[dict] = []
     for idx, article in enumerate(raw_articles, start=1):
-        logger.info(f"Processing [{idx}/{len(raw_articles)}] ({article['source_name']}): {article['title'][:55]}...")
+        logger.info(
+            f"Processing [{idx}/{len(raw_articles)}] ({article['source_name']}, "
+            f"{len(article.get('content', ''))} chars): {article['title'][:55]}..."
+        )
         ai_result = process_article(
             headline=article.get("title", ""),
             body=article.get("content", "") or article.get("title", ""),
