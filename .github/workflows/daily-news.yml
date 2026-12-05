@@ -2,8 +2,8 @@ name: Daily AI News Digest
 
 on:
   schedule:
-    # Runs daily at 02:00 UTC (7:30 AM IST)
-    - cron: '0 2 * * *'
+    # Runs daily at 02:23 UTC (7:53 AM IST) — off-peak minute avoids GitHub :00 cron drops
+    - cron: '23 2 * * *'
   workflow_dispatch:
 
 permissions:
