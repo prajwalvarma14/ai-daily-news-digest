@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 04, 2026 · 11:14 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 05, 2026 · 11:34 AM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** At Punjab Congress Office, Ex-MLA's Family Feud Leads To Fisticuffs
-> - **India.com:** Cash-strapped SpiceJet to pause scheduled operations for 6 days; Ops to resume on December 11
+> - **NDTV:** 3rd-Year IIT Madras BTech Student Found Dead At Campus
+> - **India.com:** Delimitation row: Rohini Acharya calls show-cause notices sent to RJD MPs a ‘sham’, saying Sanjay Yadav has control over Tejashwi
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (04 Dec 2026)
+    title Stories by Topic (05 Dec 2026)
     "Business" : 10
     "General" : 32
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/ex-punjab-mla-jeet-mohinder-singh-sidhu-turban-pulled-at-congress-office-in-chandigarh-as-family-row-turns-violent-12419179#publisher=newsstand">At Punjab Congress Office, Ex-MLA&#x27;s Family Feud Leads To Fisticuffs</a></strong>
-      <p>Jeet Mohinder Singh Sidhu is a prominent political figure from the Bathinda region and has represented Talwandi Sabo four times.</p>
+      <strong><a href="https://www.ndtv.com/india-news/3rd-year-iit-madras-btech-student-found-dead-at-campus-12420334#publisher=newsstand">3rd-Year IIT Madras BTech Student Found Dead At Campus</a></strong>
+      <p>According to IIT Madras, the student belongs to Tamil Nadu, and he was a bright and diligent student with a strong academic record.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/spicejet-to-pause-scheduled-operations-for-six-days-ops-to-resume-on-december-11-amid-cash-crunch-8550517/"><img src="https://static.india.com/wp-content/uploads/2026/07/SpiceJet.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delimitation-row-rohini-acharya-calls-show-cause-notices-sent-to-rjd-mps-a-sham-saying-sanjay-yadav-has-control-over-tejashwi-8550575/"><img src="https://static.india.com/wp-content/uploads/2025/11/rohini-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/spicejet-to-pause-scheduled-operations-for-six-days-ops-to-resume-on-december-11-amid-cash-crunch-8550517/">Cash-strapped SpiceJet to pause scheduled operations for 6 days; Ops to resume on December 11</a></strong>
-      <p>SpiceJet has decided to suspend its scheduled flight operations from December 5 to December 10, 2026. The airline said it had voluntarily approached the government seeking a brief window to realign its operations. However, the airline will continue to operate charter flights during this period....</p>
+      <strong><a href="https://www.india.com/news/india/delimitation-row-rohini-acharya-calls-show-cause-notices-sent-to-rjd-mps-a-sham-saying-sanjay-yadav-has-control-over-tejashwi-8550575/">Delimitation row: Rohini Acharya calls show-cause notices sent to RJD MPs a ‘sham’, saying Sanjay Yadav has control over Tejashwi</a></strong>
+      <p>Delimitation row: Rohini Acharya, daughter of Rashtriya Janata Dal (RJD) President Lalu Prasad Yadav, has made several serious allegations about her own party’s internal functioning and leadership. The controversy began when some RJD MPs voted in favor of the Women’s Reservation Bill related to delimitation...</p>
     </td>
   </tr>
 </table>
@@ -80,22 +80,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/services/education/inside-climate-degrees-indias-universities-are-gearing-up-for-a-green-economy/articleshow/136433495.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-208750,resizemode-75,msid-136433495/industry/services/education/inside-climate-degrees-indias-universities-are-gearing-up-for-a-green-economy.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/tech/startups/ettech-deals-digest-eloelo-astrobase-lead-november-startup-funding-down-29-on-year-to-559-million/articleshow/136460737.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-23696,resizemode-75,msid-136460737/tech/startups/ettech-deals-digest-eloelo-astrobase-lead-november-startup-funding-down-29-on-year-to-559-million.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/services/education/inside-climate-degrees-indias-universities-are-gearing-up-for-a-green-economy/articleshow/136433495.cms">Inside India&#x27;s classrooms for a green economy</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/tech/startups/ettech-deals-digest-eloelo-astrobase-lead-november-startup-funding-down-29-on-year-to-559-million/articleshow/136460737.cms">ETtech Deals Digest: Eloelo, Astrobase lead November startup funding, down 29% on-year to $559 million</a></strong>
+      <p>ETtech Deals Digest: Eloelo, Astrobase lead November startup funding, down 29% on-year to $559 million</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html"><img src="https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/PTI08-06-2025-000137A-0_1759491574933_175949159060_1796395281550_Fm4M_1796395281689_qreN_ecc8bf91-e843-469f-b771-3bcf4ed0a97b_D1lG.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/rats-clogged-drains-reused-oil-maharashtra-fda-suspends-licences-of-karan-johar-malaika-aroras-eateries-in-mum-11796448385106.html"><img src="https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Screenshot_2026-12-05_104857_1796448360119_1e5n_1796448377217_lVuo_e4d56bb0-62cf-4bff-838c-2bd29c7ebb06_fpRO.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/rbi-mpc-rate-hike-50-bps-monetary-policy-economic-growth-11796386762091.html">With room to act, RBI strikes hard at inflation</a></strong>
-      <p>Mumbai: Fresh evidence of resilient economic growth and spreading inflationary pressures nudged the Reserve Bank of India (RBI) to go harder on inflation on Friday. The central bank delivered a sharper-than-expected 50-basis-point (bps) repo rate hike, its biggest in over four years. This is its...</p>
+      <strong><a href="https://www.livemint.com/news/india/rats-clogged-drains-reused-oil-maharashtra-fda-suspends-licences-of-karan-johar-malaika-aroras-eateries-in-mum-11796448385106.html">Rats, clogged drains, reused oil: Maharashtra FDA suspends licences of Karan Johar &amp;amp; Malaika Arora&#x27;s eateries in Mumbai</a></strong>
+      <p>Maharashtra’s Food and Drug Administration (FDA) suspended the food business licences of five Mumbai eateries, including Colaba’s Neuma, associated with filmmaker Karan Johar, and Bandra West’s Scarlett House Cafe, associated with actor Malaika Arora, after inspections uncovered severe hygiene and food safety violations. According to...</p>
     </td>
   </tr>
 </table>
@@ -113,22 +113,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/company/corporate-trends/indias-top-50-brands-grow-10-to-cross-rs-12-67-lakh-crore-in-value-tcs-retains-no-1-spot/articleshow/136460019.cms"><img src="https://img.etimg.com/thumb/msid-136460039,width-1200,height-900,imgsize-144718,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-deadline-eci-faces-race-against-time-to-redraw-850-lok-sabha-seats-before-2029-polls/articleshow/136471775.cms"><img src="https://img.etimg.com/thumb/msid-136471821,width-1200,height-900,imgsize-281052,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/company/corporate-trends/indias-top-50-brands-grow-10-to-cross-rs-12-67-lakh-crore-in-value-tcs-retains-no-1-spot/articleshow/136460019.cms">India&#x27;s top 50 brands cross ₹12.67 lk cr in value</a></strong>
-      <p>India&#x27;s top 50 brands recorded a collective brand value of Rs. 12,67,499 crore (US$133.9 billion) in 2026, registering a year-on-year growth of 10% despite challenging economic conditions, according to Interbrand &#x27;s Best Indian Brands 2026 ranking released on Thursday. The total brand value increased from...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/politics-and-nation/delimitation-deadline-eci-faces-race-against-time-to-redraw-850-lok-sabha-seats-before-2029-polls/articleshow/136471775.cms">ECI faces race against time to redraw 850 LS seats</a></strong>
+      <p>New Delhi: With a clear political and electoral target in mind — the 2029 Lok Sabha elections — the latest delimitation exercise is staring at an uphill battle against time. The tight deadline effectively means that India could see its fastest or shortest-ever national delimitation...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html"><img src="https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/2-0-72231550-spicejet-OV-3C-0_1681405529521_1796396130976_wC6w_525d8ab9-38eb-4f1b-af13-7b08eac8ccfd_P8pi.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/delhi-aqi-today-air-quality-turns-hazardous-at-478-india-s-capital-among-the-most-polluted-cities-in-the-world-11796438631803.html"><img src="https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/AQI_5_Dec_1796439232630_Ua0j_1796439237543_CVgX_f54bc73f-4e8a-401d-9a9b-e735fc15827f_uOJk.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/spicejets-financial-woes-deepen-as-london-court-awards-lessor-over-100-million-11796385811726.html">SpiceJet’s financial woes deepen as London court awards lessor over $100 million</a></strong>
-      <p>SpiceJet&#x27;s troubles do not seem to get over. While the cash-strapped airline grapples with operational and funding constraints, its long-running battle over unpaid aircraft leases has now taken a costly turn, with a London court ordering it to pay more than $100 million. The UK...</p>
+      <strong><a href="https://www.livemint.com/news/india/delhi-aqi-today-air-quality-turns-hazardous-at-478-india-s-capital-among-the-most-polluted-cities-in-the-world-11796438631803.html">Delhi AQI today: Air quality turns hazardous at 478; India’s capital among the most-polluted cities in the world</a></strong>
+      <p>Delhi recorded an Air Quality Index (AQI) of 478 early on Saturday, December 5. AQI.in classified the reading as hazardous on its US scale. The dashboard’s update carried a timestamp of 7:21 AM local time. On the website’s scale, readings from 201 to 300 fall...</p>
     </td>
   </tr>
 </table>
@@ -146,10 +146,10 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejets-december-dj-vu-12-years-after-first-crisis-airline-suspends-flights-for-six-days/articleshow/136458561.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-92648,resizemode-75,msid-136458561/industry/transportation/airlines-/-aviation/spicejets-december-dj-vu-12-years-after-first-crisis-airline-suspends-flights-for-six-days.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-aims-to-unlock-250-cr-annual-gains-by-pooling-petrochem-marketing-ops/articleshow/136464417.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-24168,resizemode-75,msid-136464417/industry/energy/oil-gas/ongc-aims-to-unlock-250-cr-annual-gains-by-pooling-petrochem-marketing-ops.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejets-december-dj-vu-12-years-after-first-crisis-airline-suspends-flights-for-six-days/articleshow/136458561.cms">SpiceJet deja vu: Another &#x27;hand-holding&#x27; on the way?</a></strong>
+      <strong><a href="https://economictimes.indiatimes.com/industry/energy/oil-gas/ongc-aims-to-unlock-250-cr-annual-gains-by-pooling-petrochem-marketing-ops/articleshow/136464417.cms">ONGC eyes ₹250 cr boost by ending its own price war</a></strong>
       <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
@@ -157,11 +157,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/delhi-exempts-electric-trucks-from-entry-restrictions-for-10-years-check-eligibility-and-registration-deadline-11796393804749.html"><img src="https://www.livemint.com/lm-img/img/2026/12/04/1600x900/logo/electric_cargo_1796394095635_bkjf_1796394104335_65iB_01405253-5e67-4bb7-bb65-b806f73f40f6_nGpY.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-5-check-fuel-rates-in-different-cities-across-india-11796435864092.html"><img src="https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/Petro_1796439477762_zybj_1796439481501_6xJF_8c84c2fd-e85c-4f98-9688-26510f7c7124_4wlP.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/delhi-exempts-electric-trucks-from-entry-restrictions-for-10-years-check-eligibility-and-registration-deadline-11796393804749.html">Delhi exempts electric trucks from entry restrictions for 10 years: Check eligibility and registration deadline</a></strong>
-      <p>The Delhi government has granted a 10-year exemption from designated entry restrictions for certain electric trucks, allowing eligible vehicles to enter the national capital during hours when goods vehicles are otherwise prohibited. The exemption applies to pure electric trucks classified under Category N-2 that are...</p>
+      <strong><a href="https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-5-check-fuel-rates-in-different-cities-across-india-11796435864092.html">Petrol and diesel prices today, December 5: Check fuel rates in different cities across India</a></strong>
+      <p>Petrol prices held steady in most listed cities today, December 5. Chennai was the only city on the list where petrol became cheaper. Diesel prices remained steady across all 14 cities listed in Goodreturns’ price table. CNG prices rose by ₹ 2 per kg in...</p>
     </td>
   </tr>
 </table>
@@ -171,7 +171,7 @@ pie showData
     <td valign="top">
       <sub>BUSINESS · Moneycontrol</sub><br />
       <strong><a href="https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html">Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial</a></strong>
-      <p>Discover the secret world of unlisted shares — analyse India&#x27;s top pre-IPO companies and invest before they hit the markets Invest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks &amp; ETFs. Start from just ₹1. Top announcements of the day: DREO enters India with...</p>
+      <p>Discover the secret world of unlisted shares — analyse India&#x27;s top pre-IPO companies and invest before they hit the markets Invest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks &amp; ETFs. Start from just ₹1. Markets end higher amid volatility; RBI rate hike, rupee...</p>
     </td>
   </tr>
 </table>
@@ -185,19 +185,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/ex-punjab-mla-jeet-mohinder-singh-sidhu-turban-pulled-at-congress-office-in-chandigarh-as-family-row-turns-violent-12419179#publisher=newsstand">At Punjab Congress Office, Ex-MLA&#x27;s Family Feud Leads To Fisticuffs</a></strong>
-      <p>Jeet Mohinder Singh Sidhu is a prominent political figure from the Bathinda region and has represented Talwandi Sabo four times.</p>
+      <strong><a href="https://www.ndtv.com/india-news/3rd-year-iit-madras-btech-student-found-dead-at-campus-12420334#publisher=newsstand">3rd-Year IIT Madras BTech Student Found Dead At Campus</a></strong>
+      <p>According to IIT Madras, the student belongs to Tamil Nadu, and he was a bright and diligent student with a strong academic record.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/spicejet-to-pause-scheduled-operations-for-six-days-ops-to-resume-on-december-11-amid-cash-crunch-8550517/"><img src="https://static.india.com/wp-content/uploads/2026/07/SpiceJet.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delimitation-row-rohini-acharya-calls-show-cause-notices-sent-to-rjd-mps-a-sham-saying-sanjay-yadav-has-control-over-tejashwi-8550575/"><img src="https://static.india.com/wp-content/uploads/2025/11/rohini-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/spicejet-to-pause-scheduled-operations-for-six-days-ops-to-resume-on-december-11-amid-cash-crunch-8550517/">Cash-strapped SpiceJet to pause scheduled operations for 6 days; Ops to resume on December 11</a></strong>
-      <p>SpiceJet has decided to suspend its scheduled flight operations from December 5 to December 10, 2026. The airline said it had voluntarily approached the government seeking a brief window to realign its operations. However, the airline will continue to operate charter flights during this period....</p>
+      <strong><a href="https://www.india.com/news/india/delimitation-row-rohini-acharya-calls-show-cause-notices-sent-to-rjd-mps-a-sham-saying-sanjay-yadav-has-control-over-tejashwi-8550575/">Delimitation row: Rohini Acharya calls show-cause notices sent to RJD MPs a ‘sham’, saying Sanjay Yadav has control over Tejashwi</a></strong>
+      <p>Delimitation row: Rohini Acharya, daughter of Rashtriya Janata Dal (RJD) President Lalu Prasad Yadav, has made several serious allegations about her own party’s internal functioning and leadership. The controversy began when some RJD MPs voted in favor of the Women’s Reservation Bill related to delimitation...</p>
     </td>
   </tr>
 </table>
@@ -227,29 +227,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/india-may-get-polymer-plastic-currency-notes-from-next-financial-year-says-rbi-governor-sanjay-malhotra-101796402608103.html">India may get plastic currency notes from next financial year, says RBI Governor</a></strong>
-      <p>Karishma Ayaldasani is a Senior Content Producer at Hindustan Times, based in New Delhi, where she works with the digital team on fast-moving breaking stories from India and around the world. She enjoys covering national and global news, focusing on delivering updates quickly and clearly...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/iit-madras-student-found-dead-on-campus-probe-underway-101796449995412.html">IIT Madras student found dead on campus; probe underway</a></strong>
+      <p>A third-year B Tech student of IIT Madras , in the Department of Engineering Physics, was found dead at the institution in the wee hours of Saturday, police said. A preliminary probe is underway, and officials are at the spot, Kotturpuram police said. According to...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss">Man jailed for murdering woman, 24, in attack copying Dexter TV show</a></strong>
-      <p>Maria Saceanu was lured to a &quot;kill room&quot; inspired by the US TV show Dexter where she was murdered by Day A forensics student has been jailed for more than 25 years for murdering a woman in a &quot;kill room&quot; based on the TV series...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&amp;at_campaign=rss">Huang said &#x27;I do not recall&#x27; and &#x27;I don&#x27;t know&#x27; more than 250 times in closed-door testimony</a></strong>
+      <p>Nvidia boss Jensen Huang said &quot;I do not recall&quot; 138 times and &quot;I do not know&quot; 122 times in a closed-door hearing on Tuesday with two congressional committees. The chairmen of the committees, which released the hearing&#x27;s transcript and the tally on Friday, said in...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/karnataka/murder-at-wedding-case-transferred-to-cid-mla-moves-court-for-interim-bail/article71778000.ece"><img src="https://th-i.thgim.com/public/incoming/76rmu4/article71778448.ece/alternates/LANDSCAPE_1200/10258_4_12_2026_20_52_42_1_AURAD_MURDER_1.JPEG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/himachal-pradesh/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut/article71780083.ece"><img src="https://th-i.thgim.com/public/incoming/w6ffzo/article71780089.ece/alternates/LANDSCAPE_1200/20251005149L.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/karnataka/murder-at-wedding-case-transferred-to-cid-mla-moves-court-for-interim-bail/article71778000.ece">Murder at wedding: Case transferred to CID; MLA moves court for interim bail</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/himachal-pradesh/over-200-vehicles-stranded-near-atal-tunnel-guided-out-after-heavy-snow-several-roads-shut/article71780083.ece">Over 200 vehicles stranded near Atal Tunnel guided out after heavy snow; several roads shut</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -257,11 +257,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/global-rise-of-nationalism-gives-india-a-chance-to-shape-world-order-ram-madhav/articleshow/136460923.cms"><img src="https://static.toiimg.com/photo/msid-136461085,imgsize-92494.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/delimitation-effect-uttarakhand-faces-rs-191-crore-annual-burden-as-assembly-expands-by-50/articleshow/136472044.cms"><img src="https://static.toiimg.com/photo/msid-136472244,imgsize-48160.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/global-rise-of-nationalism-gives-india-a-chance-to-shape-world-order-ram-madhav/articleshow/136460923.cms">Global rise of nationalism gives India a chance to shape world order: Ram Madhav</a></strong>
-      <p>Ram Madhav emphasised the return of nationalism in global politics during his speech at Lokmanthan-2026. He noted the decline of the post-World War II liberal order and its institutions. Madhav discussed the rise of cultural nationalism and the need for India to assert its identity...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/delimitation-effect-uttarakhand-faces-rs-191-crore-annual-burden-as-assembly-expands-by-50/articleshow/136472044.cms">Delimitation effect: Uttarakhand faces Rs 191 crore annual burden as assembly expands by 50%</a></strong>
+      <p>Delimitation effect: Uttarakhand faces Rs 191 crore annual burden as assembly expands by 50%</p>
     </td>
   </tr>
 </table>
@@ -270,19 +270,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/spicejet-suspends-scheduled-flights-from-december-5-to-10-amid-financial-crisis-12418965#publisher=newsstand">SpiceJet Grounds All Flights From December 5 To 10 Amid Financial Crisis</a></strong>
-      <p>SpiceJet said it had approached the government seeking permission to temporarily halt its scheduled flights to allow itself time to realign its operations.</p>
+      <strong><a href="https://www.ndtv.com/opinion/how-america-is-using-trade-to-put-indias-economic-ambitions-on-trial-12420670#publisher=newsstand">Opinion: Opinion | How America Is Using Trade To Put India&#x27;s Economic Ambitions On Trial</a></strong>
+      <p>The US position seems to be that India must not prepare its economy for the future, must not have an industrial policy, and must not develop a degree of self-sufficiency in certain critical sectors.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/mamata-banerjee-threatens-legal-action-over-mps-cross-voting-reaffirms-solidarity-with-india-bloc-8550501/"><img src="https://static.india.com/wp-content/uploads/2026/09/Mamata-Banerjee.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/rats-worms-used-burnt-oil-malaika-arora-scarlett-house-karan-johars-neuma-cafes-among-5-mumbai-restaurants-hit-by-fda-lose-licences-shree-aakasa-family-restaurant-ganguly-hospitality-8550566/"><img src="https://static.india.com/wp-content/uploads/2026/12/karam-malaika.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/mamata-banerjee-threatens-legal-action-over-mps-cross-voting-reaffirms-solidarity-with-india-bloc-8550501/">Mamata Banerjee threatens legal action over MPs’ cross-voting, reaffirms solidarity with INDIA bloc</a></strong>
-      <p>Former West Bengal Chief Minister Mamata Banerjee didn’t hold back on Friday after several TMC MPs broke ranks to vote for the delimitation bill. The former West Bengal CM promised legal action against the rebel lawmakers, voiced her support for the INDIA bloc, and accused...</p>
+      <strong><a href="https://www.india.com/news/india/rats-worms-used-burnt-oil-malaika-arora-scarlett-house-karan-johars-neuma-cafes-among-5-mumbai-restaurants-hit-by-fda-lose-licences-shree-aakasa-family-restaurant-ganguly-hospitality-8550566/">Rats, worms, used burnt oil: Malaika Arora, Karan Johar’s cafes among 5 Mumbai restaurants hit by FDA, lose licences</a></strong>
+      <p>Restaurants associated with Bollywood actor Malaika Arora and filmmaker Karan Johar are among five Mumbai eateries whose food business licences have been suspended by Maharashtra’s Food and Drug Administration (FDA) following inspections that revealed serious hygiene violations. The action was taken after an inspection drive...</p>
     </td>
   </tr>
 </table>
@@ -312,29 +312,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/fssai-issues-notice-to-campa-bottling-plant-after-finding-expired-flavouring-at-karnataka-unit-101796401557354.html">FSSAI issues notice to Campa bottling plant after finding expired flavouring at Karnataka unit</a></strong>
-      <p>Food regulator FSSAI has issued a notice to Muthiah Beverage and Confectionery, which runs a bottling plant for Reliance Group&#x27;s &#x27;Campa&#x27; soft drink, after it found expired flavouring products at the company&#x27;s premises, sources said. The expired flavouring ingredients were found at a bottling plant...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/jharkhand-man-arrested-for-hunting-cooking-wildlife-for-social-media-after-maneka-gandhi-alerts-officials-101796448863312.html">Jharkhand man arrested for hunting, cooking wildlife for social media after Maneka Gandhi alerts officials</a></strong>
+      <p>A man was arrested in Jharkhand&#x27;s West Singhbhum district for allegedly hunting wild animals and birds and cooking their meat to shoot videos for social media, an official said on Saturday. Prakash Sidhu, a resident of Tumsai village in the Manoharpur block, was arrested on...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d193/live/952da440-efed-11f1-99b6-a35a62fa4264.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&amp;at_campaign=rss">&#x27;Dexter&#x27; killer binge-watched every episode one summer - months later he murdered a woman</a></strong>
-      <p>Chilling moment &#x27;Dexter&#x27; killer smirks as murder linked to TV show Warning: This article contains details of the crime scene readers may find distressing Smirking, Benjamin Day cannot contain his delight. He is almost laughing as he is asked by police if he is familiar...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss">Pilot rescued after US fighter jet downed in Strait of Hormuz</a></strong>
+      <p>Watch: Donald Trump says the F-16 pilot is in &quot;great shape&quot; An American F-16 fighter jet went down in the Strait of Hormuz on Friday and its pilot was rescued by a US drone boat. US President Donald Trump said the pilot &quot;is in great...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/with-kharif-arrivals-onion-prices-coming-down-says-government/article71778398.ece"><img src="https://th-i.thgim.com/public/incoming/ajvweo/article71778650.ece/alternates/LANDSCAPE_1200/80968_14_11_2026_16_18_26_1_IMG_3765.JPEG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/dmk-mla-vasantham-karthikeyan-arrested-over-threat-to-woman-official/article71780014.ece"><img src="https://th-i.thgim.com/public/incoming/l8nwap/article71780028.ece/alternates/LANDSCAPE_1200/PTI12_05_2026_000016B.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/with-kharif-arrivals-onion-prices-coming-down-says-government/article71778398.ece">With Kharif arrivals, onion prices coming down, says government</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/dmk-mla-vasantham-karthikeyan-arrested-over-threat-to-woman-official/article71780014.ece">DMK MLA Vasantham Karthikeyan arrested over threat to woman official</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -342,11 +342,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/no-leadership-change-no-confusion-bjp-chief-backs-yogi-for-up-polls-predicts-bigger-win/articleshow/136460566.cms"><img src="https://static.toiimg.com/photo/msid-136460659,imgsize-90768.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/3-ayes-and-a-storm-tejashwis-chair-under-threat-allies-show-rjd-exit-door-after-delimitation-vote/articleshow/136471720.cms"><img src="https://static.toiimg.com/photo/msid-136471826,imgsize-189016.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/no-leadership-change-no-confusion-bjp-chief-backs-yogi-for-up-polls-predicts-bigger-win/articleshow/136460566.cms">No leadership change, no confusion! BJP chief clears the air on UP polls 2027 face</a></strong>
-      <p>Nitin Nabin, the BJP&#x27;s national president, announced that the NDA is preparing to contest the 2027 Uttar Pradesh Assembly elections under the guidance of Prime Minister Narendra Modi and Chief Minister Yogi Adityanath. He aims to enhance performance from the 2022 elections and emphasized a...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/3-ayes-and-a-storm-tejashwis-chair-under-threat-allies-show-rjd-exit-door-after-delimitation-vote/articleshow/136471720.cms">3 &#x27;ayes&#x27; and a storm: Tejashwi&#x27;s chair under threat, allies show RJD exit door after delimitation vote</a></strong>
+      <p>3 &#x27;ayes&#x27; and a storm: Tejashwi&#x27;s chair under threat, allies show RJD exit door after delimitation vote</p>
     </td>
   </tr>
 </table>
@@ -355,19 +355,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/pm-modi-to-visit-canada-on-dec-11-12-first-bilateral-trip-since-2015-12419196#publisher=newsstand">PM Modi To Visit Canada On Dec 11-12, First Bilateral Trip Since 2015</a></strong>
-      <p>The two-day visit is expected to build on renewed diplomatic engagement between Ottawa and New Delhi, with discussions focusing on a proposed Comprehensive Economic Partnership Agreement (CEPA), defence, energy, artificial intelligence and people-to-people ties.</p>
+      <strong><a href="https://www.ndtv.com/india-news/anti-terror-agency-national-investigation-agency-nia-chargesheets-10-in-killing-of-6-naga-civilians-in-manipur-12420637#publisher=newsstand">Anti-Terror Agency Chargesheets 10 In Killing Of 6 Naga Civilians In Manipur</a></strong>
+      <p>The incident took place on May 13, when 18 Naga civilians travelling from Konsakhul village towards Leimakhong were intercepted by armed men at the entrance of Leilon Vaiphei village in Kangpokpi district.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/parliament-winter-session-centre-to-hold-brief-session-from-december-21-after-delimitation-bill-passage-8550492/"><img src="https://static.india.com/wp-content/uploads/2026/07/Parliament-3-2.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delimitation-bill-next-step-rajya-sabha-secretariat-writes-to-all-states-seeking-ratification-from-at-least-14-assemblies-8550563/"><img src="https://static.india.com/wp-content/uploads/2026/12/Parliament-1.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/parliament-winter-session-centre-to-hold-brief-session-from-december-21-after-delimitation-bill-passage-8550492/">Parliament Winter Session: Centre to hold brief session from December 21 after Delimitation Bill passage</a></strong>
-      <p>Parliament is gearing up for a short Winter Session from December 21 to 30. The schedule was announced just as both Houses were prorogued on Friday, officially closing the books on a Monsoon Session marked by the passage of key constitutional amendment bills on women’s...</p>
+      <strong><a href="https://www.india.com/news/india/delimitation-bill-next-step-rajya-sabha-secretariat-writes-to-all-states-seeking-ratification-from-at-least-14-assemblies-8550563/">Delimitation Bill next step: Rajya Sabha Secretariat writes to all states seeking ratification from at least 14 assemblies</a></strong>
+      <p>Delimitation Bill next step: After being passed by the Lok Sabha and the Legislative Assembly with a two-thirds majority, the Constitutional Amendment Bill, addressing delimitation and women’s reservation, now awaits state approval. For the Constitutional Amendment Bill to become law, approval from at least half...</p>
     </td>
   </tr>
 </table>
@@ -397,29 +397,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/pm-modi-to-visit-canada-on-december-11-12-first-bilateral-trip-since-2015-101796401444819.html">PM Modi to visit Canada on December 11-12; first bilateral trip since 2015</a></strong>
-      <p>Anirudh Bhattacharya is a Toronto-based commentator on North American issues, and an author. He has also worked as a journalist in New Delhi and New York spanning print, television and digital media. He tweets as @anirudhb.</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/25-foot-leopard-tail-hanging-from-terrace-of-delhi-travancore-palace-evokes-memories-of-mountains-101796448225954.html">25-foot leopard tail hanging from terrace of Delhi&#x27;s Travancore Palace evokes memories of mountains</a></strong>
+      <p>A 25-foot snow leopard tail drapes from the terrace of the Travancore Palace over the building’s white facade. The tail moves occasionally, coupled with the purring sound of a snow leopard. The purring is deliberate. It points to the animal’s lesser-known feature: it does not...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a2/live/0d5088d0-efca-11f1-99b6-a35a62fa4264.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe4e/live/7759fea0-c243-11f1-b2a8-994b2a5598cb.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss">Five killed in explosion at Russian nuclear centre, officials say</a></strong>
-      <p>Five people have been killed in an explosion at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said. They insisted there was no cause for concern after the incident on Thursday evening. The centre said &quot;powder charge&quot; had...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&amp;at_campaign=rss">Man jailed for murdering woman, 24, in attack copying Dexter TV show</a></strong>
+      <p>Maria Saceanu was lured to a &quot;kill room&quot; inspired by the US TV show Dexter where she was murdered by Day A forensics student has been jailed for more than 25 years for murdering a woman in a &quot;kill room&quot; based on the TV series...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/andhra-pradesh/experts-discuss-ways-to-shape-up-thermal-power-plants-as-clean-energy-hubs/article71777967.ece"><img src="https://www.thehindu.com/theme/images/og-image.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/telangana/most-blos-directing-deleted-voters-to-fill-form-6-survey-finds/article71778378.ece"><img src="https://th-i.thgim.com/public/incoming/kfmomt/article71778731.ece/alternates/LANDSCAPE_1200/SIR_-Telangana-GA6GKVCAN.3.jpg.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/andhra-pradesh/experts-discuss-ways-to-shape-up-thermal-power-plants-as-clean-energy-hubs/article71777967.ece">Experts discuss ways to shape up thermal power plants as clean energy hubs</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/telangana/most-blos-directing-deleted-voters-to-fill-form-6-survey-finds/article71778378.ece">Most BLOs directing deleted voters to fill Form 6, survey finds</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -427,11 +427,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/shah-pushes-four-pronged-border-security-sets-sights-on-drug-free-india-by-2029/articleshow/136460467.cms"><img src="https://static.toiimg.com/photo/msid-136460527,imgsize-67798.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/parliaments-winter-session-to-be-held-from-december-21-to-30/articleshow/136471283.cms"><img src="https://static.toiimg.com/photo/msid-136471328,imgsize-243424.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/shah-pushes-four-pronged-border-security-sets-sights-on-drug-free-india-by-2029/articleshow/136460467.cms">Shah pushes four-pronged border security, sets sights on drug-free India by 2029</a></strong>
-      <p>Amit Shah called for an enhanced security framework and anti-narcotics initiatives during the 61st DGPs and IGPs conference. He set a target to achieve a drug-free India by 2029 while addressing ongoing security challenges. The conference focused on integrating technology in policing and improving the...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/parliaments-winter-session-to-be-held-from-december-21-to-30/articleshow/136471283.cms">Parliament Winter Session to be held from December 21 to 30</a></strong>
+      <p>Parliament Winter Session to be held from December 21 to 30</p>
     </td>
   </tr>
 </table>
@@ -440,19 +440,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/colourful-madan-mitra-leaves-behind-an-unmatched-swagger-12418882#publisher=newsstand">Obituary: &#x27;Colourful&#x27; Madan Mitra Leaves Behind An Unmatched Swagger</a></strong>
-      <p>Madan Mitra wore his flamboyance proudly. In his own words, he was &quot;a colourful person&quot; who loved being the way he was.</p>
+      <strong><a href="https://www.ndtv.com/world-news/china-jikeng-tunnel-fire-22-killed-after-truck-catches-fire-in-tunnel-in-chinas-shenyang-haikou-expressway-12420078#publisher=newsstand">26 Dead After Truck Catches Fire In Tunnel In China, Trapping Many People</a></strong>
+      <p>The fire happened in a tunnel in the city of Ningde in Fujian province around midnight and produced heavy smoke, trapping 26 people at the scene, China&#x27;s official news agency Xinhua reported citing local authorities.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/up-tragedy-3-dead-including-10-year-old-girl-as-tractor-trolley-rams-2-motorcycles-in-baraich-8550491/"><img src="https://static.india.com/wp-content/uploads/2026/12/up-accident.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/sharad-pawars-ncp-sp-eyes-nda-entry-supriya-sule-may-join-modi-cabinet-jayant-patil-in-line-for-ministerial-berths-8550557/"><img src="https://static.india.com/wp-content/uploads/2026/12/supriya-sule.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/up-tragedy-3-dead-including-10-year-old-girl-as-tractor-trolley-rams-2-motorcycles-in-baraich-8550491/">UP tragedy: 3 dead, including 10-year-old girl as tractor-trolley rams 2 motorcycles in Baraich</a></strong>
-      <p>Bahraich: A tragic incident has surfaced from Uttar Pradesh, where three people, including a 10-year-old girl, lost their lives and three others sustained severe injuries after a speeding tractor-trolley hit two motorcycles in Baraich on Friday. The mishap was so intense that the three persons...</p>
+      <strong><a href="https://www.india.com/news/india/sharad-pawars-ncp-sp-eyes-nda-entry-supriya-sule-may-join-modi-cabinet-jayant-patil-in-line-for-ministerial-berths-8550557/">Sharad Pawar’s NCP (SP) eyes NDA entry? Supriya Sule may join Modi cabinet, Jayant Patil in line for ministerial berths</a></strong>
+      <p>The Sharad Pawar-led Nationalist Congress Party (NCP-SP) could be heading towards a major political shift after supporting the BJP-led government’s delimitation Bill in Parliament. The party’s decision has triggered speculation about a possible alliance with the National Democratic Alliance (NDA at the Centre and the...</p>
     </td>
   </tr>
 </table>
@@ -482,29 +482,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/train-splits-into-two-after-coupling-failure-in-ups-moradabad-passengers-stranded-for-90-minutes-101796394993449.html">Train splits into two after coupling failure in UP&#x27;s Moradabad, passengers stranded for 90 minutes</a></strong>
-      <p>The Saptkranti Superfast Express split into two parts, leaving around 12 coaches stranded on railway tracks after their coupling with the front portion of the train came undone while it was entering the railway yard at Moradabad station in Uttar Pradesh, officials said on Friday....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/despite-high-fares-vande-bharat-sleeper-trains-witness-strong-demand-101796449078629.html">Despite high fares, Vande Bharat Sleeper trains witness strong demand</a></strong>
+      <p>New Delhi, Despite fares being 60 to 95 per cent higher as compared to existing trains plying on the same routes, Vande Bharat Sleeper trains have witnessed a strong passenger demand, recording an occupancy rate of 112 per cent, railways said. &quot;Indian Railways&#x27; Vande Bharat...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&amp;at_campaign=rss">Watch: What we know about deadly accident at nuclear research centre in Sarov</a></strong>
-      <p>Five employees have been killed in an accident at a nuclear research centre in central Russia, local officials say. They say there was a &quot;self-detonation of a powder charge... at a production facility for conventional munitions&quot; in the town of Sarov on Thursday evening. The...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss">Ex-Trump adviser John Bolton jailed for mishandling classified material</a></strong>
+      <p>Bolton told the court he had &quot;deep regret&quot; for his actions and was &quot;sorry&quot; Former Trump-ally-turned-critic John Bolton has been sentenced to six months in prison for unlawfully retaining classified information. Bolton, 78, who served as national security adviser during President Donald Trump&#x27;s first term...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/andhra-pradesh/tiruchanur-temple-spruced-up-for-brahmotsavams/article71777991.ece"><img src="https://th-i.thgim.com/public/incoming/pjwd2l/article71778427.ece/alternates/LANDSCAPE_1200/9604_4_12_2026_20_42_27_4_WHATSAPPIMAGE2026_12_04AT201302.JPEG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/btech-student-ends-his-life-in-iit-madras/article71779987.ece"><img src="https://th-i.thgim.com/public/incoming/htk6w7/article71780065.ece/alternates/LANDSCAPE_1200/IMG_Indian_Institute_of__2_1_7PDET4M9.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/andhra-pradesh/tiruchanur-temple-spruced-up-for-brahmotsavams/article71777991.ece">Tiruchanur temple spruced up for Brahmotsavams</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/btech-student-ends-his-life-in-iit-madras/article71779987.ece">B.Tech student ends life in IIT Madras</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -512,11 +512,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms"><img src="https://static.toiimg.com/photo/msid-136459988,imgsize-115878.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/expanded-parliament-govt-picks-54-acre-land-for-additional-housing-for-mps-site-near-baba-kharak-singh-marg/articleshow/136469232.cms"><img src="https://static.toiimg.com/photo/msid-136469286,imgsize-1217973.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/building-new-partnership-for-new-era-canada-pm-carney-on-pm-modis-visit-on-december-11-12/articleshow/136459548.cms">&#x27;Building new partnership for new era&#x27;: Canada PM Carney on PM Modi&#x27;s visit on December 11-12</a></strong>
-      <p>Prime Minister Narendra Modi will embark on a visit to Canada on December 11-12 to engage with Prime Minister Mark Carney. Their agenda will revolve around boosting bilateral trade and exploring enhanced cooperation in artificial intelligence, defense, and energy sectors. Talks will also address a...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/expanded-parliament-govt-picks-54-acre-land-for-additional-housing-for-mps-site-near-baba-kharak-singh-marg/articleshow/136469232.cms">Expanded Parliament: Govt picks 54-acre land for additional housing for MPs; site near Baba Kharak Singh Marg</a></strong>
+      <p>Expanded Parliament: Govt picks 54-acre land for additional housing for MPs; site near Baba Kharak Singh Marg</p>
     </td>
   </tr>
 </table>
@@ -528,33 +528,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426000/426068.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/424000/424073.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565677.html?ex_cid=OTC-RSS">Smog nearly wipes out second day of Quaid-e-Azam Trophy Silver League final</a></strong>
-      <p>Only nine overs of play has been possible across two days due to Lahore&#x27;s toxic smog</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565712.html?ex_cid=OTC-RSS">India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs?</a></strong>
+      <p>The selectors perhaps feel that Vaibhav Sooryavanshi can no longer be kept out</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/424600/424694.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565713.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426100/426103.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565639.html?ex_cid=OTC-RSS">India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs</a></strong>
-      <p>KL Rahul has been handed the vice-captaincy of the ODI side from Shreyas Iyer</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565713.html?ex_cid=OTC-RSS">&#x27;A coach won&#x27;t take our catches&#x27;: Shanto rues fielding lapses</a></strong>
+      <p>The visitors have been woeful on this tour, extending their winless streak to 12 international matches</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565678.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/424100/424199.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565710.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426000/426084.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565678.html?ex_cid=OTC-RSS">Aliss Al Islam suspended for illegal bowling action</a></strong>
-      <p>Known more as a mystery spinner, Aliss has been reported for suspect action twice before this</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565710.html?ex_cid=OTC-RSS">McDonald: Bancroft&#x27;s relationship with Cummins won&#x27;t affect Test selection</a></strong>
+      <p>Australia head coach backs Cummins amid sandpaper fallout, keeps Bancroft door open</p>
     </td>
   </tr>
 </table>
@@ -564,5 +564,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (4) · **Times of India** (4) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-04.md`](archive/2026-12-04.md)
+- **Archive:** [`archive/2026-12-05.md`](archive/2026-12-05.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
