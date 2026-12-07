@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 06, 2026 · 04:03 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 07, 2026 · 05:15 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** No MLA From Sharad Pawar's Party At Opposition Meet Ahead Of Maharashtra Assembly Session
-> - **India.com:** Mathura on high alert after Kar Seva announcement; Security tightened at Janmasthan temple, railway station
+> - **NDTV:** Stock Market Highlights, Sensex Today: Sensex Closes 600 Points Higher Amid Weak Global Cues
+> - **India.com:** Constitution amendment bill: Resolution to ratify 132nd Amendment bill tabled in Maharashtra Assembly
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (06 Dec 2026)
+    title Stories by Topic (07 Dec 2026)
     "Business" : 10
     "General" : 32
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/no-mla-from-sharad-pawars-ncp-sp-at-opposition-meet-ahead-of-assembly-session-12424835#publisher=newsstand">No MLA From Sharad Pawar&#x27;s Party At Opposition Meet Ahead Of Maharashtra Assembly Session</a></strong>
-      <p>The absence of NCP(SP) MLAs came hours after party MLA Rohit Pawar complained that his party had not been invited to the customary opposition press conference</p>
+      <strong><a href="https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-7-december-us-iran-war-oil-prices-12427096#publisher=newsstand">Stock Market Highlights, Sensex Today: Sensex Closes 600 Points Higher Amid Weak Global Cues</a></strong>
+      <p>Stock Market, Sensex, Share Market, Nifty Highlights: Brent crude prices hold off around $91 after two-day fall; supply fears persist.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/mathura-kar-seva-krishna-janmasthan-railway-station-yogi-adityanath-up-police-rss-bajrang-dal-mohan-bhagwat-public-service-commission-8550802/"><img src="https://static.india.com/wp-content/uploads/2026/12/Mathura-Temple-and-Station-Security-Patrol.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/constitution-amendment-bill-resolution-to-ratify-132nd-amendment-bill-tabled-in-maharashtra-assembly-delimitation-womens-quota-8551140/"><img src="https://static.india.com/wp-content/uploads/2026/12/maharashtra-state-assembly.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/mathura-kar-seva-krishna-janmasthan-railway-station-yogi-adityanath-up-police-rss-bajrang-dal-mohan-bhagwat-public-service-commission-8550802/">Mathura on high alert after Kar Seva announcement; Security tightened at Janmasthan temple, railway station</a></strong>
-      <p>New Delhi: District Magistrate Chandra Prakash Singh and Senior Superintendent of Police (SSP) Shlok Kumar inspected the Shri Krishna Janmasthan Temple and reviewed the security arrangements. During the inspection, the police examined the security measures within the temple premises and surrounding areas, the deployment of...</p>
+      <strong><a href="https://www.india.com/news/india/constitution-amendment-bill-resolution-to-ratify-132nd-amendment-bill-tabled-in-maharashtra-assembly-delimitation-womens-quota-8551140/">Constitution amendment bill: Resolution to ratify 132nd Amendment bill tabled in Maharashtra Assembly</a></strong>
+      <p>Constitution Amendment Bill: The Maharashtra government on Monday tabled a resolution to ratify the Constitution (132nd Amendment) Bill, 2026, in the state Assembly, saying that it will strengthen democracy and ensure equal rights for women. Maharashtra Deputy Chief Minister Sunetra Pawar presented the resolution before...</p>
     </td>
   </tr>
 </table>
@@ -80,22 +80,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-222886,resizemode-75,msid-136492719/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/wealth/invest/gold-vs-nifty-vs-mutual-funds-which-investment-created-the-most-wealth-between-2010-and-2026/articleshow/136468614.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-350706,resizemode-75,msid-136468614/wealth/invest/gold-vs-nifty-vs-mutual-funds-which-investment-created-the-most-wealth-between-2010-and-2026.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/ai/ai-insights/et-ai-explainer-what-openai-and-anthropic-found-and-why-it-matters-for-internet-security/articleshow/136492719.cms">A crack in the internet armour rattles AI giants</a></strong>
-      <p>Listen to this article in summarized format</p>
+      <strong><a href="https://economictimes.indiatimes.com/wealth/invest/gold-vs-nifty-vs-mutual-funds-which-investment-created-the-most-wealth-between-2010-and-2026/articleshow/136468614.cms">ET Wealth | Gold, Nifty, MFs: Biggest wealth creator?</a></strong>
+      <p>Listen to this article in summarized format (Join our ETWealth WhatsApp channel for all the latest updates) (Catch all the Personal Finance News , Breaking News , Budget 2025 Events and Latest News Updates on The Economic Times .) Subscribe to ET Prime and read...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/ayushman-bharat-crosses-50-crore-cards-milestone-women-account-for-49-what-govt-data-reveal-11796549131971.html"><img src="https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/2-0-1353004401-Ayushman-Bharat2-0_1679991764092_1796549181629_M28z_753e6245-9338-42fc-9451-bd6b478d6e23_B9af.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/balochistans-copper-and-gold-reserves-how-the-reko-diq-attack-threatens-pakistan-s-mining-ambitions-11796639732438.html"><img src="https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/balochistan_mining_1796641748888_Rc5d_1796641757541_QFhx_ec4dce1e-101c-49a1-aab8-2652efedae68_M1NQ.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/ayushman-bharat-crosses-50-crore-cards-milestone-women-account-for-49-what-govt-data-reveal-11796549131971.html">Ayushman Bharat crosses 50 crore cards milestone, women account for 49%: What govt data reveal</a></strong>
-      <p>The Centre&#x27;s flagship health assurance scheme, Ayushman Bharat Pradhan Mantri Jan Arogya Yojana, crossed the milestone of 50 crore Ayushman cards, with over 14 crore hospital admissions worth more than ₹ 2.18 lakh crore authorised under it, the government said on Sunday. Nearly 49.4 per...</p>
+      <strong><a href="https://www.livemint.com/news/world/balochistans-copper-and-gold-reserves-how-the-reko-diq-attack-threatens-pakistan-s-mining-ambitions-11796639732438.html">Balochistan’s copper and gold reserves: How the Reko Diq attack threatens Pakistan’s mining ambitions</a></strong>
+      <p>Balochistan’s vast mineral wealth has come into focus following a December 4 attack by the Balochistan Liberation Front (BLF) on the Reko Diq copper-gold project, which reportedly left 9 people dead. The attack has renewed concerns over security risks facing Pakistan’s ambitious plans to attract...</p>
     </td>
   </tr>
 </table>
@@ -113,22 +113,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/india/odisha-hooch-tragedy-41-dead-500-arrested-illicit-liquor-worth-rs-5-35-cr-seized/articleshow/136497490.cms"><img src="https://img.etimg.com/thumb/msid-136497530,width-1200,height-900,imgsize-122106,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/wealth/legal/will/87-year-old-denied-pension-since-1991-employer-dda-says-his-files-are-not-traceable-but-retiree-says-all-papers-submitted-heres-how-he-wins-in-sc/articleshow/136447067.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-244614,resizemode-75,msid-136447067/wealth/legal/will/87-year-old-denied-pension-since-1991-employer-dda-says-his-files-are-not-traceable-but-retiree-says-all-papers-submitted-heres-how-he-wins-in-sc.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/india/odisha-hooch-tragedy-41-dead-500-arrested-illicit-liquor-worth-rs-5-35-cr-seized/articleshow/136497490.cms">Odisha arrests 500, seizes Rs 5.35 crore liquor</a></strong>
-      <p>At least 500 people have been arrested and illicit liquor worth Rs 5.35 crore seized in a government crackdown following the death of 41 people in a hooch tragedy in Balasore district , officials said on Sunday. The department launched a special drive on Thursday...</p>
+      <strong><a href="https://economictimes.indiatimes.com/wealth/legal/will/87-year-old-denied-pension-since-1991-employer-dda-says-his-files-are-not-traceable-but-retiree-says-all-papers-submitted-heres-how-he-wins-in-sc/articleshow/136447067.cms">87-year-old denied pension since 1991: Wins in SC</a></strong>
+      <p>Listen to this article in summarized format (Join our ETWealth WhatsApp channel for all the latest updates) (Catch all the Personal Finance News , Breaking News , Budget 2025 Events and Latest News Updates on The Economic Times .) Subscribe to ET Prime and read...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/laid-off-from-28-lpa-job-bengaluru-techie-lands-35-lpa-offer-in-45-days-without-a-single-cold-email-here-s-how-11796547331610.html"><img src="https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/pexels-photo-12885861_1796548713520_yS9f_1796548758252_NOxJ_c885628e-719c-4daf-9b5a-629dec56f5df_96yo.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/us-may-take-longer-to-process-h-1b-green-card-applications-even-after-extra-fees-what-is-changing-check-details-11796636416221.html"><img src="https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/AI_1796641847045_lw2G_1796641847213_mL4P_650f84e7-6442-4f72-ae99-c8ae1303f018_2eWv.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/trends/laid-off-from-28-lpa-job-bengaluru-techie-lands-35-lpa-offer-in-45-days-without-a-single-cold-email-here-s-how-11796547331610.html">Laid off from  ₹28 LPA job, Bengaluru techie lands  ₹35 LPA offer in 45 days without a single cold email—here’s how</a></strong>
-      <p>Losing a ₹ 28 lakh per annum (LPA) Product Manager job in Bengaluru would send most professionals scrambling to fire off hundreds of resumes and cold emails. But this Bengaluru techie did the exact opposite and still walked away with a ₹ 35 LPA offer...</p>
+      <strong><a href="https://www.livemint.com/news/world/us-may-take-longer-to-process-h-1b-green-card-applications-even-after-extra-fees-what-is-changing-check-details-11796636416221.html">US may take longer to process H-1B, green card applications even after extra fees: What is changing? Check details</a></strong>
+      <p>Foreign professionals and international students hoping to secure quicker decisions on their US immigration applications may have to contend with longer processing periods despite paying extra for expedited services. The White House has approved a proposal to alter the processing deadlines under the premium processing...</p>
     </td>
   </tr>
 </table>
@@ -146,22 +146,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/anand-mahindra-kota-india-s-first-traffic-light-free-city-is-rajasthan-s-underrated-travel-gem-why-he-wants-tourists-to-look-beyond-jaipur-udaipur-jaisalmer/articleshow/136496987.cms"><img src="https://img.etimg.com/thumb/msid-136497146,width-1200,height-900,imgsize-1373544,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/wealth/legal/will/father-in-law-to-bear-rs-35000-house-rent-expenses-of-sons-wife-to-make-her-move-out-of-her-matrimonial-home-know-why-delhi-hc-ordered-this/articleshow/136525216.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-275882,resizemode-75,msid-136525216/wealth/legal/will/father-in-law-to-bear-rs-35000-house-rent-expenses-of-sons-wife-to-make-her-move-out-of-her-matrimonial-home-know-why-delhi-hc-ordered-this.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/anand-mahindra-kota-india-s-first-traffic-light-free-city-is-rajasthan-s-underrated-travel-gem-why-he-wants-tourists-to-look-beyond-jaipur-udaipur-jaisalmer/articleshow/136496987.cms">Anand Mahindra adds Kota to travel wishlist</a></strong>
-      <p>Kota may be famous across India for its coaching institutes and competitive exam preparation, but industrialist Anand Mahindra wants travellers to discover another side of the Rajasthan city. From boat safaris on the Chambal River to tiger reserves, limestone gorges and historic forts, he believes...</p>
+      <strong><a href="https://economictimes.indiatimes.com/wealth/legal/will/father-in-law-to-bear-rs-35000-house-rent-expenses-of-sons-wife-to-make-her-move-out-of-her-matrimonial-home-know-why-delhi-hc-ordered-this/articleshow/136525216.cms">Father-in-law to pay Rs 35k rent for son’s wife</a></strong>
+      <p>Listen to this article in summarized format (Join our ETWealth WhatsApp channel for all the latest updates) (Catch all the Personal Finance News , Breaking News , Budget 2025 Events and Latest News Updates on The Economic Times .) Subscribe to ET Prime and read...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/why-has-us-launched-audit-of-h-1b-visa-perm-programmes-what-indian-job-seekers-green-card-aspirants-should-know-11796546853067.html"><img src="https://www.livemint.com/lm-img/img/2026/12/06/1600x900/logo/im-89970892_1758852322750_1796546870386_RTpz_f2ad962d-4675-4515-b2ab-faf06b0a490c_SVyb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/delhi-high-court-directs-removal-of-unauthorised-temple-from-school-plot-says-no-greater-service-than-education-11796635572247.html"><img src="https://www.livemint.com/lm-img/img/2026/12/07/1600x900/logo/ANI-20250912068-0_1764667122328_1764667145899_1796636028687_TqnM_37eb4cad-5ad2-4bdc-9359-53cc772449e0_jn8F.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/world/why-has-us-launched-audit-of-h-1b-visa-perm-programmes-what-indian-job-seekers-green-card-aspirants-should-know-11796546853067.html">Why has US launched audit of H-1B visa, PERM programmes? What Indian job seekers, green-card aspirants should know</a></strong>
-      <p>The United States (US) launched an “aggressive foreign labor visa fraud audit” of H-1B visa and permanent labour certification (PERM) programmes. The audit was announced on Friday, (December 4) by the Office of the Inspector General under the Department of Labour as part of the...</p>
+      <strong><a href="https://www.livemint.com/news/india/delhi-high-court-directs-removal-of-unauthorised-temple-from-school-plot-says-no-greater-service-than-education-11796635572247.html">Delhi High Court directs removal of unauthorised temple from school plot; says no greater service than education</a></strong>
+      <p>The Delhi High Court has directed the removal of an unauthorised temple constructed on land belonging to the Delhi Development Authority (DDA) that was originally reserved for a nursery school. Rejecting a plea seeking regularisation of the religious structure, the court observed that providing education...</p>
     </td>
   </tr>
 </table>
@@ -185,19 +185,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/no-mla-from-sharad-pawars-ncp-sp-at-opposition-meet-ahead-of-assembly-session-12424835#publisher=newsstand">No MLA From Sharad Pawar&#x27;s Party At Opposition Meet Ahead Of Maharashtra Assembly Session</a></strong>
-      <p>The absence of NCP(SP) MLAs came hours after party MLA Rohit Pawar complained that his party had not been invited to the customary opposition press conference</p>
+      <strong><a href="https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-7-december-us-iran-war-oil-prices-12427096#publisher=newsstand">Stock Market Highlights, Sensex Today: Sensex Closes 600 Points Higher Amid Weak Global Cues</a></strong>
+      <p>Stock Market, Sensex, Share Market, Nifty Highlights: Brent crude prices hold off around $91 after two-day fall; supply fears persist.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/mathura-kar-seva-krishna-janmasthan-railway-station-yogi-adityanath-up-police-rss-bajrang-dal-mohan-bhagwat-public-service-commission-8550802/"><img src="https://static.india.com/wp-content/uploads/2026/12/Mathura-Temple-and-Station-Security-Patrol.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/constitution-amendment-bill-resolution-to-ratify-132nd-amendment-bill-tabled-in-maharashtra-assembly-delimitation-womens-quota-8551140/"><img src="https://static.india.com/wp-content/uploads/2026/12/maharashtra-state-assembly.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/mathura-kar-seva-krishna-janmasthan-railway-station-yogi-adityanath-up-police-rss-bajrang-dal-mohan-bhagwat-public-service-commission-8550802/">Mathura on high alert after Kar Seva announcement; Security tightened at Janmasthan temple, railway station</a></strong>
-      <p>New Delhi: District Magistrate Chandra Prakash Singh and Senior Superintendent of Police (SSP) Shlok Kumar inspected the Shri Krishna Janmasthan Temple and reviewed the security arrangements. During the inspection, the police examined the security measures within the temple premises and surrounding areas, the deployment of...</p>
+      <strong><a href="https://www.india.com/news/india/constitution-amendment-bill-resolution-to-ratify-132nd-amendment-bill-tabled-in-maharashtra-assembly-delimitation-womens-quota-8551140/">Constitution amendment bill: Resolution to ratify 132nd Amendment bill tabled in Maharashtra Assembly</a></strong>
+      <p>Constitution Amendment Bill: The Maharashtra government on Monday tabled a resolution to ratify the Constitution (132nd Amendment) Bill, 2026, in the state Assembly, saying that it will strengthen democracy and ensure equal rights for women. Maharashtra Deputy Chief Minister Sunetra Pawar presented the resolution before...</p>
     </td>
   </tr>
 </table>
@@ -227,29 +227,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/maharashtra-cm-devendra-fadnavis-bjp-leader-nishikant-dubey-visit-sharad-pawar-at-mumbai-hospital-video-101796550599689.html">Maharashtra CM Devendra Fadnavis, BJP leader Nishikant Dubey visit Sharad Pawar at Mumbai hospital</a></strong>
-      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/poor-food-complaints-prompt-railways-to-rope-in-top-brands-for-catering-on-39-vande-bharat-trains-101796640461254.html">Poor food complaints prompt Railways to rope in top brands for catering on 39 Vande Bharat trains</a></strong>
+      <p>The Railway Ministry has decided to rope in highly reputed companies, including hoteliers and flight caterers, to serve food to passengers on 39 Vande Bharat trains under a compulsory meal-charge facility on a trial basis for two years. Officials said continuous complaints about the poor...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da4f/live/ffc6d670-f207-11f1-99b6-a35a62fa4264.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&amp;at_campaign=rss">US military executes Fort Hood attacker by firing squad</a></strong>
-      <p>BBC speaks to journalist who witnessed Fort Hood execution by firing squad A US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in Texas in 2009. Hasan, a former army psychiatrist who...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&amp;at_campaign=rss">Hospitals given two years to eradicate corridor care</a></strong>
+      <p>Hospitals in England have been given two years to eradicate so-called corridor care by the health secretary. The move by Yvette Cooper accelerates a commitment made by her predecessor Wes Streeting, who had promised to achieve the goal by mid-2029. Yvette Cooper said the practice...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece"><img src="https://th-i.thgim.com/public/incoming/3fequ5/article71783482.ece/alternates/LANDSCAPE_1200/10258_21_5_2023_19_18_10_1_PRABHU_CHAVAN_1.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/why-is-vijay-silent-on-pm-modis-stand-on-thirupparankundram-asks-stalin/article71786040.ece"><img src="https://th-i.thgim.com/public/incoming/u152g9/article71786744.ece/alternates/LANDSCAPE_1200/2085_4_11_2026_21_17_6_5_DSC_0764.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece">Pune police launch search for Karnataka BJP MLA Prabhu Chavan in Bidar murder case</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/why-is-vijay-silent-on-pm-modis-stand-on-thirupparankundram-asks-stalin/article71786040.ece">Why is CM Vijay silent on PM Modi’s stand on Thirupparankundram, asks DMK chief Stalin</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -257,11 +257,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/hindu-shaurya-diwas-bjp-leaders-mark-babri-demolition-anniversary-raise-kashi-mathura/articleshow/136497746.cms"><img src="https://static.toiimg.com/photo/msid-136497831,imgsize-191506.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/air-india-express-2018-incident-dgca-refuses-to-share-flight-data-cites-confidentiality-pact-with-us/articleshow/136525584.cms"><img src="https://static.toiimg.com/photo/msid-136527412,imgsize-59450.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/hindu-shaurya-diwas-bjp-leaders-mark-babri-demolition-anniversary-raise-kashi-mathura/articleshow/136497746.cms">&#x27;Hindu Shaurya Diwas&#x27;: BJP leaders mark Babri demolition anniversary, raise Kashi-Mathura</a></strong>
-      <p>&#x27;Hindu Shaurya Diwas&#x27;: BJP leaders mark Babri demolition anniversary, raise Kashi-Mathura</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/air-india-express-2018-incident-dgca-refuses-to-share-flight-data-cites-confidentiality-pact-with-us/articleshow/136525584.cms">Air India Express 2018 incident: DGCA refuses to share flight data, cites confidentiality pact with US</a></strong>
+      <p>Air India Express 2018 incident: DGCA refuses to share flight data, cites confidentiality pact with US</p>
     </td>
   </tr>
 </table>
@@ -270,19 +270,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/congress-big-win-in-ladakh-hill-development-council-polls-bjps-jamyang-namgyal-loses-12424762#publisher=newsstand">In Setback To BJP, Congress Wins Big In Ladakh&#x27;s 1st Council Polls</a></strong>
-      <p>The performance of Independent candidates, especially in Kargil and Nubra, also highlights the fragmented nature of the electoral contest in certain pockets.</p>
+      <strong><a href="https://www.ndtv.com/india-news/homegrown-1-000-km-kal-strike-drone-tested-in-rajasthan-amid-export-talks-12428789#publisher=newsstand">Homegrown 1,000-Km KAL Strike Drone Tested In Rajasthan Amid Export Talks</a></strong>
+      <p>Combined with competitive pricing, the homegrown weapon platform has drawn overseas buyers such as Oman, with talks underway with other Gulf nations as well</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/cold-wave-imd-weather-department-snowfall-rain-delhi-jammu-kashmir-punjab-rajasthan-haryana-8550792/"><img src="https://static.india.com/wp-content/uploads/2026/12/Cold-Wave-main.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/imran-khan-submits-apology-over-sir-protest-bombay-hc-extends-protection-let-his-42-years-become-43-8551120/"><img src="https://static.india.com/wp-content/uploads/2026/10/Dhurandhar-2-Review-2026-10-27T163215.844.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/cold-wave-imd-weather-department-snowfall-rain-delhi-jammu-kashmir-punjab-rajasthan-haryana-8550792/">Cold wave set to intensify across North India as Western Disturbances bring snow and rain</a></strong>
-      <p>New Delhi : Two consecutive western disturbances are set to intensify rain and snowfall across the hilly states, according to the weather department. It is important to note that their impact will also be felt in the plains, with light rain likely at isolated places...</p>
+      <strong><a href="https://www.india.com/news/india/imran-khan-submits-apology-over-sir-protest-bombay-hc-extends-protection-let-his-42-years-become-43-8551120/">‘Let 42 years become 43’: Bombay HC extends Imran Khan’s protection after actor apologises over SIR protest</a></strong>
+      <p>The Bombay High Court on Monday extended interim protection to actor Imran Khan against the ‘Leave India’ notice issued by the Foreigners Regional Registration Office (FRRO). The development came after the actor submitted an apology to the court over his alleged participation in a protest...</p>
     </td>
   </tr>
 </table>
@@ -312,29 +312,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/pm-modi-s-tirupparankundram-visit-on-babri-masjid-demolition-anniversary-draws-criticism-101796550461991.html">PM Modi’s Tirupparankundram visit on Babri Masjid demolition anniversary draws criticism</a></strong>
-      <p>Tamil Nadu Congress Committee, the Left parties, and a few political outfits in the state on Sunday questioned the timing of Prime Minister Narendra Modi’s visit to the Arulmigu Subramanya Swamy Temple in Tirupparankundram near Madurai, noting that it coincides with the December 6 anniversary...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/bombay-hc-to-hear-actor-imran-khan-plea-against-leave-india-notice-on-jan-4-lawyer-files-apology-101796639793857.html">Actor Imran Khan apologises to Bombay HC over SIR protest, gets relief till Jan 4 from ‘Leave India’ notice</a></strong>
+      <p>The Bombay high court on Monday continued its interim protection to actor Imran Khan against the ‘Leave India’ notice issued by the Foreigners Regional Registration Office (FRRO), even as Khan submitted an apology before the court for his alleged participation in a protest against the...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f86/live/ee710250-f14f-11f1-9413-83d9eae685ec.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&amp;at_campaign=rss">Criticism grows of BBC licence fee idea as decision due within weeks</a></strong>
-      <p>Why is the US concerned about the TV licence fee? Criticism is growing of a proposal to force people who use streaming services to pay the BBC licence fee, ahead of an imminent decision by ministers. There has been speculation in recent days that viewers...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss">Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</a></strong>
+      <p>Opposition leader Gadi Eisenkot says he is ready to form the next Israeli government, putting him a step closer to replacing Benjamin Netanyahu as prime minister. The former military chief said he had no choice but to form an &quot;emergency government&quot; before continuing negotiating with...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/entertainment/movies/om-operation-mole-movie-review-dhanush-mammootty-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723539.ece"><img src="https://th-i.thgim.com/public/entertainment/movies/b475dd/article71723694.ece/alternates/LANDSCAPE_1200/om%20movie%20review.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/telangana/telangana-unveils-green-data-centre-policy-with-incentives-ranging-from-050-paise-to-1-per-unit/article71786789.ece"><img src="https://th-i.thgim.com/public/news/cities/Hyderabad/riivm8/article71786823.ece/alternates/LANDSCAPE_1200/Telangana%20Data%20Policy.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/entertainment/movies/om-operation-mole-movie-review-dhanush-mammootty-sai-pallavi-rajkumar-periasamy-sai-abhyankkar/article71723539.ece">‘O.M’ movie review: Dhanush, Sai Pallavi score in an otherwise bloated, convenient action thriller</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/telangana/telangana-unveils-green-data-centre-policy-with-incentives-ranging-from-050-paise-to-1-per-unit/article71786789.ece">Telangana unveils Green Data Centres Policy 2027-31 with incentives ranging from ₹0.50 paise to ₹1 per unit</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -342,11 +342,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/papa-is-back-congresss-manish-tewari-hits-back-at-bjps-lapata-sansad-ki-talash/articleshow/136497649.cms"><img src="https://static.toiimg.com/photo/msid-136497727,imgsize-84440.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/rahul-priyanka-gandhi-offer-prayers-at-mata-kheer-bhawani-temple-in-jks-ganderbal/articleshow/136526437.cms"><img src="https://static.toiimg.com/photo/msid-136526435,imgsize-29504.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/papa-is-back-congresss-manish-tewari-hits-back-at-bjps-lapata-sansad-ki-talash/articleshow/136497649.cms">&#x27;Papa is back&#x27;: Congress&#x27;s Manish Tewari hits back at BJP&#x27;s &#x27;lapata sansad ki talash&#x27;</a></strong>
-      <p>&#x27;Papa is back&#x27;: Congress&#x27;s Manish Tewari hits back at BJP&#x27;s &#x27;lapata sansad ki talash&#x27;</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/rahul-priyanka-gandhi-offer-prayers-at-mata-kheer-bhawani-temple-in-jks-ganderbal/articleshow/136526437.cms">Rahul, Priyanka Gandhi offer prayers at Mata Kheer Bhawani temple in J&amp;amp;K&#x27;s Ganderbal</a></strong>
+      <p>Rahul, Priyanka Gandhi offer prayers at Mata Kheer Bhawani temple in J&amp;amp;K&#x27;s Ganderbal</p>
     </td>
   </tr>
 </table>
@@ -355,19 +355,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/tamil-nadu-news/dmk-expels-former-minister-mano-thangaraj-over-delimitation-bill-criticism-12424813#publisher=newsstand">DMK Expels Former Minister Mano Thangaraj Over Delimitation Bill Criticism</a></strong>
-      <p>Mano Thangaraj had repeatedly questioned the party leadership&#x27;s change of stand, arguing that delimitation should not be based on population.</p>
+      <strong><a href="https://www.ndtv.com/business-news/personal-finance-not-fixed-deposits-or-mutual-funds-corporate-bonds-best-asset-for-2-3-year-investment-bet-12427130#publisher=newsstand">Not Fixed Deposits Or Mutual Funds, This Is The Best Asset For 2-3 Year Bet</a></strong>
+      <p>With a defined maturity period, bonds can be an option for people who want to invest for a specific financial goal without taking direct exposure to the stock market.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/uttar-pradesh-up-assembly-elections-2027-bjp-chief-nitin-nabin-yogi-adityanath-keshav-prasad-maurya-and-brajesh-pathak-pankaj-chaudhary-samajwadi-party-congress-aimim-amit-shah-pm-modi-8550795/"><img src="https://static.india.com/wp-content/uploads/2026/12/UP-YOGI.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/educational-qualifications-of-aviva-baig-the-photographer-who-is-set-to-marry-priyanka-gandhis-son-raihan-vadra-8551098/"><img src="https://static.india.com/wp-content/uploads/2026/12/Aviva-Baig-Image-X.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/uttar-pradesh-up-assembly-elections-2027-bjp-chief-nitin-nabin-yogi-adityanath-keshav-prasad-maurya-and-brajesh-pathak-pankaj-chaudhary-samajwadi-party-congress-aimim-amit-shah-pm-modi-8550795/">UP Assembly Elections 2027: BJP chief Nitin Nabin meets CM Yogi Adityanath, senior UP leaders to discuss poll preparations</a></strong>
-      <p>New Delhi: BJP national president Nitin Nabin, Uttar Pradesh Chief Minister Yogi Adityanath, and other senior party leaders attended a crucial organisational meeting in Lucknow to review preparations for the 2027 Assembly elections in the state. The meeting was attended by Deputy Chief Ministers Keshav...</p>
+      <strong><a href="https://www.india.com/news/india/educational-qualifications-of-aviva-baig-the-photographer-who-is-set-to-marry-priyanka-gandhis-son-raihan-vadra-8551098/">Educational qualifications of Aviva Baig, the photographer who is set to marry Priyanka Gandhi’s son Raihan Vadra</a></strong>
+      <p>Delhi-based photographer Aviva Baig is in the spotlight ahead of her upcoming marriage to Raihan Vadra, son of Congress general secretary Priyanka Gandhi Vadra and businessman Robert Vadra. According to media reports, the couple is likely to tie the knot in Delhi on February 15,...</p>
     </td>
   </tr>
 </table>
@@ -397,29 +397,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/pm-modi-madurai-visit-thiruparankundram-temple-live-updates-lord-murugan-lamp-lighting-row-tvk-bjp-tamil-nadu-101796547538625.html">PM Modi’s Thiruparankundram visit LIVE: PM to visit Murugan temple days after lamp lighting row; security up</a></strong>
-      <p>PM Modi’s Thiruparankundram visit LIVE: Prime Minister Narendra Modi is scheduled to visit the Subramaniya Swami Temple in Thirupparankundram, Madurai, on Sunday to offer prayers, weeks after the hill shrine became the centre of a legal dispute over the lighting of the Karthigai Deepam lamp...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/supreme-court-issues-notice-to-centre-on-pil-seeking-uniform-journalist-accreditation-framework-101796639537900.html">SC issues notice to Centre on PIL seeking uniform journalist accreditation framework</a></strong>
+      <p>The Supreme Court on Monday sought the Centre&#x27;s response to a petition seeking identifiable criteria to distinguish a journalist from a social media influencer or content creator in the rapidly expanding digital and electronic media. A bench headed by Chief Justice of India (CJI) Surya...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db6/live/b28a6dc0-f209-11f1-a094-5fdc692f3e33.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss">Crowds gather on Bondi Beach to mark anniversary of mass shooting</a></strong>
-      <p>Crowds have gathered at Bondi Beach in Sydney at the start of the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there. The event, called We Are One - From Darkness to Light, aims to bring together the community to...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss">Watch: What hurdles remain for Eisenkot to become Israel&#x27;s next PM?</a></strong>
+      <p>Yashar party leader Gadi Eisenkot has told Israel&#x27;s President Isaac Herzog he is ready to form a government and replace the country&#x27;s longest serving Prime Minister, Benjamin Netanyahu. The proposed government must now win a confidence vote in Israel&#x27;s parliament, the Knesset, before Eisenkot can...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece"><img src="https://th-i.thgim.com/public/incoming/2yyw3d/article71783251.ece/alternates/LANDSCAPE_1200/9864_6_12_2026_12_10_35_2_IMG_20261206_115036.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/armed-gang-of-five-spottednear-residential-area-at-thazhe-chovva-in-keralams-kannur/article71786499.ece"><img src="https://th-i.thgim.com/public/incoming/qsp5x3/article71786837.ece/alternates/LANDSCAPE_1200/CCI_UDHindu_KSL_UR841EPMP_R1526998723_5_2f74e49e-57f8-4e19-a862-0d66f0c8ef86.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece">PM in Madurai LIVE: Modi’s special aircraft lands at Madurai airport</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/kerala/armed-gang-of-five-spottednear-residential-area-at-thazhe-chovva-in-keralams-kannur/article71786499.ece">Armed gang of five spotted near residential area at Thazhe Chovva in Keralam’s Kannur</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -427,11 +427,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/auditor-doubts-spicejets-going-concern-ability-finds-no-evidence-of-funding/articleshow/136497550.cms"><img src="https://static.toiimg.com/photo/msid-136497639,imgsize-107276.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/let-his-42-yrs-become-43-bombay-hc-extends-protection-to-actor-imran-khan-against-leave-india-notice/articleshow/136526516.cms"><img src="https://static.toiimg.com/photo/msid-136526591,imgsize-163653.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/auditor-doubts-spicejets-going-concern-ability-finds-no-evidence-of-funding/articleshow/136497550.cms">Auditor doubts SpiceJet’s going concern ability; finds no ‘evidence’ of funding</a></strong>
-      <p>In FY 2026, SpiceJet reported a staggering loss of Rs 1,842.8 crore, a sharp decline from the profit it enjoyed in FY 2025. Citing severe financial troubles and cash flow issues, independent auditors question the airline&#x27;s operational viability. To navigate this crisis, SpiceJet&#x27;s board has...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/let-his-42-yrs-become-43-bombay-hc-extends-protection-to-actor-imran-khan-against-leave-india-notice/articleshow/136526516.cms">&#x27;Let his 42 yrs become 43&#x27;: Bombay HC extends protection to actor Imran Khan against Leave India Notice</a></strong>
+      <p>&#x27;Let his 42 yrs become 43&#x27;: Bombay HC extends protection to actor Imran Khan against Leave India Notice</p>
     </td>
   </tr>
 </table>
@@ -440,19 +440,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/world-news/went-to-see-off-at-airport-family-of-indian-woman-urvashi-sakariya-found-dead-in-uk-london-park-12424800#publisher=newsstand">&#x27;Went To See Off At Airport&#x27;: Family Of Indian Woman Found Dead In UK Park</a></strong>
-      <p>Urvashi Sakariya, a resident of Gujarat&#x27;s Surendranagar district, had travelled to London on June 30 on a six-month tourist visa.</p>
+      <strong><a href="https://www.ndtv.com/india-news/tejashwi-yadavs-mahabharat-lesson-as-his-party-rjd-faces-questions-over-delimitation-cross-voting-12428825#publisher=newsstand">Tejashwi Yadav&#x27;s Mahabharat Lesson As Party Faces Questions Over Cross Voting</a></strong>
+      <p>Prashant Kishor, first-time MLA and the founder of Jan Suraaj, accused Tejashwi Yadav of &quot;strking a deal in Delhi&quot; and speaking in a different voice in Bihar.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/new-rule-in-up-names-will-be-added-to-the-voter-list-only-after-a-hearing-on-form-6-8550772/"><img src="https://static.india.com/wp-content/uploads/2026/12/SIR-4.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/vande-bharat-update-indian-railways-to-introduce-compulsory-meal-charges-on-select-39-trains-details-here-irctc-fare-ticket-price-8551100/"><img src="https://static.india.com/wp-content/uploads/2026/12/vande-bharat-1-1.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/new-rule-in-up-names-will-be-added-to-the-voter-list-only-after-a-hearing-on-form-6-8550772/">New rule in UP: Names will be added to the voter list only after a hearing on Form 6</a></strong>
-      <p>After the draft voter list for the Special Summary Revision was released in Uttar Pradesh on November 17, it has become mandatory to hear applicants who filed Form 6 to have their names included. The Electoral Registration Officer will personally hear the applicants concerned and...</p>
+      <strong><a href="https://www.india.com/news/india/vande-bharat-update-indian-railways-to-introduce-compulsory-meal-charges-on-select-39-trains-details-here-irctc-fare-ticket-price-8551100/">Vande Bharat Update: Indian Railways to introduce compulsory meal charges on select 39 trains – Details Here</a></strong>
+      <p>Vande Bharat Update: Passengers who are booking tickets on Vande Bharat trains will soon have to pay compulsory meal charges. The Indian Railway Catering and Tourism Corporation (IRCTC) recently announced that compulsory meal charges will be introduced on select Vande Bharat trains on a pilot...</p>
     </td>
   </tr>
 </table>
@@ -482,29 +482,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/ncw-chief-asks-media-to-spotlight-grassroots-work-of-women-ahead-of-quota-rollout-101796549171741.html">NCW chief asks media to spotlight grassroots work of women ahead of quota rollout</a></strong>
-      <p>Lucknow, With women poised to get greater political opportunities after the implementation of reservation in legislatures, NCW Chairperson Vijaya Rahatkar on Sunday urged the media to highlight the achievements of women in grassroots politics rather than repeatedly portraying them as proxies for their male relatives....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/assailants-open-fire-at-sad-district-presidents-office-in-ludhiana-no-one-hurt-101796639287248.html">Assailants open fire at SAD district president&#x27;s office in Ludhiana, no one hurt</a></strong>
+      <p>Two unidentified bike-borne assailants opened fire at the office of Shiromani Akali Dal district president Bhupinder Singh Bhinda near Bharat Nagar Chowk. No one was hurt in the incident that occurred on the intervening Saturday-Sunday night. Bhinda said the attackers fired 11 bullets at the...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd2/live/38632200-f14e-11f1-9170-c12af563799c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&amp;at_campaign=rss">Two British men freed after 18 years in Dubai prison</a></strong>
-      <p>Ryan Cornelius (centre) with his brother-in-law Chris Pagett (left) and Diane Pagett and the Global Magnitsky Justice Campaign&#x27;s Jonas Helyar (right) Piya Garg at London Heathrow Airport on Saturday. Two British men detained in the United Arab Emirates for the past 18 years have been...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&amp;at_campaign=rss">Zelensky warns UK that Russia &#x27;hates you&#x27;</a></strong>
+      <p>Ukrainian President Volodymyr Zelensky (right) and Defence Secretary Wes Streeting at RAF Brize Norton in Oxfordshire on Sunday Russia hates the UK and will try to &quot;destroy&quot; its financial system through hybrid attacks, Volodymyr Zelensky has warned. Speaking to the Daily Telegraph on a visit...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/andhra-pradesh/water-release-into-srbc-for-a-week-minister-janardhan-reddy/article71783415.ece"><img src="https://th-i.thgim.com/public/incoming/uqi0gs/article71783477.ece/alternates/LANDSCAPE_1200/ZPTC-MPTC-pollGJQGP6U47.3.jpg.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/ladakh/ladakh-lg-congratulates-newly-elected-representatives-calls-for-united-push-for-development/article71785960.ece"><img src="https://th-i.thgim.com/public/incoming/izll0m/article71785968.ece/alternates/LANDSCAPE_1200/20261125303L.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/andhra-pradesh/water-release-into-srbc-for-a-week-minister-janardhan-reddy/article71783415.ece">Water release into SRBC for a week: Minister Janardhan Reddy</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/ladakh/ladakh-lg-congratulates-newly-elected-representatives-calls-for-united-push-for-development/article71785960.ece">Ladakh L-G congratulates newly elected representatives, calls for united push for development</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -512,11 +512,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/reputation-belongs-to-those-who-stand-straight-mahua-moitra-slams-kirti-azad-after-defamation-suit/articleshow/136497312.cms"><img src="https://static.toiimg.com/photo/msid-136497408,imgsize-126238.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/he-too-will-reach-that-category-sp-leader-puts-azam-khan-in-league-of-prophet-muhammad-lord-ram/articleshow/136524987.cms"><img src="https://static.toiimg.com/photo/msid-136525389,imgsize-1355255.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/reputation-belongs-to-those-who-stand-straight-mahua-moitra-slams-kirti-azad-after-defamation-suit/articleshow/136497312.cms">&#x27;Reputation belongs to those who stand straight&#x27;: Mahua Moitra slams Kirti Azad after defamation suit</a></strong>
-      <p>&#x27;Reputation belongs to those who stand straight&#x27;: Mahua Moitra slams Kirti Azad after defamation suit</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/he-too-will-reach-that-category-sp-leader-puts-azam-khan-in-league-of-prophet-muhammad-lord-ram/articleshow/136524987.cms">&#x27;He too will reach that category&#x27;: SP leader puts Azam Khan in league of Prophet Muhammad, Lord Ram</a></strong>
+      <p>Samajwadi Party leader Rajkumar Bhati&#x27;s comparison of Azam Khan with Prophet Muhammad, Lord Ram and Lord Krishna has triggered sharp reactions from Congress MP Imran Masood and AIMIM. While Masood questioned the comparison, the AIMIM spokesperson cited Khan&#x27;s past remarks about BR Ambedkar and a...</p>
     </td>
   </tr>
 </table>
@@ -528,33 +528,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/422200/422272.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426100/426103.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565877.html?ex_cid=OTC-RSS">Tongue ruled out of South Africa series with long-term toe injury</a></strong>
-      <p>Jack Leach called into Lions squad in potential change of heart from selectors ahead of three-Test series</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565946.html?ex_cid=OTC-RSS">Bangladesh opt to bat and hand Ripon Mondol debut</a></strong>
+      <p>The visitors made four changes, also bringing in Mohammad Naim, Jaker Ali and Taskin Ahmed</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426100/426106.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426100/426160.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565875.html?ex_cid=OTC-RSS">Perth pitch set for a different look as curator braces for extreme heat</a></strong>
-      <p>There has never been a drawn Test at Perth Stadium, but this one looks batting friendly</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565940.html?ex_cid=OTC-RSS">Ben Mayes 175 from 158 seals series for England Lions</a></strong>
+      <p>Target of 320 chased from final ball as visitors secure 2-1 win over South Africa A</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/409700/409710.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1565923.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/420900/420937.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1565790.html?ex_cid=OTC-RSS">Du Plessis: Jansen has put value on international cricket and ODI World Cup</a></strong>
-      <p>Faf du Plessis also gave the example of many other T20 leagues around the world that are giving players the option to pick and choose</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1565923.html?ex_cid=OTC-RSS">Green ready to shoulder bowling burden after frustrating run of injuries</a></strong>
+      <p>After an injury-interrupted year, Green is fit to bowl without restrictions, and Australia may need plenty of overs from him to ease the burden on their frontline quicks</p>
     </td>
   </tr>
 </table>
@@ -564,5 +564,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (4) · **Times of India** (4) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-06.md`](archive/2026-12-06.md)
+- **Archive:** [`archive/2026-12-07.md`](archive/2026-12-07.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
