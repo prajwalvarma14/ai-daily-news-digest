@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 10, 2026 · 10:29 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 11, 2026 · 11:53 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** Gauri Khan's Mumbai Restaurant Torii Shut In Food Safety Crackdown
-> - **India.com:** Indian Railways announces major disruptions: Varanasi-Delhi Vande Bharat route changed, Tejas and Gomti express cancelled
+> - **NDTV:** Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting
+> - **India.com:** Traffic Advisory: Delhi Police announces restrictions around Red Fort, Chandni Chowk from December 12 to 14 for Guru Tegh Bahadur Shaheedi Diwas
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (10 Dec 2026)
+    title Stories by Topic (11 Dec 2026)
     "Business" : 12
     "General" : 30
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294#publisher=newsstand">Gauri Khan&#x27;s Mumbai Restaurant Torii Shut In Food Safety Crackdown</a></strong>
-      <p>Extending well beyond Mumbai, the crackdown also hit Thane, Palghar, Raigad, Solapur, Nashik, Nandurbar, Dhule, and Jalgaon districts.</p>
+      <strong><a href="https://www.ndtv.com/world-news/donald-trump-invites-new-israeli-pm-gadi-eisenkot-to-white-house-for-first-meeting-12451771#publisher=newsstand">Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting</a></strong>
+      <p>Trump previously said he had spoken with Eisenkot multiple times and on Thursday said Eisenkot will be an &quot;excellent&quot; prime minister.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/indian-railways-announces-major-disruptions-varanasi-delhi-vande-bharat-route-changed-tejas-and-gomti-express-cancelled-8552092/"><img src="https://static.india.com/wp-content/uploads/2026/08/QT-train.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-announces-restrictions-red-fort-chandni-chowk-december-12-14-guru-tegh-bahadur-shaheedi-diwas-netaji-subhash-marg-nishad-raj-marg-8552422/"><img src="https://static.india.com/wp-content/uploads/2026/12/delhi-traffic-advisory.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/indian-railways-announces-major-disruptions-varanasi-delhi-vande-bharat-route-changed-tejas-and-gomti-express-cancelled-8552092/">Indian Railways announces major disruptions: Varanasi-Delhi Vande Bharat route changed, Tejas and Gomti express cancelled</a></strong>
-      <p>Power and traffic blocks will be in place on December 25 and 26 for re-girdering work on Bridge No. 23 between Tilak Bridge and Sahibabad in the Delhi division. According to North Central Railway (Prayagraj) CPRO Dr. Shivam Sharma, the block will affect several key...</p>
+      <strong><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-announces-restrictions-red-fort-chandni-chowk-december-12-14-guru-tegh-bahadur-shaheedi-diwas-netaji-subhash-marg-nishad-raj-marg-8552422/">Traffic Advisory: Delhi Police announces restrictions around Red Fort, Chandni Chowk from December 12 to 14 for Guru Tegh Bahadur Shaheedi Diwas</a></strong>
+      <p>Traffic Advisory: The Delhi Police on Friday issued a traffic advisory informing commuters about the restrictions and diversions that will be in place on roads in and around Red Fort for three days because of the closing ceremony of the 350th Martyrdom Commemoration of Shri...</p>
     </td>
   </tr>
 </table>
@@ -80,33 +80,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-may-gain-10-20-in-2027-if-economic-conditions-worsen-world-gold-council/articleshow/136618782.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-266438,resizemode-75,msid-136618782/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-may-gain-10-20-in-2027-if-economic-conditions-worsen-world-gold-council.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/international/world-news/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/articleshow/136664186.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-108386,resizemode-75,msid-136664186/news/international/world-news/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-may-gain-10-20-in-2027-if-economic-conditions-worsen-world-gold-council/articleshow/136618782.cms">Too soon to sell gold? A 10-20% hike is still possible</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/international/world-news/kyiv-car-bomb-kills-a-senior-ukrainian-commander-in-an-attack-russians-say-was-overdue/articleshow/136664186.cms">More than 20 killed in Kyiv car bombing</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the US News , UK News , Canada News , International Breaking News Events, and Latest News Updates on The Economic Times.) Download The Economic...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html"><img src="https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/Gemini_Generated_Image_fqv54kfqv54kfqv5_1796918765_1796918778088_Lfkm_1796918778244_eMxh_26e08d7f-0595-42e4-a2a4-a257cec5f6ae_8zQL.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/us-news/who-is-shuwei-sam-shao-fugitive-chinese-ceo-charged-with-smuggling-nvidia-chips-as-megaspeed-disavows-ties-11797010848878.html"><img src="https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/NVIDIA-CEO-MEGASPEED-LETTALL-INVEST-1_179701086089_1797010892766_u66o_1797010893203_txMA_b84b39bf-dd86-455e-9790-d3bff1af3a57_WRiL.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/chatgpt-india-2026-report-boiled-eggs-top-recipe-searches-users-generate-over-1-billion-images-in-april-alone-11796917145191.html">ChatGPT India 2026 report: Boiled eggs top recipe searches, users generate over 1 billion images in April alone</a></strong>
-      <p>Indian ChatGPT users generated more than one billion images in April alone, while the boiled egg topped India’s recipe requests ahead of biryani, found OpenAI&#x27;s India edition of ‘2026 in ChatGPT’ report. “From practising for a first job interview to training for a first HYROX...</p>
+      <strong><a href="https://www.livemint.com/news/us-news/who-is-shuwei-sam-shao-fugitive-chinese-ceo-charged-with-smuggling-nvidia-chips-as-megaspeed-disavows-ties-11797010848878.html">Who is Shuwei ‘Sam’ Shao? Fugitive Chinese CEO charged with smuggling Nvidia chips as Megaspeed disavows ties</a></strong>
+      <p>The US Department of Justice (DOJ) has indicted Chinese businessman Shuwei “Sam” Shao for allegedly conspiring to divert more than $2.5 billion worth of servers containing advanced Nvidia AI chips to China, linking the scheme to Megaspeed, according to Reuters . Megaspeed is the company...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/10/9343/full/1750270632-0023.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/11/9343/full/1783444723-3241.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html">DoT drops mandatory Jan 1 deadline for SIM-binding norms for OTT platforms</a></strong>
-      <p>The telecom department has allowed WhatsApp and other OTT communication apps to transition to SIM-binding in a graded manner to avoid inconveniencing genuine users</p>
+      <strong><a href="https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html">Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration</a></strong>
+      <p>The $11.75 billion acquisition places Sun Pharma among the world&#x27;s top 25 drugmakers, expands its innovative medicines portfolio and increases the company&#x27;s debt burden</p>
     </td>
   </tr>
 </table>
@@ -124,33 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/politics-and-nation/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/articleshow/136619641.cms"><img src="https://img.etimg.com/thumb/msid-136619790,width-1200,height-900,imgsize-199386,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/transportation/railways/india-has-completed-79-of-worlds-tallest-railway-pier-bridge-project-jiribam-imphals-110-km-line-features-54-tunnels-141-metre-engineering-marvel/articleshow/136661502.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-108814,resizemode-75,msid-136661502/industry/transportation/railways/india-has-completed-79-of-worlds-tallest-railway-pier-bridge-project-jiribam-imphals-110-km-line-features-54-tunnels-141-metre-engineering-marvel.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/politics-and-nation/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/articleshow/136619641.cms">Bengal moves a step ahead to become &#x27;Paschimbanga&#x27;</a></strong>
-      <p>The West Bengal Assembly on Thursday unanimously passed a resolution proposing to rename the state as &#x27; Paschimbanga &#x27; in all languages, replacing its existing English name, &#x27;West Bengal&#x27;, and Hindi name, &#x27;Pashchimi Bangal&#x27;. State Tourism Minister Shankar Ghosh moved the resolution under Rule 169,...</p>
+      <strong><a href="https://economictimes.indiatimes.com/industry/transportation/railways/india-has-completed-79-of-worlds-tallest-railway-pier-bridge-project-jiribam-imphals-110-km-line-features-54-tunnels-141-metre-engineering-marvel/articleshow/136661502.cms">India&#x27;s next big railway engineering feat</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/india-uk-pledge-to-resolve-implementation-hurdles-in-trade-deal-11796915485319.html"><img src="https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/trade_pact_1752584133819_1752584134056_1796918329661_KtGh_a3bfffd3-88ee-40bf-9828-69425861d4e5_iWj3.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/who-is-santosh-chawre-expat-from-mumbai-wins-25-2l-in-uae-s-big-ticket-draw-what-does-he-plan-to-do-with-this-money-11797010937707.html"><img src="https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/AI_1797012902085_vUMY_1797012902326_MQnq_ffbb027a-277a-4b02-8c93-8cdfc7ec6264_CECt.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/india-uk-pledge-to-resolve-implementation-hurdles-in-trade-deal-11796915485319.html">India, UK pledge to resolve implementation hurdles in trade deal</a></strong>
-      <p>India and the UK on Thursday signalled their commitment to resolving implementation issues around the bilateral trade deal, including on Scotch whisky imports, with UK chancellor of the exchequer John Healey saying the free trade agreement (FTA) needs to be implemented in full. &quot;Those issues...</p>
+      <strong><a href="https://www.livemint.com/news/trends/who-is-santosh-chawre-expat-from-mumbai-wins-25-2l-in-uae-s-big-ticket-draw-what-does-he-plan-to-do-with-this-money-11797010937707.html">Who is Santosh Chawre? Expat from Mumbai wins  ₹25.2L in UAE’s Big Ticket draw; what does he plan to do with this money?</a></strong>
+      <p>A Mumbai native working in Dubai has won AED 100,000 (approximately ₹ 25.2 lakh) in Abu Dhabi&#x27;s Big Ticket draw after participating for just six months, according to a report by Gulf News . Santosh Chawre, 39, said he was initially unable to believe the...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/finance/news/rbi-proposes-prior-approval-for-trustee-changes-in-trusts-controlling-nbfcs-126121001418_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/10/9343/full/1793780659-2742.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/coca-cola-india-enters-wellness-segment-with-mankind-launches-nyte-don-126121101145_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2025-07/17/full/1752751563-544.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/finance/news/rbi-proposes-prior-approval-for-trustee-changes-in-trusts-controlling-nbfcs-126121001418_1.html">RBI proposes prior approval for trustee changes in trusts controlling NBFCs</a></strong>
-      <p>The RBI has proposed mandatory prior approval for changes in trustees or beneficiaries of trusts controlling NBFCs or holding significant stakes in them, with implications for Tata Trusts. (Photo: Reuters) Don&#x27;t miss the most important news and views of the day. Get them on our...</p>
+      <strong><a href="https://www.business-standard.com/companies/news/coca-cola-india-enters-wellness-segment-with-mankind-launches-nyte-don-126121101145_1.html">Coca-Cola India enters wellness segment with Mankind, launches Nyte Don</a></strong>
+      <p>Coca-Cola India has launched Nyte Don, a wellness beverage made with ashwagandha and safed musali extracts, in partnership with Mankind Consumer Products. (Photo/Unsplash) Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
     </td>
   </tr>
 </table>
@@ -168,33 +168,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-man-invests-rs-5-crore-over-4-years-loses-all-in-a-single-day-promised-share-in-rs-20000-crore-rbi-deal-in-2022-he-pays-taxes-for-file-clearance-rti-finds-scheme-never-existed/articleshow/136629193.cms"><img src="https://img.etimg.com/thumb/msid-136630032,width-1200,height-900,imgsize-169868,overlay-economictimes/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/auto/auto-news/sajjan-jindal-an-indian-tycoon-is-trying-to-drive-through-chinas-auto-playbook/articleshow/136647240.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-345066,resizemode-75,msid-136647240/industry/auto/auto-news/sajjan-jindal-an-indian-tycoon-is-trying-to-drive-through-chinas-auto-playbook.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-man-invests-rs-5-crore-over-4-years-loses-all-in-a-single-day-promised-share-in-rs-20000-crore-rbi-deal-in-2022-he-pays-taxes-for-file-clearance-rti-finds-scheme-never-existed/articleshow/136629193.cms">Delhi man invests ₹5 cr, loses all in 4 yrs</a></strong>
-      <p>He was told that he could receive a share of a Rs 20,000-crore deal linked to the Reserve Bank of India, but first had to pay certain taxes to release the money. A Delhi civil services tutor allegedly believed this promise and transferred more than...</p>
+      <strong><a href="https://economictimes.indiatimes.com/industry/auto/auto-news/sajjan-jindal-an-indian-tycoon-is-trying-to-drive-through-chinas-auto-playbook/articleshow/136647240.cms">Indian tycoon tries a ride on China auto playbook</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html"><img src="https://www.livemint.com/lm-img/img/2026/12/10/1600x900/logo/pexels-photo-34260956_1796915142309_1Pub_1796915154476_DgyP_e7b137c1-0684-4b7e-b80d-cc6a720387af_uKlE.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/at-94-he-studies-astrology-at-2-am-with-a-magnifying-glass-the-story-of-madhya-pradesh-s-retired-officer-s-grit-11797011247834.html"><img src="https://www.livemint.com/lm-img/img/2026/12/11/1600x900/logo/Untitled_design_-_2026-12-11T232554.923_1797011764229_q5Xh_1797011772377_4q4U_c68c6b27-ba1f-421c-861a-dd0c50d16855_mALd.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/2-in-3-trips-abroad-45-budget-on-stays-swiggy-s-crew-decodes-how-indians-are-spending-on-travel-in-2026-11796914848117.html">2 in 3 trips abroad, 45% budget on stays: Swiggy’s CREW decodes how Indians are spending on travel in 2026</a></strong>
-      <p>Nearly two out of three trip-planning requests from Indian travellers between August and October 2026 were for international destinations, according to year-end travel trends released by CREW, Swiggy’s invite-only travel concierge. The report also found that accommodation alone accounted for almost 45% of total trip...</p>
+      <strong><a href="https://www.livemint.com/news/trends/at-94-he-studies-astrology-at-2-am-with-a-magnifying-glass-the-story-of-madhya-pradesh-s-retired-officer-s-grit-11797011247834.html">At 94, he studies astrology at 2 am with a magnifying glass; the story of Madhya Pradesh’s retired officer’s grit</a></strong>
+      <p>At an age when many people have moved away from formal education, 94-year-old Ved Vyas Dave is preparing to appear for his Master&#x27;s examinations. A resident of Dhanpuri in Madhya Pradesh&#x27;s Shahdol district, the retired education department officer begins his day at 2 am, poring...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/industry/auto/jsw-to-raise-stake-in-mg-motor-india-to-47-5-overtake-china-s-saic-motor-126121001374_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/10/9343/full/1795431257-278.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/economy/news/it-sector-gccs-too-small-to-meet-india-s-growing-employment-needs-cea-126121101079_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/11/9343/full/1769797285-5826.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/industry/auto/jsw-to-raise-stake-in-mg-motor-india-to-47-5-overtake-china-s-saic-motor-126121001374_1.html">JSW to raise stake in MG Motor India to 47.5%, overtake China&#x27;s SAIC Motor</a></strong>
-      <p>JSW Group will raise its stake in JSW MG Motor India from 35 per cent to 47.5 per cent, overtaking China&#x27;s SAIC days after launching its independent passenger vehicle business</p>
+      <strong><a href="https://www.business-standard.com/economy/news/it-sector-gccs-too-small-to-meet-india-s-growing-employment-needs-cea-126121101079_1.html">IT sector not big enough to meet rising job needs: CEA Nageswaran</a></strong>
+      <p>CEA V Anantha Nageswaran calls for greater focus on trade skills, human-centric services and agro-processing to generate employment, while highlighting the limits of IT and AI</p>
     </td>
   </tr>
 </table>
@@ -208,19 +208,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/gauri-khans-mumbai-restaurant-torii-shut-in-food-safety-crackdown-12446294#publisher=newsstand">Gauri Khan&#x27;s Mumbai Restaurant Torii Shut In Food Safety Crackdown</a></strong>
-      <p>Extending well beyond Mumbai, the crackdown also hit Thane, Palghar, Raigad, Solapur, Nashik, Nandurbar, Dhule, and Jalgaon districts.</p>
+      <strong><a href="https://www.ndtv.com/world-news/donald-trump-invites-new-israeli-pm-gadi-eisenkot-to-white-house-for-first-meeting-12451771#publisher=newsstand">Trump Invites New Israeli PM Gadi Eisenkot To White House For First Meeting</a></strong>
+      <p>Trump previously said he had spoken with Eisenkot multiple times and on Thursday said Eisenkot will be an &quot;excellent&quot; prime minister.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/indian-railways-announces-major-disruptions-varanasi-delhi-vande-bharat-route-changed-tejas-and-gomti-express-cancelled-8552092/"><img src="https://static.india.com/wp-content/uploads/2026/08/QT-train.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-announces-restrictions-red-fort-chandni-chowk-december-12-14-guru-tegh-bahadur-shaheedi-diwas-netaji-subhash-marg-nishad-raj-marg-8552422/"><img src="https://static.india.com/wp-content/uploads/2026/12/delhi-traffic-advisory.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/indian-railways-announces-major-disruptions-varanasi-delhi-vande-bharat-route-changed-tejas-and-gomti-express-cancelled-8552092/">Indian Railways announces major disruptions: Varanasi-Delhi Vande Bharat route changed, Tejas and Gomti express cancelled</a></strong>
-      <p>Power and traffic blocks will be in place on December 25 and 26 for re-girdering work on Bridge No. 23 between Tilak Bridge and Sahibabad in the Delhi division. According to North Central Railway (Prayagraj) CPRO Dr. Shivam Sharma, the block will affect several key...</p>
+      <strong><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-announces-restrictions-red-fort-chandni-chowk-december-12-14-guru-tegh-bahadur-shaheedi-diwas-netaji-subhash-marg-nishad-raj-marg-8552422/">Traffic Advisory: Delhi Police announces restrictions around Red Fort, Chandni Chowk from December 12 to 14 for Guru Tegh Bahadur Shaheedi Diwas</a></strong>
+      <p>Traffic Advisory: The Delhi Police on Friday issued a traffic advisory informing commuters about the restrictions and diversions that will be in place on roads in and around Red Fort for three days because of the closing ceremony of the 350th Martyrdom Commemoration of Shri...</p>
     </td>
   </tr>
 </table>
@@ -250,29 +250,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/sc-seeks-bengal-government-s-response-over-welfare-benefits-denied-to-voters-deleted-in-sir-101796920731860.html">SC seeks Bengal government’s response over welfare benefits denied to voters deleted in SIR</a></strong>
-      <p>The Supreme Court on Thursday sought the West Bengal government’s response on an application alleging that persons deleted from the electoral roll in the state pursuant to the special intensive revision (SIR) are being deprived of benefits under welfare schemes and even kept in detention....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/any-capable-woman-can-aspire-for-top-post-amruta-fadnavis-amid-cm-sule-buzz-101797009195633.html">Any capable woman can aspire for top post: Amruta Fadnavis amid &#x27;CM Sule&#x27; buzz</a></strong>
+      <p>Mumbai, Dec 11 (PTI) Maharashtra Chief Minister Devendra Fadnavis&#x27; wife Amruta Fadnavis on Friday said a woman should become the state&#x27;s chief minister, adding that &quot;any woman who has that spark&quot; has as much chance to reach the top post as &quot;Supriya Tai&quot;. Her statement...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/537e/live/f66b9e00-f4b2-11f1-adce-d13ac0b54061.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&amp;at_campaign=rss">TV presenter Eamonn Holmes dies aged 67</a></strong>
-      <p>Broadcaster Eamonn Holmes, one of the UK&#x27;s best-known breakfast and daytime TV presenters over several decades, has died at the age of 67. Belfast-born Holmes co-presented ITV&#x27;s breakfast programme GMTV from 1993 to 2005, before presenting Sunrise on Sky News between 2005 and 2016. He...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss">At scene of Kyiv car bomb attack that killed Ukrainian military chiefs</a></strong>
+      <p>Three senior Ukrainian military figures were among four people killed in an explosion that rocked the centre of Ukraine&#x27;s capital and damaged surrounding buildings, military sources have told the BBC. Brig Gen Serhiy Sirchenko, deputy commander of North Operational Command, Lt Col Bogdan Kalyniuk and...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/cwc-meeting-delimitation-bill-discussion/article71798803.ece"><img src="https://th-i.thgim.com/public/incoming/fvapkl/article71798849.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-10%20at%2011.48.14.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/call-for-ecologically-sensitive-development-to-protect-mountain-ecosystems/article71803987.ece"><img src="https://th-i.thgim.com/public/incoming/sc88n6/article71804781.ece/alternates/LANDSCAPE_1200/18tvkz1-%20processual.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/cwc-meeting-delimitation-bill-discussion/article71798803.ece">Opposition MPs backing delimitation gave BJP free pass to gerrymander: Congress</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/kerala/call-for-ecologically-sensitive-development-to-protect-mountain-ecosystems/article71803987.ece">Unchecked infrastructure expansion, tourism threaten mountain ecosystems, say experts</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -280,11 +280,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/pm-modi-welcomed-in-prague-with-sholays-yeh-dosti-rendition-video/articleshow/136631247.cms"><img src="https://static.toiimg.com/photo/msid-136631307,imgsize-206226.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/ima-objects-to-ayush-ministry-led-meeting-on-integration-of-medical-systems-seeks-withdrawal-of-minutes/articleshow/136664569.cms"><img src="https://static.toiimg.com/photo/msid-136664683,imgsize-39140.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/pm-modi-welcomed-in-prague-with-sholays-yeh-dosti-rendition-video/articleshow/136631247.cms">PM Modi welcomed in Prague with Sholay&#x27;s &#x27;Yeh Dosti&#x27; rendition - video</a></strong>
-      <p>Prime Minister Narendra Modi&#x27;s arrival in Prague included a musical tribute featuring the song &#x27;Yeh Dosti&#x27;. Conducted by Debashish Chaudhari, the performance showcased strong cultural connections between India and the Czech Republic. The concert was organized in less than three weeks after the proposal from...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/ima-objects-to-ayush-ministry-led-meeting-on-integration-of-medical-systems-seeks-withdrawal-of-minutes/articleshow/136664569.cms">IMA objects to Ayush ministry-led meeting on integration of medical systems, seeks withdrawal of minutes</a></strong>
+      <p>The IMA challenged the Ayush Ministry’s authority to convene and chair a meeting of commissions. It demanded withdrawal of minutes from the May 19, 2026 meeting, saying the ministry lacked authority. It considers NMC, NCISM and NCH to be independent regulators whose deliberations must remain...</p>
     </td>
   </tr>
 </table>
@@ -293,19 +293,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/too-many-mlas-a-new-delimitation-worry-why-a-flat-50-rise-in-assembly-seats-is-troubling-some-states-like-goa-assam-12446094#publisher=newsstand">&quot;Too Many MLAs&quot;, A New Delimitation Worry: Why Flat 50% Increase In Assembly Seats Is Troubling Some States</a></strong>
-      <p>Chief ministers of Goa and Assam, both from the Centre&#x27;s ruling BJP, have argued that smaller states may not need a flat 50 per cent raise in Assembly seats, and that population alone could not be the criterion for drawing new electoral maps.</p>
+      <strong><a href="https://www.ndtv.com/world-news/from-iran-to-gaza-5-big-challenges-facing-israels-new-pm-gadi-eisenkot-12451997#publisher=newsstand">From Iran To Gaza, 5 Big Challenges Facing Israel&#x27;s New PM Gadi Eisenkot</a></strong>
+      <p>Since Eisenkot has a ruling coalition and only has a narrow lead over his opposition, snap elections could be called in if his government fails to pass a state budget by March 31.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/modi-govt-drops-mandatory-sim-binding-rule-for-whatsapp-telegram-weeks-ahead-of-schedule-8552082/"><img src="https://static.india.com/wp-content/uploads/2026/10/SIM-binding-operational-from-January-1.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/canadian-envoy-rules-out-deal-with-pakistan-hints-at-major-defence-push-with-india-8552417/"><img src="https://static.india.com/wp-content/uploads/2026/12/ModiCarney.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/modi-govt-drops-mandatory-sim-binding-rule-for-whatsapp-telegram-weeks-ahead-of-schedule-8552082/">Modi govt drops mandatory SIM-binding rule for WhatsApp, Telegram weeks ahead of schedule</a></strong>
-      <p>In a significant national development, the Modi government has reportedly dropped mandatory SIM-binding rule for WhatsApp, Telegram weeks ahead of schedule. According to a government letter seen by Reuters, the government has taken the decision following opposition from Meta and other technology companies, Users of...</p>
+      <strong><a href="https://www.india.com/news/india/canadian-envoy-rules-out-deal-with-pakistan-hints-at-major-defence-push-with-india-8552417/">Canadian envoy rules out deal with Pakistan, hints at major defence push with India</a></strong>
+      <p>India and Canada may sign a defence cooperation agreement furing prime Minister Narendra Modi’s visit to Canada, stated India’s High Commissioner to Canada Dinesh Patnaik. This might be after a very long time that the two countries may cooperate in defence. While speaking to India...</p>
     </td>
   </tr>
 </table>
@@ -335,29 +335,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/gujarat-assembly-ratifies-women-s-quota-bill-congress-walks-out-over-delimitation-debate-101796919832397.html">Gujarat Assembly ratifies women’s quota Bill; Congress walks out over delimitation debate</a></strong>
-      <p>The Gujarat Legislative Assembly on Thursday passed a resolution ratifying the Constitution (132nd Amendment) Bill, 2026, which proposes 33% reservation for women in the Lok Sabha and state assemblies, amid a heated exchange between the BJP and Congress over its linkage with delimitation. Congress legislators...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/bengal-finance-minister-expresses-disappointment-over-cancellation-of-oxford-historians-kolkata-lectures-101797008539561.html">Oxford historian’s Kolkata lectures cancelled; Bengal finance minister expresses disappointment</a></strong>
+      <p>West Bengal Finance Minister Swapan Dasgupta on Friday expressed disappointment over the cancellation of two proposed lectures by Oxford University professor and historian Faisal Devji in Kolkata, claiming that he had personally assured the organisers that there was no threat of disruption, but questioning why...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&amp;at_campaign=rss">Eritrean nationals blocked from visiting UK after row over migrant returns</a></strong>
-      <p>The Home Office has said Eritrea has refused to take back small boat migrants Eritrean nationals will be blocked from visiting the UK, the Home Office has said, following a diplomatic row over migrant returns. It marks the first time a blanket visitor visa suspension...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&amp;at_campaign=rss">Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback</a></strong>
+      <p>The political actor who&#x27;s dominated and divided Israel for decades no longer has the main role on the stage. Headlines speak of an end of an era. But there&#x27;s often a question mark too. It&#x27;s still hard to be completely certain if it&#x27;s the end...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/kerala-hc-permits-police-tdb-to-regulate-spot-bookings-as-pilgrim-count-surges-in-sabarimala/article71800420.ece"><img src="https://th-i.thgim.com/public/incoming/rug3h8/article71800921.ece/alternates/LANDSCAPE_1200/PTI12_10_2026_000337B.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/karnataka/karnataka-high-court-stays-governments-action-of-appointing-retired-ips-officer-as-rajya-vokkaligara-sangha-administrator/article71805034.ece"><img src="https://th-i.thgim.com/public/incoming/oxzqwh/article71805683.ece/alternates/LANDSCAPE_1200/IMG_BG_HIGH_COURT_2020_1_1_M0GTQAS7.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/kerala/kerala-hc-permits-police-tdb-to-regulate-spot-bookings-as-pilgrim-count-surges-in-sabarimala/article71800420.ece">Kerala HC permits police, TDB to regulate spot bookings as pilgrim count surges in Sabarimala</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/karnataka/karnataka-high-court-stays-governments-action-of-appointing-retired-ips-officer-as-rajya-vokkaligara-sangha-administrator/article71805034.ece">Karnataka High Court stays government’s action of appointing retired IPS officer as Rajya Vokkaligara Sangha administrator</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -365,11 +365,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/pm-modi-begins-landmark-czech-republic-visit-whats-on-the-agend/articleshow/136629605.cms"><img src="https://static.toiimg.com/photo/msid-136629841,imgsize-92878.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/two-jinnahs-shashi-tharoor-dissects-congress-netas-gaffe-at-mathura-rally-in-up/articleshow/136663992.cms"><img src="https://static.toiimg.com/photo/msid-136664248,imgsize-86944.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/pm-modi-begins-landmark-czech-republic-visit-whats-on-the-agend/articleshow/136629605.cms">PM Modi begins landmark Czech Republic visit - what&#x27;s on the agenda</a></strong>
-      <p>Prime Minister Narendra Modi has arrived in Prague for a two-day visit to the Czech Republic. This marks the first visit by an Indian Prime Minister since 1993. Meetings with Czech Prime Minister Andrej Babiš and President are scheduled, as well as interactions with business...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/two-jinnahs-shashi-tharoor-dissects-congress-netas-gaffe-at-mathura-rally-in-up/articleshow/136663992.cms">&#x27;Two Jinnahs&#x27;? Shashi Tharoor dissects Congress neta&#x27;s gaffe at Mathura rally in UP</a></strong>
+      <p>The controversy began at Mathura, where Rajendra Pal Gautam, the Congress&#x27;s Uttar Pradesh in-charge, included Jinnah in a list of leaders he paid tribute to during his address. He referred to the former Muslim League leader as &quot;Jinna ji&quot;, prompting criticism from the BJP and...</p>
     </td>
   </tr>
 </table>
@@ -378,19 +378,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/zubeen-garg-chants-disrupt-singer-abhijeet-bhattacharya-assam-show-3-arrested-12446145#publisher=newsstand">Zubeen Garg Chants Disrupt Singer Abhijeet Bhattacharya&#x27;s Assam Show, 3 Arrested</a></strong>
-      <p>Some members of the audience reportedly expected Abhijeet Bhattacharya to pay tribute to Zubeen Garg or perform one of his songs.</p>
+      <strong><a href="https://www.ndtv.com/world-news/on-jensen-huangs-chinese-spy-affair-ashwini-vaishnaws-conduct-remark-12451988#publisher=newsstand">On Jensen Huang&#x27;s &#x27;Chinese Spy&#x27; Affair, Ashwini Vaishnaw&#x27;s &quot;Conduct&quot; Remark</a></strong>
+      <p>Huang resigned from the top job in mid-November after acknowledging a relationship with Alice Huang, an executive at Megaspeed International, a Singapore-based company under investigation for allegedly diverting chips to China. US officials believe she was a spy for China.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/rafale-france-agrees-to-integrate-made-in-india-weapons-opens-global-market-for-indian-missiles-mirage-fighter-jet-8552053/"><img src="https://static.india.com/wp-content/uploads/2026/12/rafale-fighter-jet-deal.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/magh-mela-2027-special-trains-indian-railways-to-run-unreserved-services-between-prayagraj-kanpur-ddu-satna-details-8552406/"><img src="https://static.india.com/wp-content/uploads/2026/10/indian-railways.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/rafale-france-agrees-to-integrate-made-in-india-weapons-opens-global-market-for-indian-missiles-mirage-fighter-jet-8552053/">Rafale: France agrees to integrate Made-in-India weapons, opens global market for Indian missiles</a></strong>
-      <p>Rafale Deal: In a major development involving the Rafale fighter jet, France has given the green light to integrate Indian weapons into the war plane under the deal between the two countries. Experts see this deal as a major development that could open the international...</p>
+      <strong><a href="https://www.india.com/news/india/magh-mela-2027-special-trains-indian-railways-to-run-unreserved-services-between-prayagraj-kanpur-ddu-satna-details-8552406/">Magh Mela Special Trains: Railways to run unreserved services between Prayagraj, Kanpur, DDU, Satna</a></strong>
+      <p>Millions of devotees are expected at the Magh Mela in the confluence city of Prayagraj, and Indian Railways has stepped up its preparations to ease their journey. With passenger numbers set to swell, the railways will run additional trains from Prayagraj to Kanpur, Pt. The...</p>
     </td>
   </tr>
 </table>
@@ -420,29 +420,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/torii-banana-leaf-among-25-mumbai-outlets-to-lose-fda-licences-over-food-safety-violations-101796917913850.html">Gauri Khan’s Torii among 25 Mumbai outlets to lose FDA licences over safety violations</a></strong>
-      <p>Hepzi Anthony, assistant editor from Mumbai writes on public policy particularly on health and city governance. An avid fan of Mumbai, she loves loitering on the streets of Mumbai, absorbing the sights and the stories that go with it.</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/man-absconding-for-35-years-in-1991-murder-case-arrested-in-keralam-101797007737407.html">Man absconding for 35 years in 1991 murder case arrested in Keralam</a></strong>
+      <p>A 53-year-old man, who had been absconding for 35 years after being released on bail in a 1991 political murder case, was arrested from Perinthalmanna in Malappuram district, police said on Friday. The arrested person was identified as Prasad, a native of Kulathur near Kazhakoottam...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bab3/live/e23afc80-f563-11f1-a177-cdd300155b36.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&amp;at_campaign=rss">UK life expectancy at highest-ever level but north-south divide widens</a></strong>
-      <p>Life expectancy in the UK has reached its highest-ever level at 83.3 years for women and 79.4 for men, but the gap between the longest and shortest-lived areas of the country has widened since the Covid pandemic. The latest Office for National Statistics data shows...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&amp;at_campaign=rss">Worst A&amp;Es for corridor care revealed - is your local hospital one of them?</a></strong>
+      <p>Half of the cases of A&amp;E corridor care last month were concentrated in 26 of the 120 hospital trusts in England, a BBC analysis shows. In November, the services recorded more than 43,000 patients being left in makeshift settings, such as corridors, for 45 minutes...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/telangana/congress-whips-defend-global-summit/article71801086.ece"><img src="https://www.thehindu.com/theme/images/og-image.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/two-charge-sheets-filed-against-sp-velumani-in-9825-crore-corporation-tender-irregularities-case-dvac-tells-madras-hc/article71803447.ece"><img src="https://th-i.thgim.com/public/incoming/kg6pm3/article71805684.ece/alternates/LANDSCAPE_1200/S.P.%20Velumani%202.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/telangana/congress-whips-defend-global-summit/article71801086.ece">Congress Whips defend Global Summit</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/two-charge-sheets-filed-against-sp-velumani-in-9825-crore-corporation-tender-irregularities-case-dvac-tells-madras-hc/article71803447.ece">Two charge sheets filed against S.P. Velumani in ₹98.25-crore corporation tender irregularities case, DVAC tells Madras HC</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -450,11 +450,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/2026-in-court-10-verdicts-that-put-rights-power-and-justice-to-the-test/articleshow/136629413.cms"><img src="https://static.toiimg.com/photo/msid-136629707,imgsize-173016.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/road-deaths-rise-4-3-to-1-85-lakh-in-2025-spike-in-speeding-2-wheeler-related-fatalities/articleshow/136663219.cms"><img src="https://static.toiimg.com/photo/msid-136663346,imgsize-153234.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/2026-in-court-10-verdicts-that-put-rights-power-and-justice-to-the-test/articleshow/136629413.cms">2026 in court: 10 verdicts that put rights, power and justice to the test</a></strong>
-      <p>In 2026, a series of landmark court verdicts in India profoundly impacted social justice and citizens&#x27; rights. These rulings addressed pressing topics such as juvenile justice and menstrual health rights in educational institutions. The Supreme Court also focused on vital issues of electoral integrity and...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/road-deaths-rise-4-3-to-1-85-lakh-in-2025-spike-in-speeding-2-wheeler-related-fatalities/articleshow/136663219.cms">Road deaths rise 4.3% to 1.85 lakh in 2025; spike in speeding &amp;amp; 2-wheeler related fatalities</a></strong>
+      <p>India recorded 185,000 road deaths in 2025, averaging 506 daily, a 4.3% increase over 2024. Speeding caused 130,000 deaths, while wrong-side driving killed 8,751, with both causes responsible for most road fatalities. Two-wheeler riders accounted for 88,070 deaths, with nearly 67% not wearing helmets, while...</p>
     </td>
   </tr>
 </table>
@@ -463,19 +463,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/up-2027-polls-bjp-may-keep-350-of-403-seats-allies-may-get-the-rest-12446195#publisher=newsstand">UP 2027 Polls: BJP May Keep 350 Of 403 Seats, Allies May Get The Rest</a></strong>
-      <p>For the BJP, this will be a more flexible approach compared to 2022, when the BJP contested most seats and left a few for its two regional allies.</p>
+      <strong><a href="https://www.ndtv.com/india-news/second-nilgai-blue-bull-killing-in-gujarat-banaskantha-in-2-months-triggers-outrage-among-residents-12451963#publisher=newsstand">Second Nilgai Killing In Gujarat&#x27;s Banaskantha In 2 Months Triggers Outrage</a></strong>
+      <p>The nilgai was reportedly shot late at night on the outskirts of Hadta village. The animal died on the spot from its injuries.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-pollution-update-dda-plans-redevelopment-of-105-98-km-roads-deploys-14-anti-smog-guns-to-combat-aqi-8552040/"><img src="https://static.india.com/wp-content/uploads/2026/11/Delhi-Pollution-Main-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/karnataka-passes-new-cow-protection-bill-from-steep-fines-to-anti-vigilantism-clause-key-provisions-explained-8552388/"><img src="https://static.india.com/wp-content/uploads/2026/12/cattle-protection-bill.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/delhi-pollution-update-dda-plans-redevelopment-of-105-98-km-roads-deploys-14-anti-smog-guns-to-combat-aqi-8552040/">Delhi pollution update: DDA plans redevelopment of 105.98 km roads, deploys 14 anti-smog guns to combat AQI</a></strong>
-      <p>Delhi pollution: In a concerted push to curb air pollution across the national capital, the Delhi Development Authority (DDA) has planned the redevelopment of 105.98 km of roads, officials announced on Thursday. Acting under the directions of Lieutenant Governor Taranjit Singh Sandhu, the authority has...</p>
+      <strong><a href="https://www.india.com/news/india/karnataka-passes-new-cow-protection-bill-from-steep-fines-to-anti-vigilantism-clause-key-provisions-explained-8552388/">Karnataka passes new Cow Protection Bill: From steep fines to anti-vigilantism clause – Key provisions explained</a></strong>
+      <p>Cattle Protection Bill: The Karnataka Legislative Assembly on Friday cleared the Karnataka Protection of Cow and Preservation of Cattle Bill, 2026, from both the houses. The Bill was passed amid protests by BJP MPs, who opposed it by wearing cow masks and raising slogans against...</p>
     </td>
   </tr>
 </table>
@@ -505,19 +505,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/odisha-appoints-r-p-koche-as-regular-dgp-after-supreme-court-intervention-101796917851993.html">Odisha appoints R P Koche as regular DGP after Supreme Court intervention</a></strong>
-      <p>Debabrata Mohanty is a senior assistant editor of Hindustan Times who works as state correspondent from Odisha covering the state&#x27;s politics, governance, public policy, natural disasters, environment and its society for close to three decades. With his long years of reporting from the state capital...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/nimisha-priya-partially-paralysed-in-yemen-prison-claims-chandy-oommen-seeks-urgent-intervention-101797007435077.html">Nimisha Priya partially paralysed in Yemen prison, claims Chandy Oommen; seeks urgent intervention</a></strong>
+      <p>Congress MLA Chandy Oommen on Friday claimed that Nimisha Priya, a Keralite nurse on death row in Yemen, had suffered partial paralysis while in prison and called for urgent intervention by the state and Union governments. Speaking to reporters, Oommen said he had received information...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b73/live/47fbba50-f4ba-11f1-a11e-7d1d67700488.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b10/live/07356800-3fbf-11f1-b61b-1d0ccf7b6022.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&amp;at_campaign=rss">Police investigating drugging and sexual assault of 18 women in Scotland</a></strong>
-      <p>Police investigating drugging and sexual assault of 18 women Warning: This page contains details some may find distressing Police are investigating 18 cases where drugs were used to help commit sex attacks on 18 women in Scotland. Three men have been arrested and charged in...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&amp;at_campaign=rss">Scot convicted in Thailand after &#x27;phone theft mistake&#x27; hopes to be home for Christmas</a></strong>
+      <p>Rory McColl claimed he mistakenly picked up a phone belonging to a German tourist but was found guilty of theft A Scottish backpacker who was arrested in Thailand in March over a mobile phone theft hopes to be home in time for Christmas after a...</p>
     </td>
   </tr>
 </table>
@@ -529,33 +529,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566487.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426300/426379.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426400/426436.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566487.html?ex_cid=OTC-RSS">Gay in doubt for first Test with finger injury as McKinney waits in wings</a></strong>
-      <p>England dominate SA Invitational XI but preparations take a blow ahead of Johannesburg Test</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1566613.html?ex_cid=OTC-RSS">Gay fifty eases finger fears after van Schalkwyk century</a></strong>
+      <p>Jorich van Schalkwyk makes century to give England bowlers a stiffer work-out</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566483.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426300/426380.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/415400/415450.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566483.html?ex_cid=OTC-RSS">Harmanpreet hundred carries India into the lead</a></strong>
-      <p>Mandhana made 95 on Test captaincy debut and Ghosh hit 88 off 110 as South Africa faded away in Gqeberha</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1566610.html?ex_cid=OTC-RSS">Swanepoel banned for six matches for leaving in the middle of a final</a></strong>
+      <p>The former Lions now Titans allrounder receives punishment for offence made in March</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566484.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/423200/423252.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566612.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426400/426433.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566484.html?ex_cid=OTC-RSS">South Africa opt to field, hand Vuuren his debut</a></strong>
-      <p>Bangladesh have rested Taskin Ahmed, Najmul Hossain Shanto and Mahedi Hasan</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1566612.html?ex_cid=OTC-RSS">South Africa fight back but India remain in control</a></strong>
+      <p>Wolvaardt and Candler fifties give the hosts hope after Wyngaard&#x27;s five-for</p>
     </td>
   </tr>
 </table>
@@ -565,5 +565,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (3) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (3) · **Times of India** (3) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-10.md`](archive/2026-12-10.md)
+- **Archive:** [`archive/2026-12-11.md`](archive/2026-12-11.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
