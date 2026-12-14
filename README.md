@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 13, 2026 · 09:43 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 14, 2026 · 11:12 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** PepsiCo Aims To Double India Business In 5 Years, Commits Rs 5,700 Crore Investment By 2030
-> - **India.com:** Prakash Raj lands in legal trouble over alleged remarks against PM Modi, Amit Shah in Telangana
+> - **NDTV:** In RG Kar Case, High Court Seeks Records, Meeting Minutes On Hospital Repair
+> - **India.com:** Microsoft goes down again as Teams, Outlook, OneDrive hit by new Azure glitch
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (13 Dec 2026)
+    title Stories by Topic (14 Dec 2026)
     "Business" : 12
     "General" : 30
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/pepsico-aims-to-double-india-business-in-5-years-commits-rs-5-700-crore-investment-by-2030-12458668#publisher=newsstand">PepsiCo Aims To Double India Business In 5 Years, Commits Rs 5,700 Crore Investment By 2030</a></strong>
-      <p>PepsiCo is also looking to improve its product mix, optimise trade spending and introduce products across price points. Its India and South Asia business reported revenue of Rs 9,789 crore and profit after tax of Rs 905 crore for calendar year 2025.</p>
+      <strong><a href="https://www.ndtv.com/india-news/in-rg-kar-case-high-court-seeks-records-meeting-minutes-on-hospital-repair-12463874#publisher=newsstand">In RG Kar Case, High Court Seeks Records, Meeting Minutes On Hospital Repair</a></strong>
+      <p>The Calcutta High Court has asked the Central Bureau of Investigation (CBI) to probe several unanswered questions surrounding the handling of the RG Kar rape and murder case.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/prakash-raj-lands-in-legal-trouble-over-alleged-remarks-against-pm-modi-amit-shah-in-telangana-8552883/"><img src="https://static.india.com/wp-content/uploads/2026/12/Dhurandhar-2-Review-2026-12-13T211440.752.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/technology/microsoft-goes-down-again-as-teams-outlook-onedrive-hit-by-new-azure-glitch-8553186/"><img src="https://static.india.com/wp-content/uploads/2026/10/microsoft.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/prakash-raj-lands-in-legal-trouble-over-alleged-remarks-against-pm-modi-amit-shah-in-telangana-8552883/">Prakash Raj lands in legal trouble over alleged remarks against PM Modi, Amit Shah in Telangana</a></strong>
-      <p>Actor Prakash Raj has found himself at the centre of a controversy following an event in Telangana. Known for his work in films as well as his outspoken views on public and political matters, the actor has now become part of a police case after...</p>
+      <strong><a href="https://www.india.com/technology/microsoft-goes-down-again-as-teams-outlook-onedrive-hit-by-new-azure-glitch-8553186/">Microsoft goes down again as Teams, Outlook, OneDrive hit by new Azure glitch</a></strong>
+      <p>After fixing its Azure cloud service earlier in the day which disrupted operations globally including in India, Microsoft applications such as Teams, Outlook and OneDrive also faced issues worldwide on Monday evening. These apps are part of the Microsoft 365 service, and faced problems due...</p>
     </td>
   </tr>
 </table>
@@ -80,33 +80,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-explained-from-textiles-and-pharma-to-jewellery-what-gets-cheaper-and-which-sectors-gain/articleshow/136693769.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-145484,resizemode-75,msid-136693769/news/economy/foreign-trade/india-canada-trade-deal-explained-from-textiles-and-pharma-to-jewellery-what-gets-cheaper-and-which-sectors-gain.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/international/world-news/microsoft-365-copilot-onedrive-outlook-face-issues-microsoft-identifies-cause-of-latest-disruption/articleshow/136735048.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-30814,resizemode-75,msid-136735048/news/international/world-news/microsoft-365-copilot-onedrive-outlook-face-issues-microsoft-identifies-cause-of-latest-disruption.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-deal-explained-from-textiles-and-pharma-to-jewellery-what-gets-cheaper-and-which-sectors-gain/articleshow/136693769.cms">India-Canada pact: What gets cheaper, who gains?</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/international/world-news/microsoft-365-copilot-onedrive-outlook-face-issues-microsoft-identifies-cause-of-latest-disruption/articleshow/136735048.cms">After Azure, more Microsoft services facing outage</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the US News , UK News , Canada News , International Breaking News Events, and Latest News Updates on The Economic Times.) Download The Economic...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/delhi-protest-pensioners-govt-employees-from-28-states-gather-at-ramlila-maidan-what-are-their-demands-check-list-11797173563761.html"><img src="https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/AI_1797176921287_ee8s_1797176921460_uR3Q_84f72b7f-54eb-4cad-a9f1-806180205d58_hziO.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/rs-800-beer-rs-2-500-breakfast-rs-1-000-meal-i-am-done-with-goa-pune-entrepreneur-flags-exorbitant-prices-11797268977545.html"><img src="https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Untitled_design_-_2026-12-14T225620.605_1797269191003_xqd2_1797269199856_FLeZ_21af6f40-1720-4ac6-b76c-8463ffee20eb_HDiV.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/delhi-protest-pensioners-govt-employees-from-28-states-gather-at-ramlila-maidan-what-are-their-demands-check-list-11797173563761.html">Delhi protest: Pensioners, govt employees from 28 states gather at Ramlila Maidan – what are their demands? Check list</a></strong>
-      <p>Government employees and pensioners from 28 states gathered at Delhi&#x27;s Ramlila Maidan on Saturday for a protest march, warning the Centre and state governments of a possible nationwide strike if their long-pending demands are not addressed by July 2027, according to a report by The...</p>
+      <strong><a href="https://www.livemint.com/news/trends/rs-800-beer-rs-2-500-breakfast-rs-1-000-meal-i-am-done-with-goa-pune-entrepreneur-flags-exorbitant-prices-11797268977545.html">₹800 beer,  ₹2,500 breakfast,  ₹1,000 meal? ‘I am done with Goa’: Pune entrepreneur flags exorbitant prices</a></strong>
+      <p>A Pune-based technology entrepreneur has triggered a debate over the rising cost of holidays in Goa after claiming that the popular tourist destination has become increasingly expensive. Sanket Nadhani took to X to share his experience following a recent visit, arguing that costs ranging from...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/finance/news/bajaj-finance-shriram-finance-raise-fd-rates-by-up-to-40-basis-points-126121300797_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/13/9343/full/1738263678-4661.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-announced-soon-says-commerce-secretary-126121401343_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/14/9343/full/1796038221-8723.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/finance/news/bajaj-finance-shriram-finance-raise-fd-rates-by-up-to-40-basis-points-126121300797_1.html">Bajaj Finance, Shriram Finance raise FD rates by up to 40 basis points</a></strong>
-      <p>Bajaj Finance and Shriram Finance have raised FD interest rates by up to 35 bps and 40 bps, respectively. Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
+      <strong><a href="https://www.business-standard.com/economy/news/india-us-trade-deal-likely-to-be-announced-soon-says-commerce-secretary-126121401343_1.html">India-US trade deal likely to be announced soon: Commerce Secretary</a></strong>
+      <p>Commerce Secretary Rajesh Agrawal says India-US trade talks are in the final stages, though the signing of the agreement may take time due to the Section 301 tariff probe</p>
     </td>
   </tr>
 </table>
@@ -124,33 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/defence/overhauled-an-32-aircraft-formally-handed-over-to-iaf/articleshow/136704522.cms"><img src="https://img.etimg.com/thumb/msid-136704566,width-1200,height-900,imgsize-74198,overlay-etdefence/articleshow.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/nri/latest-updates/uae-flagged-vessel-carrying-11-indians-attacked-off-oman-six-rescued-two-missing/articleshow/136730631.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-68370,resizemode-75,msid-136730631/nri/latest-updates/uae-flagged-vessel-carrying-11-indians-attacked-off-oman-six-rescued-two-missing.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/defence/overhauled-an-32-aircraft-formally-handed-over-to-iaf/articleshow/136704522.cms">Overhauled AN-32 aircraft handed over to IAF</a></strong>
-      <p>An overhauled AN-32 transport aircraft was formally handed over to the Indian Air Force in the presence of Defence Minister Rajnath Singh during his visit to a maintenance, repair and overhaul facility on Sunday. The occasion marked an &quot;important milestone&quot; in strengthening indigenous maintenance, repair...</p>
+      <strong><a href="https://economictimes.indiatimes.com/nri/latest-updates/uae-flagged-vessel-carrying-11-indians-attacked-off-oman-six-rescued-two-missing/articleshow/136730631.cms">UAE vessel carrying 11 Indians attacked off Oman</a></strong>
+      <p>Listen to this article in summarized format (Join our ETNRI WhatsApp channel for all the latest updates) (Catch all the Business News , Breaking News , and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/the-kerala-story-faces-legal-trouble-in-australia-why-did-a-tribunal-rule-against-two-cinema-chains-11797174869223.html"><img src="https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/PTI05-02-2023-000271B-0_1683177421424_1797175259814_jtAD_2096acdf-2664-44c8-9140-b9c5208db927_tXPK.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/who-is-umesh-agarwal-meet-hyderabad-jeweller-who-paid-5-lakh-to-adopt-elephant-at-nehru-zoological-park-11797267145041.html"><img src="https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/Untitled_design_-_2026-12-14T223506.573_1797267915634_MmFg_1797267924639_Bu7A_84644f26-fb1b-4507-ab87-5c8626c45f40_uyX2.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/world/the-kerala-story-faces-legal-trouble-in-australia-why-did-a-tribunal-rule-against-two-cinema-chains-11797174869223.html">The Kerala Story faces legal trouble in Australia: Why did a tribunal rule against two cinema chains?</a></strong>
-      <p>An Australian tribunal has ruled that screening the 2023 Indian film The Kerala Story breached the state&#x27;s religious vilification law. The decision was made against two major cinema chains, Hoyts and Village Cinemas, which continued showing the film even after receiving complaints about its portrayal...</p>
+      <strong><a href="https://www.livemint.com/news/trends/who-is-umesh-agarwal-meet-hyderabad-jeweller-who-paid-5-lakh-to-adopt-elephant-at-nehru-zoological-park-11797267145041.html">Who is Umesh Agarwal? Meet Hyderabad jeweller who paid  ₹5 lakh to adopt elephant at Nehru Zoological Park</a></strong>
+      <p>In a bid to support wildlife conservation, a Hyderabad-based gold jeweller on Sunday adopted an Asian elephant at the Nehru Zoological Park for one year. He paid ₹ 5 lakh as adoption charges for the animal. According to The Siasat Daily, Umesh Agarwal, Managing Partner...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/economy/news/india-canada-cepa-may-ease-yellow-pea-lentil-imports-through-duty-cuts-126121300683_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/13/9343/full/1744397216-6683.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/12/full/1786520349-4164.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/economy/news/india-canada-cepa-may-ease-yellow-pea-lentil-imports-through-duty-cuts-126121300683_1.html">India-Canada CEPA may ease yellow pea, lentil imports through duty cuts</a></strong>
-      <p>India imported close to 5.77 million tonnes of pulses in FY26, of which yellow peas accounted for around 1.11 million tonnes (around 19.24 per cent) Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
+      <strong><a href="https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html">HSBC launches India&#x27;s first multi-currency bank account at GIFT City</a></strong>
+      <p>HSBC has launched India’s first multi-currency account at GIFT City (File Photo: Reuters) Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
     </td>
   </tr>
 </table>
@@ -168,10 +168,10 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-unveils-indias-road-doctor-just-like-doctors-identify-health-problems-this-rs-60-crore-vehicle-can-spot-road-damage-even-before-it-becomes-visible/articleshow/136704306.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-209332,resizemode-75,msid-136704306/industry/transportation/roadways/nitin-gadkari-unveils-indias-road-doctor-just-like-doctors-identify-health-problems-this-rs-60-crore-vehicle-can-spot-road-damage-even-before-it-becomes-visible.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/odisha-farmer-started-growing-arbi-on-1-5-acres-now-makes-over-rs-4-lakh-selling-his-produce-to-buyers-in-delhi-agra-and-mathura-250-farmers-across-seven-villages-join-in-to-build-a-supply-chain/articleshow/136731951.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-212860,resizemode-75,msid-136731951/news/new-updates/odisha-farmer-started-growing-arbi-on-1-5-acres-now-makes-over-rs-4-lakh-selling-his-produce-to-buyers-in-delhi-agra-and-mathura-250-farmers-across-seven-villages-join-in-to-build-a-supply-chain.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-unveils-indias-road-doctor-just-like-doctors-identify-health-problems-this-rs-60-crore-vehicle-can-spot-road-damage-even-before-it-becomes-visible/articleshow/136704306.cms">Nitin Gadkari unveils India&#x27;s &#x27;Road Doctor&#x27;</a></strong>
+      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/odisha-farmer-started-growing-arbi-on-1-5-acres-now-makes-over-rs-4-lakh-selling-his-produce-to-buyers-in-delhi-agra-and-mathura-250-farmers-across-seven-villages-join-in-to-build-a-supply-chain/articleshow/136731951.cms">Odisha farmer earns 4L growing arbi in 1.5 acres</a></strong>
       <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
@@ -179,22 +179,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html"><img src="https://www.livemint.com/lm-img/img/2026/12/13/1600x900/logo/Accenture_and_IIT_Delhi_Campus_Scene_1797174252741_8mDM_1797174255800_ykD2_f579ef30-e9f0-4176-a33b-808124b569dd_u1wD.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/indiaus-trade-deal-nears-finish-line-as-legal-negotiations-continue-11797261520508.html"><img src="https://www.livemint.com/lm-img/img/2026/12/14/1600x900/logo/India_Us_trade__1797266536949_hiPm_1797266537286_cLsi_89f105e5-ae71-4c14-b016-4142f2316371_tv52.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/accenture-withdraws-22-23-lpa-iit-job-offers-what-triggered-the-online-assessment-malpractice-row-what-is-the-case-11797173578389.html">Accenture withdraws  ₹22-23 LPA IIT job offers: What triggered the online assessment malpractice row? What is the case?</a></strong>
-      <p>Accenture has withdrawn the selection of some students recruited during final placement drives at the Indian Institutes of Technology (IITs), citing suspected assessment malpractice, leaving several graduates uncertain about their job prospects and prompting institutes to seek an explanation from the company, The Economic Times...</p>
+      <strong><a href="https://www.livemint.com/news/india/indiaus-trade-deal-nears-finish-line-as-legal-negotiations-continue-11797261520508.html">India-US trade deal nears finish line as legal negotiations continue</a></strong>
+      <p>Negotiations between India and the US on their bilateral trade agreement are in the final stages, with an announcement likely soon, Commerce Secretary Rajesh Agrawal said on Monday. However, formal signing could take another two to three months as the two sides complete the legal...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/data-analytics-business-key-to-hgs-growth-says-ceo-venkatesh-korla-126121300643_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/13/full/1797166802-4039.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/start-ups/melento-acquires-ai-startup-onecap-to-expand-finance-automation-offerings-126121401257_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/full/1797259123-277.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/companies/news/data-analytics-business-key-to-hgs-growth-says-ceo-venkatesh-korla-126121300643_1.html">Data analytics business key to HGS growth, says CEO Venkatesh Korla</a></strong>
-      <p>Hinduja Global Solutions is looking to expand its higher-margin data and technology business as AI-led productivity gains put revenue pressure on its traditional contact centre operations.</p>
+      <strong><a href="https://www.business-standard.com/companies/start-ups/melento-acquires-ai-startup-onecap-to-expand-finance-automation-offerings-126121401257_1.html">Melento acquires AI startup OneCap to expand finance automation offerings</a></strong>
+      <p>The contract automation platform, formerly SignDesk, will integrate OneCap&#x27;s AI agents, which have processed over 1.8 million transactions worth more than ₹21,000 crore.</p>
     </td>
   </tr>
 </table>
@@ -208,19 +208,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/pepsico-aims-to-double-india-business-in-5-years-commits-rs-5-700-crore-investment-by-2030-12458668#publisher=newsstand">PepsiCo Aims To Double India Business In 5 Years, Commits Rs 5,700 Crore Investment By 2030</a></strong>
-      <p>PepsiCo is also looking to improve its product mix, optimise trade spending and introduce products across price points. Its India and South Asia business reported revenue of Rs 9,789 crore and profit after tax of Rs 905 crore for calendar year 2025.</p>
+      <strong><a href="https://www.ndtv.com/india-news/in-rg-kar-case-high-court-seeks-records-meeting-minutes-on-hospital-repair-12463874#publisher=newsstand">In RG Kar Case, High Court Seeks Records, Meeting Minutes On Hospital Repair</a></strong>
+      <p>The Calcutta High Court has asked the Central Bureau of Investigation (CBI) to probe several unanswered questions surrounding the handling of the RG Kar rape and murder case.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/prakash-raj-lands-in-legal-trouble-over-alleged-remarks-against-pm-modi-amit-shah-in-telangana-8552883/"><img src="https://static.india.com/wp-content/uploads/2026/12/Dhurandhar-2-Review-2026-12-13T211440.752.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/technology/microsoft-goes-down-again-as-teams-outlook-onedrive-hit-by-new-azure-glitch-8553186/"><img src="https://static.india.com/wp-content/uploads/2026/10/microsoft.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/prakash-raj-lands-in-legal-trouble-over-alleged-remarks-against-pm-modi-amit-shah-in-telangana-8552883/">Prakash Raj lands in legal trouble over alleged remarks against PM Modi, Amit Shah in Telangana</a></strong>
-      <p>Actor Prakash Raj has found himself at the centre of a controversy following an event in Telangana. Known for his work in films as well as his outspoken views on public and political matters, the actor has now become part of a police case after...</p>
+      <strong><a href="https://www.india.com/technology/microsoft-goes-down-again-as-teams-outlook-onedrive-hit-by-new-azure-glitch-8553186/">Microsoft goes down again as Teams, Outlook, OneDrive hit by new Azure glitch</a></strong>
+      <p>After fixing its Azure cloud service earlier in the day which disrupted operations globally including in India, Microsoft applications such as Teams, Outlook and OneDrive also faced issues worldwide on Monday evening. These apps are part of the Microsoft 365 service, and faced problems due...</p>
     </td>
   </tr>
 </table>
@@ -250,29 +250,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/pm-modi-us-visit-live-updates-2026-miami-g20-summit-donald-trump-bilateral-meet-tim-cook-india-us-trade-deal-latest-news-101797169959586.html">PM Modi US visit LIVE updates: Prime Minister thanks Mark Carney as he concludes Canada visit, heads to Miami for G20</a></strong>
-      <p>PM Modi US visit LIVE updates: Prime Minister Narendra Modi is set to arrive in Miami for the G20 Summit, which will be attended by several world leaders, including US President Donald Trump and Chinese President Xi Jinping. The two-day summit will take place on...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/trump-strikes-a-thumbs-up-meloni-poses-for-a-selfie-pm-modi-s-g20-photo-roundup-in-florida-101797267214317.html">Trump strikes a thumbs-up, Meloni poses for a selfie: PM Modi’s G20 photo roundup in Florida</a></strong>
+      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd8/live/a0aaed90-f53e-11f1-a177-cdd300155b36.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&amp;at_campaign=rss">Buckingham Palace issued warning over Andrew bankers’ North Korea links</a></strong>
-      <p>David Rowland and the then-Prince Andrew at Royal Ascot, 2006 Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC. The Palace had been informed that Jonathan Rowland...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&amp;at_campaign=rss">Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns</a></strong>
+      <p>Sir Richard Knighton says the UK is increasing defence investment but it will &quot;take time to ready the armed forces&quot; to be prepared for conflict Russia is highly likely to intensify its attacks on Ukraine and hybrid warfare against Europe next year according to intelligence,...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/seven-mbbs-students-in-keralams-kochi-arrested-for-allegedly-ragging-junior/article71811215.ece"><img src="https://th-i.thgim.com/public/incoming/yibr34/article71811530.ece/alternates/LANDSCAPE_1200/Man-arrested-foGHBGTUGUN.3.jpg.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/andhra-pradesh/students-urged-to-stay-away-from-drugs/article71814448.ece"><img src="https://www.thehindu.com/theme/images/og-image.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/kerala/seven-mbbs-students-in-keralams-kochi-arrested-for-allegedly-ragging-junior/article71811215.ece">Seven MBBS students in Keralam’s Kochi arrested for allegedly ragging junior</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/andhra-pradesh/students-urged-to-stay-away-from-drugs/article71814448.ece">Students urged to stay away from drugs</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -280,11 +280,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/india-is-a-hindu-nation-rss-chief-mohan-bhagwat-calls-for-social-unity-and-discipline/articleshow/136704361.cms"><img src="https://static.toiimg.com/photo/msid-136704580,imgsize-151560.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/watch-pm-modi-trump-and-xis-power-walk-sets-stage-for-g20-summit/articleshow/136734830.cms"><img src="https://static.toiimg.com/photo/msid-136734928,imgsize-123758.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/india-is-a-hindu-nation-rss-chief-mohan-bhagwat-calls-for-social-unity-and-discipline/articleshow/136704361.cms">India is a ‘Hindu nation’: RSS chief Mohan Bhagwat calls for social unity and discipline</a></strong>
-      <p>RSS chief Mohan Bhagwat described India as a Hindu nation and urged society to organise for global guidance. In Muzaffarpur, Bhagwat said India’s philosophy of welfare placed responsibility on India to guide humanity. He called for development across social, educational, moral and spiritual spheres, while...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/watch-pm-modi-trump-and-xis-power-walk-sets-stage-for-g20-summit/articleshow/136734830.cms">Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit</a></strong>
+      <p>Watch: PM Modi, Trump and Xi&#x27;s power walk sets stage for G20 Summit</p>
     </td>
   </tr>
 </table>
@@ -293,19 +293,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/gujarat-gurdwara-razed-rahul-not-coming-to-visnagar-on-mon-cong-group-with-punjab-mps-to-visit-12458225#publisher=newsstand">Not Rahul Gandhi, Punjab Congress MPs To Visit Gujarat Amid Gurdwara Demolition Row</a></strong>
-      <p>On Monday morning, Congress delegation will visit the site in Visnagar where the gurdwara and temple were demolished, and meet with residents, including members of the Sikh and Hindu communities, Doshi added.</p>
+      <strong><a href="https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand">G20 Summit LIVE Updates: &#x27;We Will Fix The Whole World&#x27;: Trump At G20 Summit In Miami</a></strong>
+      <p>PM Modi US Visit LIVE Updates: The US will hand over the chairmanship of the G20 to the UK on Tuesday. Britain will hold the presidency in 2027.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/severe-cold-wave-in-himachal-pradesh-158-roads-closed-tabo-dips-to-10-3c-8552870/"><img src="https://static.india.com/wp-content/uploads/2026/12/Vehicles-covered-in-snow-after-fresh-snowfall-in-Keylong-Lahaul-and-Spiti-district-Himachal-Pradesh.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/traffic-advisory-chandigarh-traffic-police-announces-restrictions-on-dec-15-amid-kisan-morcha-protest-check-road-diversions-near-border-areas-8553175/"><img src="https://static.india.com/wp-content/uploads/2026/12/Kisan-Morcha-protest.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/severe-cold-wave-in-himachal-pradesh-158-roads-closed-tabo-dips-to-10-3c-8552870/">Severe cold wave in Himachal Pradesh: 158 roads closed, Tabo dips to -10.3°C</a></strong>
-      <p>Himachal weather update: Several parts of Himachal Pradesh reeled under a piercing cold wave on Sunday, with Tabo in tribal Lahaul and Spiti recording the state’s lowest minimum temperature at minus 10.3 degrees Celsius. As of Sunday evening, 158 roads, including three national highways, remained...</p>
+      <strong><a href="https://www.india.com/news/india/traffic-advisory-chandigarh-traffic-police-announces-restrictions-on-dec-15-amid-kisan-morcha-protest-check-road-diversions-near-border-areas-8553175/">Traffic Advisory: Chandigarh Traffic Police announces restrictions on Dec 15 amid Kisan Morcha protest – Check road diversions near border areas</a></strong>
+      <p>Chandigarh: Chandigarh Traffic Police issued a traffic advisory in view of the Kisan Mazdoor Morcha (KMM) dharna, which will be held on Monday. The police warned that traffic movement on border roads leading to Chandigarh may be regulated between 9 am and 5 pm. What...</p>
     </td>
   </tr>
 </table>
@@ -335,29 +335,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/missing-photographer-found-dead-2-days-after-boat-capsizes-during-photoshoot-in-keralam-101797175740147.html">Missing photographer found dead 2 days after boat capsizes during photoshoot in Keralam</a></strong>
-      <p>The body of a 39-year-old photographer, who went missing after a country boat carrying a wedding photoshoot team capsized in Thiruvallam, Keralam, was recovered from the Arabian Sea on Sunday, two days after the incident, officials said. Fisherfolk found the deceased, identified as Pradeep, a...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/modi-trump-xi-together-arrive-for-traditional-family-photo-in-miami-watch-101797264357797.html">Modi, Trump, Xi together arrive for traditional G20 family photo in Miami | Watch</a></strong>
+      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f68/live/c93888c0-f6f2-11f1-a11e-7d1d67700488.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a61f/live/f17d6e00-f6ec-11f1-8195-9b194497d3ab.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&amp;at_campaign=rss">Widespread damage seen in town of Baric after factory explosion</a></strong>
-      <p>There is destruction &quot;everywhere you look&quot; in the Serbian town affected by a deadly blast at an explosives factory on Saturday, the BBC&#x27;s Europe correspondent reports. Nick Beake is inside Baric, at a spot around 500m from the site of the factory, where the level...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c3grek95n90xo?at_medium=RSS&amp;at_campaign=rss">Woman raped by strangers after husband drugged her tells BBC it could happen to anyone</a></strong>
+      <p>Watch Joanne Young in BBC interview: &quot;I could have died&quot; Warning: this article contains distressing accounts of rape and sexual abuse Joanne Young, whose husband drugged and raped her for years and allowed other men to abuse her while unconscious, has said it could happen...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece"><img src="https://th-i.thgim.com/public/incoming/4ze0z7/article71810088.ece/alternates/LANDSCAPE_1200/Screenshot%202026-12-13%20111609.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/woman-arrested-with-over-500-grams-of-mdma/article71814313.ece"><img src="https://www.thehindu.com/theme/images/og-image.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece">PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/kerala/woman-arrested-with-over-500-grams-of-mdma/article71814313.ece">Woman arrested with over 500 grams of MDMA</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -365,11 +365,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/gaddar-smeared-on-bjp-mps-house-amid-up-ministers-quota-demand-for-nishads/articleshow/136704378.cms"><img src="https://static.toiimg.com/photo/msid-136704455,imgsize-66798.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/rescue-team-to-reach-trapped-workers-in-12-14-hours-bengal-cm-suvendu-on-asansol-mine-collapse/articleshow/136732251.cms"><img src="https://static.toiimg.com/photo/msid-136732317,imgsize-104776.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/gaddar-smeared-on-bjp-mps-house-amid-up-ministers-quota-demand-for-nishads/articleshow/136704378.cms">&#x27;Gaddar&#x27; smeared on BJP MP&#x27;s house amid UP minister&#x27;s quota demand for Nishads</a></strong>
-      <p>&#x27;Gaddar&#x27; smeared on BJP MP&#x27;s house amid UP minister&#x27;s quota demand for Nishads</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/rescue-team-to-reach-trapped-workers-in-12-14-hours-bengal-cm-suvendu-on-asansol-mine-collapse/articleshow/136732251.cms">&#x27;Rescue team to reach trapped workers in 12-14 hours&#x27;: Bengal CM Suvendu on Asansol mine collapse</a></strong>
+      <p>&#x27;Rescue team to reach trapped workers in 12-14 hours&#x27;: Bengal CM Suvendu on Asansol mine collapse</p>
     </td>
   </tr>
 </table>
@@ -378,19 +378,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/world-news/pm-modi-us-trump-meet-g20-summit-miami-putin-online-xi-dinner-us-india-trade-deal-hope-inside-trumps-g20-meet-12458604#publisher=newsstand">Putin On Zoom, Xi Dinner And India Trade Deal Hope: Inside Trump&#x27;s G20 Meet</a></strong>
-      <p>For India, the biggest question is whether a trade deal with the US gets done in Miami. US Ambassador to India Sergio Gor told NDTV&#x27;s Vishnu Som in Miami that news could arrive soon.</p>
+      <strong><a href="https://www.ndtv.com/world-news/g20-summit-contours-of-india-us-trade-deal-what-to-expect-from-pm-modi-trump-meet-12463875#publisher=newsstand">&#x27;Contours Of India-US Trade Deal&#x27;: What To Expect From PM Modi-Trump Meet</a></strong>
+      <p>According to sources who spoke to NDTV, the two countries are close to identifying the broad framework of an agreement. While the contours of a deal could emerge during the summit, the final trade agreement may take longer to complete.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-holiday-update-delhi-govt-declares-public-holiday-on-december-14-details-here-8552873/"><img src="https://static.india.com/wp-content/uploads/2026/12/350th-Shaheedi-Year-of-Shri-Guru-Tegh-Bahadur-Sahib-at-Red-Fort-complex-in-New-Delhi-on-Saturday.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/world/pm-modi-donald-trump-to-hold-bilateral-talks-on-g20-sidelines-details-inside-8553169/"><img src="https://static.india.com/wp-content/uploads/2026/12/PM-Modi-at-G20-Summit-Miami.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/delhi-holiday-update-delhi-govt-declares-public-holiday-on-december-14-details-here-8552873/">Delhi holiday update: Govt declares public holiday on December 14; details here</a></strong>
-      <p>Delhi holiday update: In a significant update for the residents of Delhi, the Rekha Gupta government has declared a public holiday on Monday, December 14, for the final day of a religious gathering marking the 350th martyrdom anniversary of Guru Tegh Bahadur Sahib. Announcing the...</p>
+      <strong><a href="https://www.india.com/news/world/pm-modi-donald-trump-to-hold-bilateral-talks-on-g20-sidelines-details-inside-8553169/">India-US trade deal LIVE updates: G20 meeting begins in Miami, PM Modi to meet Donald Trump</a></strong>
+      <p>Miami: Prime Minister Narendra Modi will meet US President Donald Trump on Monday afternoon on the sidelines of the 21st G20 Leaders’ Summit in Miami, the White House has confirmed, raising strong expectations of an announcement on the first tranche of the long-pending India-US Bilateral...</p>
     </td>
   </tr>
 </table>
@@ -420,29 +420,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/india-canada-trade-agreement-cepa-to-help-exporters-diversify-amid-us-tariff-uncertainty-experts-101797174368926.html">India-Canada trade deal to help Indian exporters diversify amid US tariff uncertainty: Experts</a></strong>
-      <p>Rajeev Jayaswal is a senior journalist, author and communication strategist with over three decades of experience covering India&#x27;s economy, energy, trade and public policy. He is Senior Editor at Hindustan Times and author of The Lobbyists, recognised for insightful reporting, in-depth analysis and policy-focused journalism....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/tech-snags-cause-upheaval-as-indigo-grounds-nearly-300-flights-amid-microsoft-azure-outage-meta-apps-suffer-glitch-101797261074249.html">Tech snags cause upheaval as IndiGo grounds nearly 300 flights amid Microsoft Azure outage, Meta apps suffer glitch</a></strong>
+      <p>Anushka Awasthi is a Content Producer at Hindustan Times, where she covers politics, geopolitics, and major national and international developments. She holds both a Bachelor&#x27;s and a Master&#x27;s degree in Journalism and Mass Communication from Guru Gobind Singh Indraprastha University (GGSIPU), New Delhi. Passionate about...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2617/live/cad3a8e0-f6f7-11f1-8356-f92457f632dc.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/157a/live/4beffa20-f787-11f1-8195-9b194497d3ab.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&amp;at_campaign=rss">Merit in BBC being funded by everyone, director general says</a></strong>
-      <p>Watch: BBC director general Matt Brittin says UK media in &quot;moment of real jeopardy&quot; There is merit in a BBC funded by everyone, director general Matt Brittin has told Sunday with Laura Kuenssberg. Asked about reports the corporation could be funded by a household levy...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&amp;at_campaign=rss">Watch Joanne Young in BBC interview: &#x27;I could have died&#x27;</a></strong>
+      <p>Warning: Contains distressing accounts of rape and sexual abuse Joanne Young, whose husband drugged and raped her for years and allowed other men to abuse her while unconscious, has shared her experience in an exclusive interview with BBC Newsnight. &quot;I truly believe this could happen...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece"><img src="https://www.thehindu.com/theme/images/og-image.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/elections/uttar-pradesh-assembly/bsps-decline-in-uttar-pradesh-brings-bipolar-polity-worries-for-bjp/article71814110.ece"><img src="https://th-i.thgim.com/public/incoming/cx1sr1/article71814355.ece/alternates/LANDSCAPE_1200/BMPLN_13-4-2014_19-39-41_MAYAVATIRALLY4.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/andhra-pradesh/heritage-foods-launches-75-crore-paneer-production-facility-in-tirupati/article71811247.ece">Heritage Foods launches ₹75-crore paneer production facility in Tirupati</a></strong>
+      <strong><a href="https://www.thehindu.com/elections/uttar-pradesh-assembly/bsps-decline-in-uttar-pradesh-brings-bipolar-polity-worries-for-bjp/article71814110.ece">BSP’s decline in Uttar Pradesh brings bipolar polity worries for BJP</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -450,11 +450,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/deserve-to-be-called-traitors-cong-leader-surjewala-slams-delimitation-supporters/articleshow/136703967.cms"><img src="https://static.toiimg.com/photo/msid-136704084,imgsize-819498.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/bjp-harps-on-gains-oppn-counts-its-pains-5-ways-delimitation-could-impact-2027-up-polls/articleshow/136729181.cms"><img src="https://static.toiimg.com/photo/msid-136730560,imgsize-1113674.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/deserve-to-be-called-traitors-cong-leader-surjewala-slams-delimitation-supporters/articleshow/136703967.cms">&#x27;Deserve to be called traitors&#x27;: Cong leader Surjewala slams delimitation supporters</a></strong>
-      <p>Randeep Surjewala called supporters of the delimitation bill traitors, alleging it would reduce communities&#x27; representation. He linked the bill to women&#x27;s reservation and said Congress supported its legislation in Parliament. Surjewala replied to Union minister Kiren Rijiju, who criticized opponents of expanding women&#x27;s representation in...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/bjp-harps-on-gains-oppn-counts-its-pains-5-ways-delimitation-could-impact-2027-up-polls/articleshow/136729181.cms">BJP harps on gains, oppn counts its pains: 5 ways delimitation could impact 2027 UP polls</a></strong>
+      <p>Delimitation may not come into effect before the 2027 UP elections, but it is already shaping the poll narrative. While the BJP is highlighting the benefits of the exercise, the parliamentary debate has brought SP-Congress differences to the fore and put Owaisi and Chandrashekhar Azad...</p>
     </td>
   </tr>
 </table>
@@ -463,19 +463,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/jd-u-will-follow-nitishs-instructions-to-the-letter-sanjay-kumar-jha-12457634#publisher=newsstand">JDU Will Follow Nitish Kumar&#x27;s Instructions To The Letter: Sanjay Jha</a></strong>
-      <p>The Rajya Sabha MP was also asked about the prospects of state Health Minister Nishant Kumar, the party supremo&#x27;s son who has entered politics barely a year ago.</p>
+      <strong><a href="https://www.ndtv.com/world-news/microsoft-365-services-hit-by-network-disruption-hours-after-azure-storage-outage-12463648#publisher=newsstand">Microsoft 365 Services Hit By Network Disruption Hours After Azure Storage Outage</a></strong>
+      <p>Downdetector shows a massive spike in outages linked to Microsoft 365 in recent hours, while there is no indication yet that it impacted India services.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/world/trump-made-this-proposal-putin-to-join-g20-summit-remotely-in-miami-united-states-8552859/"><img src="https://static.india.com/wp-content/uploads/2026/04/Vladimir-Putin-8.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/indigo-flight-disruptions-indian-railways-announces-6-special-trains-on-delhi-mumbai-delhi-patna-routes-8553165/"><img src="https://static.india.com/wp-content/uploads/2026/12/IndiGo-flight-disruptions.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/world/trump-made-this-proposal-putin-to-join-g20-summit-remotely-in-miami-united-states-8552859/">‘Trump made this proposal’: Putin to join G20 summit remotely in Miami, United States</a></strong>
-      <p>Moscow: In a significant global development, Russian President Vladimir Putin will participate in the upcoming G20 summit in the United States remotely, with technical arrangements currently being finalised with the organisers, the Kremlin confirmed on Sunday. According to Russia’s state-owned news agency TASS, Kremlin spokesperson...</p>
+      <strong><a href="https://www.india.com/news/india/indigo-flight-disruptions-indian-railways-announces-6-special-trains-on-delhi-mumbai-delhi-patna-routes-8553165/">IndiGo flight disruptions: Indian Railways announces 6 special trains on Delhi-Mumbai, Delhi-Patna routes</a></strong>
+      <p>IndiGo flight disruptions: Indian Railways on Monday announced that it is operating six special train services across key high-demand corridors, including New Delhi-Patna, New Delhi-Mumbai and Mumbai Central-Hazrat Nizamuddin to accommodate passengers affected by widespread IndiGo flight disruptions. In a social media post, Union Railway...</p>
     </td>
   </tr>
 </table>
@@ -505,19 +505,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/anant-singh-claims-daughter-shivangis-instagram-account-hacked-amid-rumours-about-her-marriage-101797168909607.html">Anant Singh claims daughter Shivangi&#x27;s Instagram account hacked amid rumours about her marriage</a></strong>
-      <p>Bihar MLA Anant Singh on Sunday dismissed speculation about alleged infidelity in his daughter&#x27;s marriage, claiming that her Instagram account had been hacked and misleading and objectionable content was being circulated through it. The Mokama legislator warned of strict legal action against those responsible for...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/supreme-court-to-monitor-neet-ug-2027-reforms-nta-says-ready-for-computer-based-test-101797264438203.html">Supreme Court to monitor NEET-UG 2027 reforms, NTA says ready for computer-based test</a></strong>
+      <p>The National Testing Agency (NTA) informed the Supreme Court on Monday that it is fully prepared to conduct NEET-UG 2027 as a computer-based test (CBT), even as it indicated that the Centre is yet to decide on the mode of conducting the examination, pending the...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a295/live/c5ec4d80-f6fe-11f1-8195-9b194497d3ab.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7899/live/49efc310-f7e4-11f1-a11e-7d1d67700488.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss">Christmas travel and last day for post: Your essential guide to the festive period</a></strong>
-      <p>No trains will run on Christmas Day, and very few will operate on Boxing Day Christmas is less than two weeks away. High streets are lit up, shops are blasting Wham! and you&#x27;ve had your first mince pie. While there&#x27;s plenty to look forward to,...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&amp;at_campaign=rss">Watch: Eamonn Holmes remembered as &#x27;titan of broadcasting&#x27; at his funeral</a></strong>
+      <p>The funeral of TV presenter Eamonn Holmes has taken place in Belfast. Holmes passed away on 10 December at the age of 67, after a career spanning decades that saw him present many well-known programmes like GMTV and This Morning. The BBC&#x27;s Northern Ireland correspondent...</p>
     </td>
   </tr>
 </table>
@@ -529,33 +529,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/416000/416010.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567027.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/420600/420642.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566176.html?ex_cid=OTC-RSS">Kusal Mendis re-enters IPL 2027 auction despite three-year PSL deal with Zalmi</a></strong>
-      <p>SLC requested him to re-enter the auction</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567027.html?ex_cid=OTC-RSS">ACB issues Hundred threat amid NOCs tussle with ECB</a></strong>
+      <p>Afghanistan board could &quot;withhold clearance&quot; to play in English competitions for likes of Rashid Khan and Noor Ahmad</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566876.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/422900/422958.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/402300/402333.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566876.html?ex_cid=OTC-RSS">South Africa bring in Breetzke and bowl; Bangladesh leave out Taskin</a></strong>
-      <p>South Africa left out Estenhuizen while Bangladesh brought in Khaled</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1566953.html?ex_cid=OTC-RSS">Brydon Carse comes in from the cold with Test, ODI squad recalls</a></strong>
+      <p>Seamer returns to selection following disciplinary issues in the summer</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1566827.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/417500/417526.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567017.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426600/426610.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1566827.html?ex_cid=OTC-RSS">Packed Test calendar a concern but IPL remains on Cummins&#x27; agenda</a></strong>
-      <p>Pat Cummins is aware that Australia have a crowded schedule of Test cricket, but said &quot;the plan&quot; was to be ready for the IPL, where he represents Sunrisers Hyderabad</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567017.html?ex_cid=OTC-RSS">Home-spun Lawrence faces test of his allround credentials</a></strong>
+      <p>Prospect of all-pace attack at the Wanderers means spin burden will belong to an unproven option</p>
     </td>
   </tr>
 </table>
@@ -565,5 +565,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (3) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (3) · **Times of India** (3) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-13.md`](archive/2026-12-13.md)
+- **Archive:** [`archive/2026-12-14.md`](archive/2026-12-14.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
