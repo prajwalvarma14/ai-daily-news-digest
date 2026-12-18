@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 17, 2026 · 02:06 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 18, 2026 · 01:58 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** Share Market: This Stock Jumps 10% After BlackRock, Raymond Buy Stake. Do You Own?
-> - **India.com:** Massive fire breaks out at building housing Election Commission Office in Kolkata, several feared trapped
+> - **NDTV:** "Surya Ast, Punjab CM Mast": Anurag Thakur's 'Alcohol' Jibe At Bhagwant Mann
+> - **India.com:** Tortured, humiliated: Woman dies 20 days after giving birth following fall from fourth floor – Here’s what happened?
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (17 Dec 2026)
+    title Stories by Topic (18 Dec 2026)
     "Business" : 12
     "General" : 30
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/stock-market-this-stock-jumps-10-after-blackrock-raymond-buy-stake-do-you-own-12477072#publisher=newsstand">Share Market: This Stock Jumps 10% After BlackRock, Raymond Buy Stake. Do You Own?</a></strong>
-      <p>BlackRock, Claypond Capital and Raymond collectively purchased approximately 1.76 crore shares of InCred Holdings on December 16.</p>
+      <strong><a href="https://www.ndtv.com/india-news/surya-ast-punjab-cm-mast-anurag-thakurs-alcohol-jibe-at-bhagwant-mann-12481942#publisher=newsstand">&quot;Surya Ast, Punjab CM Mast&quot;: Anurag Thakur&#x27;s &#x27;Alcohol&#x27; Jibe At Bhagwant Mann</a></strong>
+      <p>BJP MP Anurag Thakur today took a swipe at Punjab Chief Minister Bhagwant Singh Mann over his past linked to drinking, which Mann had earlier today said the BJP has been using as a topic to poke him since 2014.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/massive-fire-breaks-out-at-building-housing-election-commission-office-in-kolkata-several-feared-trapped-8554117/"><img src="https://static.india.com/wp-content/uploads/2026/12/kolkata-fire.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/tortured-humiliated-woman-dies-20-days-after-giving-birth-following-fall-from-fourth-floor-heres-what-happened-8554507/"><img src="https://static.india.com/wp-content/uploads/2026/12/surat-woman-suicide.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/massive-fire-breaks-out-at-building-housing-election-commission-office-in-kolkata-several-feared-trapped-8554117/">Massive fire breaks out at building housing Election Commission Office in Kolkata, several feared trapped</a></strong>
-      <p>Kolkata: Panic gripped Strand Road after a massive fire broke out at a multi-storey building in Kolkata on Thursday. The building houses the office of the West Bengal Chief Electoral Officer (CEO). Several people were feared trapped inside the structure. Police and fire tenders rushed...</p>
+      <strong><a href="https://www.india.com/news/india/tortured-humiliated-woman-dies-20-days-after-giving-birth-following-fall-from-fourth-floor-heres-what-happened-8554507/">Tortured, humiliated: Woman dies 20 days after giving birth following fall from fourth floor – Here’s what happened?</a></strong>
+      <p>Surat Shocker: A shocking incident has surfaced from Gujarat where a woman, who gave birth to a girl just 20 days ago, died after falling from her residential quarters in Surat. The woman, wife of an ONGC engineer, fell from the fourth floor on Wednesday....</p>
     </td>
   </tr>
 </table>
@@ -80,33 +80,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/markets/stocks/news/india-incs-likely-to-raise-over-60-billion-in-27-goldman-sachs/articleshow/136805656.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-99714,resizemode-75,msid-136805656/markets/stocks/news/india-incs-likely-to-raise-over-60-billion-in-27-goldman-sachs.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/sports/cricket/pathirana-joon-marsh-pakistan-the-rhyme-and-reason-behind-ipl-mini-auctions-mega-price-madness/articleshow/136840640.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-84264,resizemode-75,msid-136840640/news/sports/cricket/pathirana-joon-marsh-pakistan-the-rhyme-and-reason-behind-ipl-mini-auctions-mega-price-madness.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/markets/stocks/news/india-incs-likely-to-raise-over-60-billion-in-27-goldman-sachs/articleshow/136805656.cms">Goldman sees $60 bn coming to India’s equity markets</a></strong>
-      <p>Listen to this article in summarized format * Investments in securities are subject to market risks. These are indicative and should not be interpreted as investment advice or guaranteed returns. (You can now subscribe to our Economic Times WhatsApp channel ) (What&#x27;s moving Sensex and...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/sports/cricket/pathirana-joon-marsh-pakistan-the-rhyme-and-reason-behind-ipl-mini-auctions-mega-price-madness/articleshow/136840640.cms">Pathirana, Joon &amp;amp; Pak: The logic behind crazy deals</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/certified-in-india-sitharaman-urges-cas-to-build-global-trust-flags-opportunities-from-trade-pacts-11797494397488.html"><img src="https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Sitharaman_CA_1797494845386_IyUL_1797494850850_I1Fs_89ff5972-334f-4024-a318-8870adf458c8_utLr.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/lakshmi-venu-venu-srinivasan-tvs-family-dispute-11797570694661.html"><img src="https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/2-0-512925224-CJ1J8515aa-0_1680944680933_1797572817581_845m_4bc98cb4-5913-4a34-be94-8b94824b0cfa_6N9n.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/certified-in-india-sitharaman-urges-cas-to-build-global-trust-flags-opportunities-from-trade-pacts-11797494397488.html">&#x27;Certified in India&#x27;: Sitharaman urges CAs to build global trust, flags opportunities from trade pacts</a></strong>
-      <p>Finance Minister Nirmala Sitharaman on Wednesday called on Indian chartered accountants (CAs) to establish &quot;Certified in India&quot; as a globally recognised mark of trust in finance, saying the country&#x27;s expanding international trade ties could create new opportunities for the profession, PTI reported. Addressing the Institute...</p>
+      <strong><a href="https://www.livemint.com/news/india/lakshmi-venu-venu-srinivasan-tvs-family-dispute-11797570694661.html">TVS family dispute: Madras HC says transfer of disputed shares subject to its order</a></strong>
+      <p>In a relief to Lakshmi Venu in the TVS family assets dispute, the Madras High Court said on Friday that any transfer of the disputed shares would be subject to its decision on her interim plea seeking protection of her claimed one-third share. The court...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/17/9343/full/1790048651-6838.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/23/full/1782204533-7537.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html">Sebi, exchanges tighten action agains listed firms with fundamental issues</a></strong>
-      <p>The criteria for initiating action include companies whose registered office addresses are unknown, unverifiable or non-functional | Image: Bloomberg Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
+      <strong><a href="https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html">CRED narrows operating loss to ₹159 cr in FY26, revenue up 4% to ₹2,846 cr</a></strong>
+      <p>This is the third straight year in which it has grown revenue while cutting losses, CRED said in a statement. Fintech platform CRED on Friday reported a narrowing of its operating loss to ₹159 crore in FY26, while its consolidated operating revenue rose 4 per...</p>
     </td>
   </tr>
 </table>
@@ -124,33 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-electronics-exports-set-to-cross-50-billion-in-first-nine-months-led-by-smartphones/articleshow/136801276.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-45398,resizemode-75,msid-136801276/industry/cons-products/electronics/indias-electronics-exports-set-to-cross-50-billion-in-first-nine-months-led-by-smartphones.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/auto/india-car-safety-standards-bharat-ncap-2-global-ncap-crash-test-ratings/articleshow/136839626.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-77130,resizemode-75,msid-136839626/industry/auto/india-car-safety-standards-bharat-ncap-2-global-ncap-crash-test-ratings.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/cons-products/electronics/indias-electronics-exports-set-to-cross-50-billion-in-first-nine-months-led-by-smartphones/articleshow/136801276.cms">India&#x27;s electronics exports race towards $50 bn mark</a></strong>
-      <p>Listen to this article in summarized format iPhones power India&#x27;s electronics exports towards record $50 billion in nine months (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic...</p>
+      <strong><a href="https://economictimes.indiatimes.com/industry/auto/india-car-safety-standards-bharat-ncap-2-global-ncap-crash-test-ratings/articleshow/136839626.cms">India&#x27;s car-safety revolution has a global yardstick</a></strong>
+      <p>Listen to this article in summarized format Scoring systems: Bharat NCAP vs Global NCAP (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/planning-a-japan-trip-indian-couple-s-10-day-holiday-bill-comes-to-5-45-lakh-check-breakdown-11797493342260.html"><img src="https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/MixCollage-17-Dec-2026-01-30-PM-1822_1797494451110_wXFa_1797494458729_2Own_06dad297-8c48-4d4f-ae49-d6433415ebb0_5Jwo.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/blume-closes-2-400-crore-fund-bets-big-on-deeptech-and-ipo-exits-11797518167092.html"><img src="https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/e66a3eabe_1797526914371_ja2Z_1797526914498_kqwd_afa06bdd-83c0-473c-93c8-d9b3b179b407_Y1pq.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/trends/planning-a-japan-trip-indian-couple-s-10-day-holiday-bill-comes-to-5-45-lakh-check-breakdown-11797493342260.html">Planning a Japan trip? Indian couple’s 10-day holiday bill comes to  ₹5.45 lakh | Here&#x27;s a breakdown</a></strong>
-      <p>An Indian couple spent ₹ 5.45 lakh on a 10-day holiday in Japan , with flights, accommodation and shopping accounting for a significant portion of their budget. Instagram user Gagan Saini shared a detailed breakdown of the expenses, explaining how travelling during the autumn foliage...</p>
+      <strong><a href="https://www.livemint.com/news/blume-closes-2-400-crore-fund-bets-big-on-deeptech-and-ipo-exits-11797518167092.html">Blume closes  ₹2,400 crore fund, bets big on deeptech and IPO exits</a></strong>
+      <p>Early-stage venture capital firm Blume Ventures has closed its fifth fund at ₹ 2,400 crore ($260 million), backed by a growing pool of institutional investors, including the government’s Research, Development and Innovation (RDI) Fund, as it doubles down on deeptech investments and bets on public...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/india-news/bengal-chinakuri-coal-mine-blast-death-toll-rises-to-33-126121700537_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/17/9343/full/1797494067-4009.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/bse-seeks-adani-enterprises-response-over-reports-of-airline-venture-126121800317_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/18/9343/full/1722341482-448.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/india-news/bengal-chinakuri-coal-mine-blast-death-toll-rises-to-33-126121700537_1.html">Bengal coal mine blast: 15 more bodies located, death toll rises to 33</a></strong>
-      <p>Ambulances carrying bodies of miners leave during a search and rescue operation for miners who remain trapped after an explosion at the Chinakuri No. 3 Colliery near Asansol, West Bengal, India, December 16, 2026 | REUTERS Don&#x27;t miss the most important news and views of...</p>
+      <strong><a href="https://www.business-standard.com/companies/news/bse-seeks-adani-enterprises-response-over-reports-of-airline-venture-126121800317_1.html">BSE seeks Adani Enterprises&#x27; response over reports of airline venture</a></strong>
+      <p>Adani Enterprises had denied the reports in a July 24 exchange filing, stating that the company was not evaluating any proposal to enter the airline business | Image: Bloomberg Don&#x27;t miss the most important news and views of the day. Get them on our Telegram...</p>
     </td>
   </tr>
 </table>
@@ -168,10 +168,10 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-169658,resizemode-75,msid-136807477/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/psl-karachi-kings-owner-salman-iqbal-faces-rape-sexual-assault-allegations-in-las-vegas-woman-allege-pakistan-media-tycoon-grabbed-and-bite-her-chest/articleshow/136843227.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-86566,resizemode-75,msid-136843227/news/new-updates/psl-karachi-kings-owner-salman-iqbal-faces-rape-sexual-assault-allegations-in-las-vegas-woman-allege-pakistan-media-tycoon-grabbed-and-bite-her-chest.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms">Reliance, ONGC, Repsol ink deal for Venezuela oil</a></strong>
+      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/psl-karachi-kings-owner-salman-iqbal-faces-rape-sexual-assault-allegations-in-las-vegas-woman-allege-pakistan-media-tycoon-grabbed-and-bite-her-chest/articleshow/136843227.cms">PSL team owner Salman faces rape charges in US</a></strong>
       <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
@@ -179,22 +179,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/who-is-satheesh-reddy-former-drdo-chief-behind-mission-shakti-elected-aiaa-fellow-only-the-second-indian-in-90-years-11797493223479.html"><img src="https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Reddy_1797493249828_MqcR_1797493258455_0IC7_bc0f02da-fc98-437b-a710-0d79fa939b92_m4OS.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/us-news/trump-faces-major-rebuff-as-congress-overrides-veto-on-epstein-transparency-act-ii-what-happens-next-explained-11797556644473.html"><img src="https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/US-POLITICS-DIPLOMACY-G20-133_1797556921538_YvAm_1797556937436_Sqzr_f4a4e2aa-a791-46a1-81fd-b2ad464bf6bf_ksEI.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/who-is-satheesh-reddy-former-drdo-chief-behind-mission-shakti-elected-aiaa-fellow-only-the-second-indian-in-90-years-11797493223479.html">Who is Satheesh Reddy? Former DRDO chief behind Mission Shakti elected AIAA Fellow, only the second Indian in 90 years</a></strong>
-      <p>Former Defence Research and Development Organisation (DRDO) chief G Satheesh Reddy was elected as on of the 2027 Fellows of the American Institute of Aeronautics and Astronautics (AIAA), a US-based aerospace professional society. The 2027 AIAA Fellow induction ceremony is scheduled to be held in...</p>
+      <strong><a href="https://www.livemint.com/news/us-news/trump-faces-major-rebuff-as-congress-overrides-veto-on-epstein-transparency-act-ii-what-happens-next-explained-11797556644473.html">Trump faces major rebuff as Congress overrides veto on Epstein Transparency Act II: What happens next? Explained</a></strong>
+      <p>The Trump administration may soon try to block a bill that seeks to compel the release of more records on Jeffrey Epstein in court, Reuters reported Thursday. The development is expected after Congressional Republicans rebelled against President Donald Trump on Thursday, joining Democrats to override...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/finance/news/banks-face-worst-cash-crunch-in-21-months-as-corporate-tax-outflows-rise-126121700524_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/17/9343/full/1779269254-6196.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/18/9343/full/1797574326-8202.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/finance/news/banks-face-worst-cash-crunch-in-21-months-as-corporate-tax-outflows-rise-126121700524_1.html">Banks face worst cash crunch in 21 months as corporate tax outflows rise</a></strong>
-      <p>The cash squeeze has pushed up overnight borrowing costs, a key gauge of monetary policy transmission for the central bank | Image: Bloomberg Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
+      <strong><a href="https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html">Fee squeeze leaves bankers with little to cheer amid India&#x27;s IPO boom</a></strong>
+      <p>India’s IPOs have raised a record ₹1.99 trillion ($21.6 billion) this year, according to data compiled by Bloomberg, marking a third consecutive annual high | Image: Bloomberg Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel First...</p>
     </td>
   </tr>
 </table>
@@ -208,19 +208,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/stock-market-this-stock-jumps-10-after-blackrock-raymond-buy-stake-do-you-own-12477072#publisher=newsstand">Share Market: This Stock Jumps 10% After BlackRock, Raymond Buy Stake. Do You Own?</a></strong>
-      <p>BlackRock, Claypond Capital and Raymond collectively purchased approximately 1.76 crore shares of InCred Holdings on December 16.</p>
+      <strong><a href="https://www.ndtv.com/india-news/surya-ast-punjab-cm-mast-anurag-thakurs-alcohol-jibe-at-bhagwant-mann-12481942#publisher=newsstand">&quot;Surya Ast, Punjab CM Mast&quot;: Anurag Thakur&#x27;s &#x27;Alcohol&#x27; Jibe At Bhagwant Mann</a></strong>
+      <p>BJP MP Anurag Thakur today took a swipe at Punjab Chief Minister Bhagwant Singh Mann over his past linked to drinking, which Mann had earlier today said the BJP has been using as a topic to poke him since 2014.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/massive-fire-breaks-out-at-building-housing-election-commission-office-in-kolkata-several-feared-trapped-8554117/"><img src="https://static.india.com/wp-content/uploads/2026/12/kolkata-fire.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/tortured-humiliated-woman-dies-20-days-after-giving-birth-following-fall-from-fourth-floor-heres-what-happened-8554507/"><img src="https://static.india.com/wp-content/uploads/2026/12/surat-woman-suicide.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/massive-fire-breaks-out-at-building-housing-election-commission-office-in-kolkata-several-feared-trapped-8554117/">Massive fire breaks out at building housing Election Commission Office in Kolkata, several feared trapped</a></strong>
-      <p>Kolkata: Panic gripped Strand Road after a massive fire broke out at a multi-storey building in Kolkata on Thursday. The building houses the office of the West Bengal Chief Electoral Officer (CEO). Several people were feared trapped inside the structure. Police and fire tenders rushed...</p>
+      <strong><a href="https://www.india.com/news/india/tortured-humiliated-woman-dies-20-days-after-giving-birth-following-fall-from-fourth-floor-heres-what-happened-8554507/">Tortured, humiliated: Woman dies 20 days after giving birth following fall from fourth floor – Here’s what happened?</a></strong>
+      <p>Surat Shocker: A shocking incident has surfaced from Gujarat where a woman, who gave birth to a girl just 20 days ago, died after falling from her residential quarters in Surat. The woman, wife of an ONGC engineer, fell from the fourth floor on Wednesday....</p>
     </td>
   </tr>
 </table>
@@ -250,29 +250,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/women-forced-to-do-sit-ups-for-collecting-wood-madhya-pradesh-balaghat-video-dipke-cm-orders-probe-101797493527133.html">Five women ‘forced to do sit-ups for collecting wood’ in Madhya Pradesh, video sparks outrage; CM orders probe</a></strong>
-      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/india-to-become-global-supplier-for-sustainable-aviation-fuel-market-hardeep-singh-puri-101797580339259.html">India to become global supplier for sustainable aviation fuel market: Hardeep Singh Puri</a></strong>
+      <p>India is looking to emerge as a global supplier of sustainable aviation fuel (SAF), with the country having the potential to develop an annual production capacity of 84.76 crore litres, Petroleum and Natural Gas Minister Hardeep Singh Puri said on Friday, calling for greater price...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6e6/live/3431e7f0-fab0-11f1-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss">Poundland saved in last-minute rescue deal</a></strong>
-      <p>Poundland has been bought in a last-minute deal that will save thousands of jobs. The discount retailer collapsed into administration at the end of last month, putting more than 10,000 staff at risk. It has now been bought by Salim Patel, a little-known Blackburn-based property...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&amp;at_campaign=rss">&#x27;Judge me on the cost of living&#x27; says Burnham</a></strong>
+      <p>Voters should judge the government at the next general election on how it tackles the cost of living, the prime minister has said. Speaking to the BBC, Andy Burnham was addressing the response to his 10-year plan for Britain. &quot;When the time is right, we&#x27;ll...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/india-canada-trade-pact-interim-deal-with-us-key-takeaways-from-pm-modi-4-nation-tour/article71816765.ece"><img src="https://th-i.thgim.com/public/todays-paper/tp-national/w4mqlk/article71816022.ece/alternates/LANDSCAPE_1200/TH15-REVISED-PMGJ1GUDA09.7.jpg.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/nine-bjprss-workers-acquitted-in-2015-panoor-murder-case-in-keralam/article71830302.ece"><img src="https://th-i.thgim.com/public/news/national/kerala/1m00mt/article71830304.ece/alternates/LANDSCAPE_1200/court.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/india-canada-trade-pact-interim-deal-with-us-key-takeaways-from-pm-modi-4-nation-tour/article71816765.ece">India-EU Free Trade Agreement, interim agreement with U.S., Canada trade pact: Highlights of PM Modi’s four-nation tour</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/kerala/nine-bjprss-workers-acquitted-in-2015-panoor-murder-case-in-keralam/article71830302.ece">Nine BJP/RSS workers acquitted in 2015 Panoor murder case in Keralam</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -280,11 +280,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/a-dalits-life-is-not-cheap-rahul-gandhi-claims-justice-delayed-in-raebareli-lynching-case/articleshow/136812867.cms"><img src="https://static.toiimg.com/photo/msid-136812996,imgsize-176040.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/time-for-hindu-renaissance-himanta-raises-alarm-over-demography-change-in-assam/articleshow/136843879.cms"><img src="https://static.toiimg.com/photo/msid-136844412,imgsize-172246.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/a-dalits-life-is-not-cheap-rahul-gandhi-claims-justice-delayed-in-raebareli-lynching-case/articleshow/136812867.cms">&#x27;A Dalit&#x27;s life is not cheap&#x27;: Rahul Gandhi claims justice delayed in Raebareli lynching case</a></strong>
-      <p>&#x27;A Dalit&#x27;s life is not cheap&#x27;: Rahul Gandhi claims justice delayed in Raebareli lynching case</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/time-for-hindu-renaissance-himanta-raises-alarm-over-demography-change-in-assam/articleshow/136843879.cms">&#x27;Time for Hindu renaissance&#x27;: Himanta raises alarm over demography change in Assam</a></strong>
+      <p>&#x27;Time for Hindu renaissance&#x27;: Himanta raises alarm over demography change in Assam</p>
     </td>
   </tr>
 </table>
@@ -293,19 +293,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/gta-vi-to-007-top-5-aaa-games-that-gamers-couldnt-ignore-in-2026-12477119#publisher=newsstand">GTA VI To 007: Top 5 &#x27;AAA&#x27; Games That Gamers Couldn&#x27;t Ignore In 2026</a></strong>
-      <p>From the long-awaited GTA VI to James Bond&#x27;s return in 007 First Light, 2026 gave gamers plenty to celebrate. Here are five AAA games that grabbed the spotlight with their stories, action and gameplay.</p>
+      <strong><a href="https://www.ndtv.com/telangana-news/newborn-found-abandoned-in-bush-in-telangana-locals-say-they-will-adopt-her-12481965#publisher=newsstand">Newborn Found Abandoned In Bush In Telangana, Locals Say They Will Adopt Her</a></strong>
+      <p>A Child Welfare Department employee, who visited the hospital to assess the infant&#x27;s condition, said the department was closely monitoring her health.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-noida-airports-in-india-north-india-imd-weather-update-fog-snowfall-indigo-spicejet-vistara-air-india-traffic-advisory-8554090/"><img src="https://static.india.com/wp-content/uploads/2026/10/flights-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/world/canada-visa-update-indian-business-travellers-to-get-visas-in-just-14-days-from-2027-check-eligibility-rules-india-trusted-business-visitors-pilot-8554473/"><img src="https://static.india.com/wp-content/uploads/2026/12/canada-visa-.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/delhi-noida-airports-in-india-north-india-imd-weather-update-fog-snowfall-indigo-spicejet-vistara-air-india-traffic-advisory-8554090/">Delhi, Noida airports witness flight disruptions as thick fog blankets North India; advisory issued</a></strong>
-      <p>New Delhi: National carrier IndiGo has issued a travel advisory warning passengers of possible flight disruptions due to dense fog and low visibility across parts of Delhi-NCR. The airline, in its statement, said that the visibility conditions over Noida had affected flight operations and urged...</p>
+      <strong><a href="https://www.india.com/news/world/canada-visa-update-indian-business-travellers-to-get-visas-in-just-14-days-from-2027-check-eligibility-rules-india-trusted-business-visitors-pilot-8554473/">Canada visa update: Indian business travellers to get visas in just 14 days from 2027; Check eligibility, rules</a></strong>
+      <p>Indian professionals working for selected companies could soon find it easier and faster to travel to Canada for business purposes. The Canadian government has announced a new programme under which most complete visitor visa applications from eligible business travellers in India will be processed within...</p>
     </td>
   </tr>
 </table>
@@ -335,29 +335,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/govt-tweaks-compensatory-afforestation-system-allows-fixed-2-year-approvals-to-speed-up-clearances-101797494638684.html">Govt tweaks compensatory afforestation system, allows fixed 2-year approvals to speed up clearances</a></strong>
-      <p>Jasjeev Gandhiok is an Assistant Editor with Hindustan Times, where he covers environment, climate change, the clean energy transition and wildlife at the National Bureau. Gandhiok has over a decade of experience in journalism and is based in Delhi. He has reported extensively on Delhi...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/gauri-lankesh-murder-case-11-accused-allowed-to-return-home-as-bengaluru-court-relaxes-bail-terms-101797580641102.html">Gauri Lankesh murder case: 11 accused allowed to return home as Bengaluru court relaxes bail terms</a></strong>
+      <p>The Bengaluru sessions court relaxed a bail condition restricting the 11 accused from leaving its jurisdiction, allowing them to return to their homes in Maharashtra and Karnataka.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss">Trump vetoes Epstein files bill minutes before deadline</a></strong>
-      <p>Watch: Moment Trump&#x27;s last-minute Epstein files veto arrives in Congress US President Donald Trump has vetoed a bill that would have forced his administration to release more files connected to the late convicted sex offender Jeffrey Epstein. The veto was announced 20 minutes before the...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss">Trump says he has &#x27;nothing to hide&#x27; after Congress overrides Epstein files veto</a></strong>
+      <p>Why Congress overriding Trumpâs veto on Epstein files bill is a rebuke of the president Donald Trump has said he has &quot;nothing to hide&quot; after the US Congress overrode the president&#x27;s veto of a bill forcing the release of more files related to the late...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/cpim-rallies-behind-guruvayur-mla-akbar-over-vande-mataram-protest/article71826142.ece"><img src="https://th-i.thgim.com/public/news/national/kerala/6dxwhv/article71826174.ece/alternates/LANDSCAPE_1200/Gopi.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-change-of-guard-and-the-churn-that-followed/article71829985.ece"><img src="https://th-i.thgim.com/public/incoming/onm9f0/article71830152.ece/alternates/LANDSCAPE_1200/PTI09_26_2026_000229B.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/kerala/cpim-rallies-behind-guruvayur-mla-akbar-over-vande-mataram-protest/article71826142.ece">CPI(M) rallies behind Guruvayur MLA Akbar over Vande Mataram protest</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-change-of-guard-and-the-churn-that-followed/article71829985.ece">Karnataka 2026: A change of guard, and the churn that followed</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -365,11 +365,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/dancing-around-potholes-bjp-karnataka-trolls-congress-government-with-ai-video-on-bengaluru-roads/articleshow/136812405.cms"><img src="https://static.toiimg.com/photo/msid-136812796,imgsize-1537097.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/manipur-girls-from-9-communities-pursue-dream-of-becoming-doctors-under-assam-rifles-safety-net/articleshow/136844089.cms"><img src="https://static.toiimg.com/photo/msid-136844188,imgsize-168342.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/dancing-around-potholes-bjp-karnataka-trolls-congress-government-with-ai-video-on-bengaluru-roads/articleshow/136812405.cms">Dancing around potholes: BJP Karnataka trolls Congress government with AI video on Bengaluru roads</a></strong>
-      <p>Dancing around potholes: BJP Karnataka trolls Congress government with AI video on Bengaluru roads</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/manipur-girls-from-9-communities-pursue-dream-of-becoming-doctors-under-assam-rifles-safety-net/articleshow/136844089.cms">Manipur girls from 9 communities pursue dream of becoming doctors under Assam Rifles safety net</a></strong>
+      <p>Since 2022-23, the Assam Rifles Centre of Educational Excellence (ARCEE) in Somsai has trained 169 girls, including 33 currently enrolled, with 101 securing college admissions.</p>
     </td>
   </tr>
 </table>
@@ -378,19 +378,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/artificial-intelligence/couldnt-tell-my-parents-i-was-proud-ex-anthropic-safety-lead-speaks-12477071#publisher=newsstand">&#x27;Couldn&#x27;t Look My Parents In The Eyes&#x27;: Ex-Anthropic Safety Lead Speaks</a></strong>
-      <p>The man who built Claude&#x27;s shields against bioweapons says the company lowered its own bar days before a launch, and that he earned stock worth millions every month while it happened.</p>
+      <strong><a href="https://www.ndtv.com/artificial-intelligence/move-over-voice-typing-claude-now-writes-your-replies-while-you-talk-12481898#publisher=newsstand">Move Over, Voice Typing. Claude Now Writes Your Replies While You Talk</a></strong>
+      <p>Hold a key, speak, and your words appear in your email or chat, in Hindi, Bengali, Tamil and nine other Indian languages too. It comes days after OpenAI&#x27;s Skydive.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/rajasthan-panchayat-election-results-202-winners-list-bjp-congress-zila-parshad-panchayat-samiti-vasundhara-raje-bhajanlal-sharma-ashok-gehlot-sachin-pilot-baran-kota-sri-ganganagar-karau-8554067/"><img src="https://static.india.com/wp-content/uploads/2026/12/Rajasthan-Voting-Landmark-Composite.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/kept-quiet-for-the-alliance-now-its-important-to-tell-the-truth-sharad-pawars-party-hits-back-at-rahul-gandhi-8554480/"><img src="https://static.india.com/wp-content/uploads/2024/08/FotoJet-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/rajasthan-panchayat-election-results-202-winners-list-bjp-congress-zila-parshad-panchayat-samiti-vasundhara-raje-bhajanlal-sharma-ashok-gehlot-sachin-pilot-baran-kota-sri-ganganagar-karau-8554067/">Rajasthan Panchayat Election Results 2026 Winners List: BSP leads in Baran, Congress in Kota and Sri Ganganagar</a></strong>
-      <p>New Delhi: Counting of votes for Zila Parishad and Panchayat Samiti members is underway in Baran, Kota, Sri Ganganagar and Karauli districts under the 2026 Panchayati Raj elections in Rajasthan. The ccounting started at 8 am. In Baran, attention is focused on the results of...</p>
+      <strong><a href="https://www.india.com/news/india/kept-quiet-for-the-alliance-now-its-important-to-tell-the-truth-sharad-pawars-party-hits-back-at-rahul-gandhi-8554480/">‘Kept quiet for the alliance, now it’s important to tell the truth’: Sharad Pawar’s party hits back at Rahul Gandhi</a></strong>
+      <p>Congress leader Rahul Gandhi’s allegations of corruption against Sharad Pawar and other opposition parties have intensified the rift within the NDA alliance. The Nationalist Congress Party (NCP) (SP) on Friday sharply retorted to Rahul Gandhi’s statement, calling it “highly insulting” and accusing the Congress of...</p>
     </td>
   </tr>
 </table>
@@ -420,29 +420,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/new-policy-soon-in-assam-certain-categories-to-be-made-ineligible-for-govt-land-allocation-cm-101797494278638.html">New policy soon in Assam, certain categories to be made ineligible for govt land allocation: CM</a></strong>
-      <p>Guwahati, Assam Chief Minister Himanta Biswa Sarma on Thursday announced that a revised land policy for the state would soon be announced, making certain categories of people ineligible for allocation of government land. He said the administration would strictly abide by the law in case...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/india-all-out-to-nab-every-fugitive-amit-shah-after-deportation-of-jahnvi-malik-kunal-mahajan-in-rohtak-dhaba-shootout-101797580187112.html">&#x27;India all out to nab every fugitive&#x27;: Amit Shah after deportation of Jahnvi Malik, Kunal Mahajan in Rohtak dhaba shootout</a></strong>
+      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2642/live/376d12a0-f9e8-11f1-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2512/live/638d3100-fab8-11f1-83aa-1be806eb3ef7.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&amp;at_campaign=rss">Interest rate vote on knife-edge ahead of decision</a></strong>
-      <p>The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision. Most analysts and traders are expecting a pre-Christmas hike in the UK&#x27;s base rate from 4% to 4.25%, which influences the...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss">Analysis: Trump faces onslaught from Congress in preview of what&#x27;s to come</a></strong>
+      <p>Watch: Republicans and Democrats slam Trump&#x27;s Epstein veto Donald Trump just got a hint of what an adversarial Congress feels like. For almost two years, Republicans in the House of Representatives and Senate have laboured to advance the US president&#x27;s policy agenda â cutting taxes,...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/maharashtra/every-day-six-rights-complaints-are-raised-about-police-in-maharashtra-india-justice-report/article71825971.ece"><img src="https://th-i.thgim.com/public/news/international/lveca7/article71826365.ece/alternates/LANDSCAPE_1200/IJR1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/punjab/shop-roof-collapse-sparks-blast-scare-on-amritsars-tarn-taran-road/article71830307.ece"><img src="https://th-i.thgim.com/public/incoming/7zxc5j/article71830344.ece/alternates/LANDSCAPE_1200/20261218036L.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/maharashtra/every-day-six-rights-complaints-are-raised-about-police-in-maharashtra-india-justice-report/article71825971.ece">Every day six people complain about police in Maharashtra: India Justice Report</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/punjab/shop-roof-collapse-sparks-blast-scare-on-amritsars-tarn-taran-road/article71830307.ece">Shop roof collapse sparks blast scare on Amritsar&#x27;s Tarn Taran Road</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -450,11 +450,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/chinese-bulk-carrier-sinks-in-gulf-of-aden-two-indians-among-four-missing/articleshow/136810615.cms"><img src="https://static.toiimg.com/photo/msid-136810655,imgsize-45146.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/my-heart-belongs-to-india-ex-ipl-chief-lalit-modi-now-a-british-citizen-says-he-is-dying-to-return/articleshow/136843051.cms"><img src="https://static.toiimg.com/photo/msid-136843513,imgsize-101004.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/chinese-bulk-carrier-sinks-in-gulf-of-aden-two-indians-among-four-missing/articleshow/136810615.cms">Chinese bulk carrier sinks in Gulf of Aden; two Indians among four missing</a></strong>
-      <p>Chinese bulk carrier sinks in Gulf of Aden; two Indians among four missing</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/my-heart-belongs-to-india-ex-ipl-chief-lalit-modi-now-a-british-citizen-says-he-is-dying-to-return/articleshow/136843051.cms">&#x27;My heart belongs to India&#x27;: Ex-IPL chief Lalit Modi, now a British citizen, says he is &#x27;dying&#x27; to return</a></strong>
+      <p>&#x27;My heart belongs to India&#x27;: Ex-IPL chief Lalit Modi, now a British citizen, says he is &#x27;dying&#x27; to return</p>
     </td>
   </tr>
 </table>
@@ -463,19 +463,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/telangana-cracks-down-on-drug-traffickers-nigerian-man-handed-over-to-up-cops-12477053#publisher=newsstand">Telangana Cracks Down On Drug Traffickers, Nigerian Man Handed Over To UP Cops</a></strong>
-      <p>EAGLE Force facilitated the handover of Nigerian national Godwin Ezinne Precious alias Uzoigwe Precious Ezinne to a police team from Gautam Buddh Nagar Commissionerate.</p>
+      <strong><a href="https://www.ndtv.com/business-news/artificial-intelligence-war-and-supply-chain-risks-inside-corporate-indias-new-challenge-12481782#publisher=newsstand">AI, War And Supply Chain Risks: Inside Corporate India&#x27;s New Challenge</a></strong>
+      <p>The year 2026 has exposed a new danger for Indian businesses. Wars can choke supply chains, hackers can steal sensitive data, and AI can turn misinformation into a corporate crisis.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/cm-vijay-to-give-over-120-suvs-to-tamil-nadu-mlas-dmk-raises-debt-concerns-8554062/"><img src="https://static.india.com/wp-content/uploads/2026/12/vijay-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/sambhal-mosque-dispute-sc-refuses-to-interfere-with-local-courts-order-for-mosque-survey-allows-trial-to-proceed-8554468/"><img src="https://static.india.com/wp-content/uploads/2026/12/sambhal-mosque.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/cm-vijay-to-give-over-120-suvs-to-tamil-nadu-mlas-dmk-raises-debt-concerns-8554062/">CM Vijay to give over 120 SUVs to Tamil Nadu MLAs, DMK raises state debt concerns</a></strong>
-      <p>Chennai: Tamil Nadu Chief Minister and TVK Chief Joseph Vijay is going to give more than 123 SUVs to MLAs and the ruling party says the move is aimed at helping legislators serve people better and reduce corruption. However, the scheme has triggered a major...</p>
+      <strong><a href="https://www.india.com/news/india/sambhal-mosque-dispute-sc-refuses-to-interfere-with-local-courts-order-for-mosque-survey-allows-trial-to-proceed-8554468/">Sambhal Mosque dispute: SC refuses to interfere with local court’s order for mosque survey, allows trial to proceed</a></strong>
+      <p>Sambhal Mosque Dispute: In the latest development in the Sambhal Mosque case, the Supreme Court on Friday preferred not to interfere with the civil court’s order in connection with the survey of Shahi Jama Masjid. A group of people claimed that the mosque was constructed...</p>
     </td>
   </tr>
 </table>
@@ -505,7 +505,7 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/slain-punjab-congress-leader-kamal-kishore-sharmas-son-alleges-security-lapse-mohali-police-refutes-threat-alert-101797490303138.html">Slain Punjab Congress leader Kamal Kishore Sharma’s son alleges security lapse; Mohali police refutes threat alert</a></strong>
+      <strong><a href="https://www.hindustantimes.com/india-news/403-their-403-ours-akhilesh-yadav-shares-update-on-samajwadi-party-congress-seat-sharing-in-up-elections-101797579573932.html">‘403 their, 403 ours’: Akhilesh Yadav shares update on Samajwadi Party-Congress seat-sharing in UP elections</a></strong>
       <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
     </td>
   </tr>
@@ -513,11 +513,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9f0/live/bd551e70-f953-11f1-a11e-7d1d67700488.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/327b/live/22f89710-faa9-11f1-83aa-1be806eb3ef7.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&amp;at_campaign=rss">Britain&#x27;s tap water is overwhelmingly safe. So why are some people worried?</a></strong>
-      <p>Britain&#x27;s tap water is overwhelmingly safe. So why are some people worried? In May 2024, Tanya Matthews and her family fell sick, all with &quot;horrendous&quot; stomach cramps. &quot;I&#x27;ve never suffered anything like it in my life,&quot; she says. Even now she says she still experiences...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss">Drivers risking lives for online views at illegal street races and car meets, police warn</a></strong>
+      <p>Drivers risking lives for views, police warn Unauthorised car meet-ups are becoming &quot;more and more dangerous&quot; as drivers attempt high-speed stunts to post on social media, a police force has told the BBC. West Midlands Police said illicit meets, where car enthusiasts gather to show...</p>
     </td>
   </tr>
 </table>
@@ -529,33 +529,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426700/426788.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426831.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS">Tribe makes Test debut at Wanderers as Smith is ruled out with illness</a></strong>
-      <p>More upheaval in England squad as 22-year-old makes last-minute debut</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567530.html?ex_cid=OTC-RSS">Plimmer century aces chase as New Zealand take 1-0 lead</a></strong>
+      <p>Bangladesh could not put up much of a fight after scoring 224 in the opening ODI</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426700/426725.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426833.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567408.html?ex_cid=OTC-RSS">Kishan on Siraj: &#x27;We all feel for him and we all want him to get those wickets&#x27;</a></strong>
-      <p>The India batter also spoke about his blinder at deep midwicket and his partnership with Rohit Sharma</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567532.html?ex_cid=OTC-RSS">Henry ton, Campbelle 97 help West Indies level series against Pakistan</a></strong>
+      <p>The pair combined for a 187-run stand that set up a 39-run victory in the second ODI</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426700/426768.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426824.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS">Latham closes in on century as Australia are made to toil in Adelaide</a></strong>
-      <p>Australia&#x27;s revamped attack did not particularly threaten on a sedate surface after New Zealand chose to bat</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS">Duffy&#x27;s maiden fifty pushes New Zealand to 384</a></strong>
+      <p>Duffy made 63 while Nathan Smith made a career-best 47 to frustrate Australia with Starc and Swepson picking up three apiece</p>
     </td>
   </tr>
 </table>
@@ -565,5 +565,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (3) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (3) · **Times of India** (3) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-17.md`](archive/2026-12-17.md)
+- **Archive:** [`archive/2026-12-18.md`](archive/2026-12-18.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
