@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 19, 2026 · 01:36 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 20, 2026 · 01:55 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 13 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** Opinion: Excerpt | The Making Of 'Thalapathy': The Rahul Gandhi Factor Behind Vijay's Big Break
-> - **India.com:** Traffic Advisory: Delhi Police restrict several roads ahead of PM Modi’s visit – Check diversions and restrictions for December 19, 20
+> - **NDTV:** Maharashtra Man Hits 18-Year-Old Son's Head With Gas Cylinder, Kills Him Over Phone Use
+> - **India.com:** 9 killed after fire breaks out at furniture warehouse in Gujarat’s Surat; 2 severely injured
 > - **Zee News:** Opinion | A decade of Deepotsav: An exceptional confluence of efficiency and management
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (19 Dec 2026)
+    title Stories by Topic (20 Dec 2026)
     "Business" : 12
     "General" : 30
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/opinion/the-making-of-thalapathy-the-rahul-gandhi-factor-behind-vijays-big-break-12486322#publisher=newsstand">Opinion: Excerpt | The Making Of &#x27;Thalapathy&#x27;: The Rahul Gandhi Factor Behind Vijay&#x27;s Big Break</a></strong>
-      <p>By the time the Congress decided to stand behind Vijay, Rahul Gandhi had already spent nearly a year assessing his political potential.</p>
+      <strong><a href="https://www.ndtv.com/india-news/maharashtra-man-hits-18-year-old-sons-head-with-gas-cylinder-kills-him-over-phone-use-12489772#publisher=newsstand">Maharashtra Man Hits 18-Year-Old Son&#x27;s Head With Gas Cylinder, Kills Him Over Phone Use</a></strong>
+      <p>The accused reportedly struck his son on the head with a small gas cylinder, killing him on the spot, before dumping his body in a deep gorge at Kasara Ghat to destroy evidence.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-restrict-several-roads-ahead-of-pm-modis-visit-check-diversions-and-restrictions-for-december-19-20-ito-jangir-road-ddu-8554849/"><img src="https://static.india.com/wp-content/uploads/2026/12/traffic-advisory.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/9-killed-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat-2-severely-injured-8555099/"><img src="https://static.india.com/wp-content/uploads/2026/12/Fire-new.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-restrict-several-roads-ahead-of-pm-modis-visit-check-diversions-and-restrictions-for-december-19-20-ito-jangir-road-ddu-8554849/">Traffic Advisory: Delhi Police restrict several roads ahead of PM Modi’s visit – Check diversions and restrictions for December 19, 20</a></strong>
-      <p>Delhi Traffic Advisory: The Delhi Traffic Police has issued an advisory for Saturday and Sunday to manage traffic congestion ahead of the BJP’s two-day National Executive Committee meeting, which is scheduled to be held at Guru Gobind Singh Indraprastha University in Vishwas Nagar. Prime Minister...</p>
+      <strong><a href="https://www.india.com/news/india/9-killed-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat-2-severely-injured-8555099/">9 killed after fire breaks out at furniture warehouse in Gujarat’s Surat; 2 severely injured</a></strong>
+      <p>New Delhi: At least nine people died after a fire broke out at a furniture manufacturing unit in Gujarat’s Surat on Sunday. The police are suspecting that the victims may have died after inhaling toxic fumes. “A major fire incident has taken place in Surat....</p>
     </td>
   </tr>
 </table>
@@ -80,33 +80,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-187872,resizemode-75,msid-136871413/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka/articleshow/136891402.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-61154,resizemode-75,msid-136891402/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms">India&#x27;s IT dream is losing its entry-level jobs to AI</a></strong>
-      <p>Listen to this article in summarized format (Catch all the Business News , Breaking News , and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET ePaper online.</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/sports/cricket/character-conviction-gautam-gambhir-breaks-silence-after-odi-series-win-over-sri-lanka/articleshow/136891402.cms">Gambhir breaks silence after Sri Lanka win</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/sc-forms-nine-member-panel-to-examine-vantara-s-animal-acquisitions-all-you-need-to-know-about-the-alleged-violations-11797665310345.html"><img src="https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/Vantara-supreme-court_1797665677744_R5Gf_1797665677862_bciZ_78b5dd66-bc47-43d7-9aea-6f7317f6bceb_wKbb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/pm-modi-taps-into-avengers-doomsday-buzz-invokes-marvel-superheroes-to-highlight-india-s-growth-story-11797752282730.html"><img src="https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/Modi_Avengers_india_1797752486718_CNcr_1797752486819_FiYA_dada08d7-39f5-4252-bcf4-78bfe587d4c8_Vqgj.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/sc-forms-nine-member-panel-to-examine-vantara-s-animal-acquisitions-all-you-need-to-know-about-the-alleged-violations-11797665310345.html">SC forms nine-member panel to examine Vantara’s animal acquisitions: All you need to know about the alleged violations</a></strong>
-      <p>More than a year after Prime Minister Narendra Modi inaugurated Vantara, Reliance Industries&#x27; wildlife rescue, treatment and rehabilitation centre in Jamnagar, Gujarat, the Supreme Court on Friday constituted a nine-member Special Commission to examine allegations concerning animal acquisitions, wildlife imports and animal care at facilities...</p>
+      <strong><a href="https://www.livemint.com/news/india/pm-modi-taps-into-avengers-doomsday-buzz-invokes-marvel-superheroes-to-highlight-india-s-growth-story-11797752282730.html">PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story</a></strong>
+      <p>Prime Minister Narendra Modi has once again turned to pop culture and social media trends to engage with the country&#x27;s youth while highlighting India&#x27;s growth story and his government&#x27;s achievements. His latest social media post takes this approach of drawing on popular culture, including video...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/india-news/bengal-mine-blast-34-of-42-bodies-recovered-20-workers-feared-trapped-126121900090_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/19/9343/full/1797653609-4529.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/20/9343/full/1797684237-5187.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/india-news/bengal-mine-blast-34-of-42-bodies-recovered-20-workers-feared-trapped-126121900090_1.html">Bengal mine blast: 34 of 42 bodies recovered; 20 workers feared trapped</a></strong>
-      <p>Asansol: Officials at the site after rescue operations were halted due to a malfunction in the colliery&#x27;s exhaust fan at the Chinakuri No. 3 mine disaster site, near Asansol | PTI Rescue teams have reached areas where the remaining 20 workers are feared trapped inside...</p>
+      <strong><a href="https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html">Bengal mine disaster: 35 bodies retrieved, search on for company director</a></strong>
+      <p>The latest recovery takes the total number of bodies brought out of the mine and shifted to hospital to 35. Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel First Published: Dec 20 2026 | 12:04 PM...</p>
     </td>
   </tr>
 </table>
@@ -124,33 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/politics-and-nation/kharge-rahul-write-to-modi-seek-debate-on-adivasi-rights-and-sir-voter-deletions/articleshow/136871126.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-80616,resizemode-75,msid-136871126/news/politics-and-nation/kharge-rahul-write-to-modi-seek-debate-on-adivasi-rights-and-sir-voter-deletions.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/politics-and-nation/winter-session-rijiju-urges-smooth-parliament-proceedings-as-opposition-raises-50-issues/articleshow/136891448.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-157344,resizemode-75,msid-136891448/news/politics-and-nation/winter-session-rijiju-urges-smooth-parliament-proceedings-as-opposition-raises-50-issues.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/politics-and-nation/kharge-rahul-write-to-modi-seek-debate-on-adivasi-rights-and-sir-voter-deletions/articleshow/136871126.cms">Kharge, Rahul press PM for debate on two key issues</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/politics-and-nation/winter-session-rijiju-urges-smooth-parliament-proceedings-as-opposition-raises-50-issues/articleshow/136891448.cms">Rijiju urges parties to ensure smooth Winter Session</a></strong>
+      <p>(You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET ePaper online.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/trends/who-was-king-porus-why-pakistan-is-honouring-him-with-statue-in-jhelum-the-story-of-indian-ruler-who-fought-alexander-11797661596748.html"><img src="https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/Screenshot_2026-12-19_115526_1797661581005_vsyO_1797661590712_UNSg_627a9265-3d92-4272-867a-a53dd211c7e2_NJM4.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/lupin-sells-brazilian-arm-medquimica-for-40-million-heres-what-changes-11797745950491.html"><img src="https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/lupin_1797747219833_LxMw_1797747224700_b0uE_984d5eff-f87e-46ed-ade3-26222ead8d83_Jrwq.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/trends/who-was-king-porus-why-pakistan-is-honouring-him-with-statue-in-jhelum-the-story-of-indian-ruler-who-fought-alexander-11797661596748.html">Who was King Porus? Why Pakistan is honouring him with statue in Jhelum - The story of Indian ruler who fought Alexander</a></strong>
-      <p>Pakistan will honour an Indian ruler who fought Alexander the Great more than 2,300 years ago by constructing a monument in the city of Jhelum in Punjab province. The 18-foot sculpture of Raja Porus riding an elephant was created by Pakistani artist Abdullah Javed and...</p>
+      <strong><a href="https://www.livemint.com/news/india/lupin-sells-brazilian-arm-medquimica-for-40-million-heres-what-changes-11797745950491.html">Lupin sells Brazilian arm Medquimica for $40 million; here&#x27;s what changes</a></strong>
+      <p>Global pharma major Lupin Ltd has agreed to sell its Brazilian subsidiary, Medquimica Industria Farmaceutica Ltda, to Biolab Farma Genericos Ltda, a wholly owned subsidiary of Biolab &amp; Co, for $40 million. The transaction involves Lupin subsidiaries Nanomi B V and Lupin Atlantis Holdings S...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/apar-industries-to-invest-31-million-in-us-facility-create-280-jobs-126121900055_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/19/full/1797646822-8797.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/20/9343/full/1779078627-0957.jpeg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/companies/news/apar-industries-to-invest-31-million-in-us-facility-create-280-jobs-126121900055_1.html">Apar Industries to invest $31 million in US facility, create 280 jobs</a></strong>
-      <p>Operations of the South Carolina plant are expected to begin in the third quarter of 2027 | Image: Company website India&#x27;s cable and conductor manufacturer Apar Industries is starting US operations next year at its new facility in Spartanburg County in South Carolina with an...</p>
+      <strong><a href="https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html">MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt</a></strong>
+      <p>The company expects to receive an order from the National Company Law Tribunal (NCLT) on its capital reduction petition in the first or second week of February, following which it will file the red herring prospectus (RHP) Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is...</p>
     </td>
   </tr>
 </table>
@@ -168,33 +168,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet/articleshow/136866485.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-123458,resizemode-75,msid-136866485/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/sports/cricket/what-is-virat-kohli-worth-in-a-free-market-a-pakistan-super-league-owner-puts-it-at-50-million/articleshow/136887863.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-117120,resizemode-75,msid-136887863/news/sports/cricket/what-is-virat-kohli-worth-in-a-free-market-a-pakistan-super-league-owner-puts-it-at-50-million.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/company/corporate-trends/foreign-investors-ditch-old-favourites-of-dalal-street-stock-market-for-a-very-different-new-india-bet/articleshow/136866485.cms">&#x27;New India&#x27; story hiding in stocks foreigners love</a></strong>
-      <p>Listen to this article in summarized format FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/sports/cricket/what-is-virat-kohli-worth-in-a-free-market-a-pakistan-super-league-owner-puts-it-at-50-million/articleshow/136887863.cms">What is Virat Kohli worth? A PSL owner answers</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html"><img src="https://www.livemint.com/lm-img/img/2026/12/19/1600x900/logo/INDIA-BLAST-MINE-48_1797657653668_cdXC_1797657661702_NVmo_0bbc13d7-c906-490e-aa2c-21294d2cca91_Jyrx.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html"><img src="https://www.livemint.com/lm-img/img/2026/12/20/1600x900/logo/Asansol_blast_1797741667019_O8kd_1797741691159_LRbc_0f2d494a-1083-4e18-9a75-b2da91ff1bbd_B3gy.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html">Centre forms high level committee to probe Chinakuri mine explosion as death toll reaches 42</a></strong>
-      <p>New Delhi: The Union coal ministry has constituted a high-level committee to probe the explosion at Eastern Coalfields Ltd’s Chinakuri mine in West Bengal, where 42 people have reportedly died so far. The committee will examine the incident to ascertain the exact cause, nature and...</p>
+      <strong><a href="https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html">Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered</a></strong>
+      <p>The deadly explosion at West Bengal&#x27;s Chinakuri No. 3 underground coal mine has brought BKB Transport Private Limited under scrutiny over the mining contract it won and its links with Innovative Mining Projects Private Limited (IMPPL), the company that was extracting coal at the site...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-08/13/full/1786590420-1429.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/industry/news/fmcg-sector-eyes-consumption-recovery-in-2027-as-rural-demand-improves-126122000189_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/20/9343/full/1789581371-3768.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html">US sanctions two Indian companies, three executives over Iran oil trade</a></strong>
-      <p>The OFAC also issued a general license authorising the wind-down of transactions involving newly sanctioned Mumbai-based U M Khona and Co | Image Credit: Bloomberg The US has imposed sanctions on an India-based customs broker and a shipping agent and associated officials for facilitating trade...</p>
+      <strong><a href="https://www.business-standard.com/industry/news/fmcg-sector-eyes-consumption-recovery-in-2027-as-rural-demand-improves-126122000189_1.html">FMCG sector eyes consumption recovery in 2027 as rural demand improves</a></strong>
+      <p>However, the momentum was uneven, with rising food inflation in the second half putting pressure on household budgets and moderating consumption. India&#x27;s fast-moving consumer goods (FMCG) sector is looking towards a broader consumption recovery in 2027, with improving rural demand and opportunities in premium products...</p>
     </td>
   </tr>
 </table>
@@ -208,19 +208,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/opinion/the-making-of-thalapathy-the-rahul-gandhi-factor-behind-vijays-big-break-12486322#publisher=newsstand">Opinion: Excerpt | The Making Of &#x27;Thalapathy&#x27;: The Rahul Gandhi Factor Behind Vijay&#x27;s Big Break</a></strong>
-      <p>By the time the Congress decided to stand behind Vijay, Rahul Gandhi had already spent nearly a year assessing his political potential.</p>
+      <strong><a href="https://www.ndtv.com/india-news/maharashtra-man-hits-18-year-old-sons-head-with-gas-cylinder-kills-him-over-phone-use-12489772#publisher=newsstand">Maharashtra Man Hits 18-Year-Old Son&#x27;s Head With Gas Cylinder, Kills Him Over Phone Use</a></strong>
+      <p>The accused reportedly struck his son on the head with a small gas cylinder, killing him on the spot, before dumping his body in a deep gorge at Kasara Ghat to destroy evidence.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-restrict-several-roads-ahead-of-pm-modis-visit-check-diversions-and-restrictions-for-december-19-20-ito-jangir-road-ddu-8554849/"><img src="https://static.india.com/wp-content/uploads/2026/12/traffic-advisory.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/9-killed-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat-2-severely-injured-8555099/"><img src="https://static.india.com/wp-content/uploads/2026/12/Fire-new.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/traffic-advisory-delhi-police-restrict-several-roads-ahead-of-pm-modis-visit-check-diversions-and-restrictions-for-december-19-20-ito-jangir-road-ddu-8554849/">Traffic Advisory: Delhi Police restrict several roads ahead of PM Modi’s visit – Check diversions and restrictions for December 19, 20</a></strong>
-      <p>Delhi Traffic Advisory: The Delhi Traffic Police has issued an advisory for Saturday and Sunday to manage traffic congestion ahead of the BJP’s two-day National Executive Committee meeting, which is scheduled to be held at Guru Gobind Singh Indraprastha University in Vishwas Nagar. Prime Minister...</p>
+      <strong><a href="https://www.india.com/news/india/9-killed-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat-2-severely-injured-8555099/">9 killed after fire breaks out at furniture warehouse in Gujarat’s Surat; 2 severely injured</a></strong>
+      <p>New Delhi: At least nine people died after a fire broke out at a furniture manufacturing unit in Gujarat’s Surat on Sunday. The police are suspecting that the victims may have died after inhaling toxic fumes. “A major fire incident has taken place in Surat....</p>
     </td>
   </tr>
 </table>
@@ -250,29 +250,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/moments-after-asansol-mine-blast-caught-on-camera-local-recounts-chaos-people-scurrying-all-across-101797665438567.html">Asansol mine blast aftermath caught on camera; man who filmed it recounts ‘chaos all over’</a></strong>
-      <p>In the video taken by a local vlogger, three miners can be seen being rescued and taken to a hospital in an SUV, even before any ambulance arrived at the scene.</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/dk-shivakumar-calls-sonia-gandhi-raj-mata-of-the-country-amid-fir-over-alleged-voter-list-fraud-101797752378896.html">DK Shivakumar calls Sonia Gandhi ‘raj mata of the country’ amid FIR over alleged voter list fraud</a></strong>
+      <p>Arun Dev is an Assistant Editor with the Karnataka bureau of Hindustan Times. A journalist for over 10 years, he has written extensively on crime and politics.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6df/live/1cc02a90-fb74-11f1-83aa-1be806eb3ef7.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss">Cambridge chancellor denies misconduct towards students after university investigation</a></strong>
-      <p>Labour peer and ex-minister Lord Chris Smith said he would &quot;fight the disproportionate action being taken against me&quot; The University of Cambridge says its chancellor, the Labour peer Lord Chris Smith, has temporarily stepped back from some official duties following allegations of serious misconduct. The...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&amp;at_campaign=rss">Briefings against King over Lords plan must stop, says No 10</a></strong>
+      <p>Downing Street has said &quot;unauthorised briefings&quot; against King Charles III must &quot;stop immediately&quot; after Buckingham Palace made a rare public intervention over plans to scrap the House of Lords. The Times newspaper quoted an unnamed &quot;senior government source&quot; as saying on Saturday that people would...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece"><img src="https://th-i.thgim.com/public/incoming/n2hhvq/article71834176.ece/alternates/LANDSCAPE_1200/Aadhaar.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/karnataka/vijayapura-based-blde-to-award-honorary-doctorate-to-tvs-sudarshan-venu-and-kj-george/article71837616.ece"><img src="https://th-i.thgim.com/public/incoming/74v5dd/article71837665.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-06-03%20at%2016.54.55.JPEG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-persons/article71834136.ece">UIDAI deactivates over 3 crore Aadhaar numbers of deceased persons</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/karnataka/vijayapura-based-blde-to-award-honorary-doctorate-to-tvs-sudarshan-venu-and-kj-george/article71837616.ece">Vijayapura-based BLDE to award honorary doctorate to TVS’ Sudarshan Venu and K.J. George</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -280,11 +280,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms"><img src="https://static.toiimg.com/photo/msid-136871489,imgsize-183626.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/winter-session-51-leaders-from-31-parties-attend-all-party-meet-opposition-flags-tribal-unrest-sir-price-rise/articleshow/136891967.cms"><img src="https://static.toiimg.com/photo/msid-136892075,imgsize-122004.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/ncpsps-rohit-pawar-hospitalised-after-farmers-rally-overnight-vidhan-bhavan-protest-in-nagpur/articleshow/136871398.cms">NCP(SP)&#x27;s Rohit Pawar hospitalised after farmers&#x27; rally, overnight Vidhan Bhavan protest in Nagpur</a></strong>
-      <p>NCP(SP)&#x27;s Rohit Pawar hospitalised after farmers&#x27; rally, overnight Vidhan Bhavan protest in Nagpur</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/winter-session-51-leaders-from-31-parties-attend-all-party-meet-opposition-flags-tribal-unrest-sir-price-rise/articleshow/136891967.cms">Winter Session: 51 leaders from 31 parties attend all-party meet; opposition flags tribal unrest, SIR, price rise</a></strong>
+      <p>Ahead of Parliament’s Winter Session, scheduled for December 21–30, the government held an all-party meeting in New Delhi attended by 51 leaders from 31 parties. Opposition groups submitted more than 50 issues, including Chhattisgarh tribal unrest, electoral-roll revisions, prices and the Asansol coal mine tragedy....</p>
     </td>
   </tr>
 </table>
@@ -293,19 +293,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/world-news/us-president-donald-trumps-harvard-university-foreign-student-ban-remains-blocked-as-court-dismisses-appeal-12486293#publisher=newsstand">Trump&#x27;s Harvard Foreign Student Ban Remains Blocked As Court Dismisses Appeal</a></strong>
-      <p>In May 2025, then-Homeland Security Secretary Kristi Noem said she was immediately revoking Harvard&#x27;s ability to enroll international students, who comprise about a quarter of the enrollment.</p>
+      <strong><a href="https://www.ndtv.com/india-news/mehul-choksi-pnb-bank-scam-pmla-court-lists-reasons-why-he-got-economic-offender-tag-after-ed-probe-12489747#publisher=newsstand">Court Lists Reasons Why Mehul Choksi Got &quot;Economic Offender&quot; Tag</a></strong>
+      <p>Mehul Choksi is accused of cheating Punjab National Bank of over Rs 6,000 crore.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/pm-surya-ghar-yojana-registration-for-free-electricity-scheme-stopped-find-out-when-you-will-get-next-chance-8554840/"><img src="https://static.india.com/wp-content/uploads/2026/12/solar-panel.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/tamil-nadu-woman-gang-raped-inside-her-house-four-arrested-including-minor-8555090/"><img src="https://static.india.com/wp-content/uploads/2026/12/woman-raped-pune-crime.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/pm-surya-ghar-yojana-registration-for-free-electricity-scheme-stopped-find-out-when-you-will-get-next-chance-8554840/">PM Surya Ghar Yojana: Registration for free electricity scheme stopped, find out when you will get next chance</a></strong>
-      <p>PM Surya Ghar Yojana: If you’re considering installing solar panels on your rooftop under the PM Surya Ghar: Free Electricity Scheme, there’s a big update for you. The Ministry of Energy (MNRE) announced on December 18 that new applications under the scheme have been temporarily...</p>
+      <strong><a href="https://www.india.com/news/india/tamil-nadu-woman-gang-raped-inside-her-house-four-arrested-including-minor-8555090/">Tamil Nadu: Woman gang-raped inside her house; four arrested, including minor</a></strong>
+      <p>New Delhi: A 25-year-old woman was allegedly gang-raped by four people at her house in Seevalaperi in Tamil Nadu’s Tirunelveli district on December 17. The four accused, who were from the same locality, allegedly broke into the house, assaulted the visitor, and then sexually assaulted...</p>
     </td>
   </tr>
 </table>
@@ -335,29 +335,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/massive-disenfranchisement-rahul-gandhi-kharge-write-to-pm-modi-seek-sir-debate-in-winter-session-101797662871315.html">&#x27;Massive disenfranchisement&#x27;: Rahul Gandhi, Kharge write to PM Modi, seek SIR debate in winter session</a></strong>
-      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/a-week-since-asansol-coal-mine-blast-timeline-bodies-recovered-so-far-130-rescue-teams-race-against-time-many-still-trapped-bengal-news-101797747166629.html">A week after Asansol blast: 35 bodies recovered, 130 rescue teams race against time as many still trapped in mine</a></strong>
+      <p>Anita Goswami is a Senior Content Producer at Hindustan Times, where she primarily covers Indian and international news. With four years of industry experience, she has led coverage of Indian General elections, Assembly elections, and national polls in the United States, Canada, Bangladesh, and Nepal....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss">Sir Ranulph Fiennes&#x27; sister-in-law says power of attorney ruling a &#x27;massive relief&#x27;</a></strong>
-      <p>Sir Ranulph Fiennes has not been seen in public for two years and is in declining health Sir Ranulph Fiennes&#x27; sister-in-law has said a judge&#x27;s decision to suspend his wife&#x27;s power of attorney came as a &quot;massive relief&quot; and raised hopes relatives would be able...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss">Dozens injured as Israel anti-government protests turn violent</a></strong>
+      <p>Watch: Protesters take to the streets of Tel Aviv against new government Thousands of right-wing protesters took to the Tel Aviv streets on Saturday, throwing stones and setting off fires and fireworks to oppose Israel&#x27;s new Prime Minister Gadi Eisenkot. Police said 43 officers were...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"><img src="https://th-i.thgim.com/public/incoming/3nc2cw/article71834395.ece/alternates/LANDSCAPE_1200/vbk-social%20media%20children%20india-iStock-1395154390.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece"><img src="https://th-i.thgim.com/public/news/national/e79j6o/article71837633.ece/alternates/LANDSCAPE_1200/allpartymeeting3.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece">NCPCR releases draft guidelines on social media use by children; seeks public comments</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/all-party-meeting-winter-session-of-parliament-on-december-20-2026/article71837622.ece">Government hopes for meaningful discussions during Winter Session: Rijiju</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -365,11 +365,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms"><img src="https://static.toiimg.com/photo/msid-136871395,imgsize-97543.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/otp-breached-1113-transfers-how-rs-92cr-was-stolen-from-bank-of-maharashtra/articleshow/136891369.cms"><img src="https://static.toiimg.com/photo/msid-136891377,imgsize-92434.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/fashion-week-in-goa-kanhaiya-kumars-jibe-at-smriti-irani-sparks-row-bjp-hits-back-at-congress/articleshow/136871160.cms">‘Fashion week in Goa?’ Kanhaiya Kumar’s jibe at Smriti Irani sparks row, BJP hits back at Congress</a></strong>
-      <p>‘Fashion week in Goa?’ Kanhaiya Kumar’s jibe at Smriti Irani sparks row, BJP hits back at Congress</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/otp-breached-1113-transfers-how-rs-92cr-was-stolen-from-bank-of-maharashtra/articleshow/136891369.cms">OTP breached, 1,113 transfers: How Rs 92cr was stolen from Bank of Maharashtra</a></strong>
+      <p>OTP breached, 1,113 transfers: How Rs 92cr was stolen from Bank of Maharashtra</p>
     </td>
   </tr>
 </table>
@@ -378,19 +378,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/kamal-kishore-sharma-murder-case-3-including-minor-shooter-caught-for-killing-punjab-congress-leader-12486034#publisher=newsstand">Minor Shooter Among 3 Caught For Killing Punjab Congress Leader Kamal Kishore Sharma</a></strong>
-      <p>Chandigarh police made the breakthrough three days after Kamal Kishore Sharma, the Mohali district chief of the Congress, was shot dead in the city on Wednesday.</p>
+      <strong><a href="https://www.ndtv.com/india-news/ktr-denies-role-in-telangana-fertility-human-eggs-racket-cbi-probe-wife-named-accused-revanth-reddy-12489727#publisher=newsstand">KTR Denies Role In Fertility Racket, Seeks CBI Probe As Wife Named Accused</a></strong>
+      <p>The Chief Minister rejected KTR&#x27;s defence and accused him of having a role in the alleged racket through Sadguru Healthcare Services.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/gurugram-9-year-old-girl-manya-sharma-dies-after-neighbour-slams-her-head-on-ground-during-walk-with-mother-laxmi-garden-area-motive-unknown-charanjeet-singh-8554785/"><img src="https://static.india.com/wp-content/uploads/2026/12/gurugram-murder.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-pollution-national-capital-aqi-safdarjung-palam-lodhi-road-connaught-place-noida-ghaziabad-gurugram-faridabad-8555061/"><img src="https://static.india.com/wp-content/uploads/2026/11/delhi-pollution-1-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/gurugram-9-year-old-girl-manya-sharma-dies-after-neighbour-slams-her-head-on-ground-during-walk-with-mother-laxmi-garden-area-motive-unknown-charanjeet-singh-8554785/">Gurugram: 9-year-old girl dies after neighbour slams her head on ground during walk with mother, motive unknown</a></strong>
-      <p>A nine-year-old girl died after allegedly being attacked by a man living in her neighbourhood in Gurugram’s Laxmi Garden area. The incident took place when the child, identified as Manya Sharma, was with her mother near a park close to their home. Her mother and...</p>
+      <strong><a href="https://www.india.com/news/india/delhi-pollution-national-capital-aqi-safdarjung-palam-lodhi-road-connaught-place-noida-ghaziabad-gurugram-faridabad-8555061/">Delhi Pollution: City chokes again as air quality deteriorates, check latest AQI in Noida, Ghaziabad, Gurugram</a></strong>
+      <p>New Delhi: In a concerning development, the pollution levels in the national capital are once again witnessing a steady rise. As per the data recorded at 5 am today, December 20, Delhi’s average AQI has reached 281, falling in the ‘poor’ category. It is important...</p>
     </td>
   </tr>
 </table>
@@ -420,29 +420,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/goa-govt-will-ensure-secure-employment-for-every-youth-by-next-liberation-day-cm-sawant-101797663713319.html">Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant</a></strong>
-      <p>Panaji, Goa Chief Minister Pramod Sawant on Saturday said his government would undertake various reforms to ensure secure employment opportunities for every Goan youth by the next Liberation Day. Goa was liberated from Portuguese rule on this day in 1961. Initially, it was part of...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/hand-over-to-cbi-probe-into-assault-on-ed-officials-agency-to-kerala-hc-101797753149129.html">Hand over to CBI probe into assault on ED officials: Agency to Kerala HC</a></strong>
+      <p>Kochi, The ED has moved the Kerala High Court seeking transfer to the CBI the probe into the alleged assault of its officials following a search at a temporary residence of veteran CPI leader Pinarayi Vijayan in the state capital in May this year. The...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a></strong>
-      <p>Watch: Emotional testimony and an apology: Inside Luigi Mangioneâs sentencing Luigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson. The sentence in New York ended an emotional day in court, where...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss">Vance calls out hecklers as he&#x27;s booed at conservative conference</a></strong>
+      <p>Watch: US Vice-President Vance challenges heckler at Turning Point event US Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday. &quot;Now I know there are a lot of people out there who are frustrated,&quot;...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece"><img src="https://th-i.thgim.com/public/incoming/a3ukwz/article71834344.ece/alternates/LANDSCAPE_1200/PTI12_13_2026_000195B.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece"><img src="https://th-i.thgim.com/public/incoming/r0w84g/article71818428.ece/alternates/LANDSCAPE_1200/20261215489L.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/west-bengal/why-has-abhishek-banerjees-remark-upset-the-judiciary-explained/article71834290.ece">Why the Judiciary is upset over Abhishek Banerjee’s remarks | Explained</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece">Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -450,11 +450,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/kharge-rahul-write-to-pm-modi-seek-debate-on-tribal-rights-sir-in-parliament-winter-session/articleshow/136870724.cms"><img src="https://static.toiimg.com/photo/msid-136870980,imgsize-108201.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms"><img src="https://static.toiimg.com/photo/msid-136891058,imgsize-165308.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/kharge-rahul-write-to-pm-modi-seek-debate-on-tribal-rights-sir-in-parliament-winter-session/articleshow/136870724.cms">Kharge, Rahul write to PM Modi, seek debate on tribal rights, SIR in Parliament Winter session</a></strong>
-      <p>Kharge, Rahul write to PM Modi, seek debate on tribal rights, SIR in Parliament Winter session</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/not-a-single-forged-document-congress-on-fir-against-sonia-gandhi-in-electoral-rolls-case/articleshow/136890459.cms">&#x27;Not a single forged document&#x27;: Congress on FIR against Sonia Gandhi in electoral rolls case</a></strong>
+      <p>&#x27;Not a single forged document&#x27;: Congress on FIR against Sonia Gandhi in electoral rolls case</p>
     </td>
   </tr>
 </table>
@@ -463,19 +463,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/global-investors-bet-on-new-india-in-search-of-growth-beyond-ai-12486246#publisher=newsstand">Global Investors Bet On &#x27;New India&#x27; In Search Of Growth Beyond AI</a></strong>
-      <p>The shift comes in a bruising year for Indian equities, with the benchmark NSE Nifty 50 Index at risk of ending a decade-long run of annual gains.</p>
+      <strong><a href="https://www.ndtv.com/india-news/uddhav-thackeray-on-ncp-sp-sharad-pawar-role-in-mva-alliance-delimitation-one-cannot-sail-in-2-boat-12488442#publisher=newsstand">&quot;One Cannot Sail In 2 Boats&quot;: Uddhav Thackeray On NCP(SP)&#x27;s Role In Alliance</a></strong>
+      <p>The Maharashtra Congress too has expressed a similar desire not to ally with the NCP (SP) following the Pawar-led party&#x27;s stand to back the Delimitation Bill.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/asansol-coal-mine-blast-ai-and-cutting-edge-technology-will-be-used-to-search-for-workers-global-mining-expert-lakshminarayanan-to-take-charge-8554812/"><img src="https://static.india.com/wp-content/uploads/2026/12/Tunnel-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/bank-of-maharashtra-cyberattack-pune-police-devendra-fadnavis-bcci-cricket-of-india-gram-sadak-yojana-amitesh-kumar-eknath-shinde-8555058/"><img src="https://static.india.com/wp-content/uploads/2026/12/Alleged-Financial-Diversion-News-Montage.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/asansol-coal-mine-blast-ai-and-cutting-edge-technology-will-be-used-to-search-for-workers-global-mining-expert-lakshminarayanan-to-take-charge-8554812/">Asansol coal mine blast: AI and cutting-edge technology to be used for rescue ops, global mining expert Lakshminarayanan takes charge</a></strong>
-      <p>To give a new technical direction to the rescue and recovery operation underway after the Chinakudi No. 3 mine accident, the expertise of internationally renowned mining expert Dr. Lakshminarayanan Chitkamarla is now being sought. Will guide the AI ​​team of Hyderabad Following discussions with the...</p>
+      <strong><a href="https://www.india.com/news/india/bank-of-maharashtra-cyberattack-pune-police-devendra-fadnavis-bcci-cricket-of-india-gram-sadak-yojana-amitesh-kumar-eknath-shinde-8555058/">Bank of Maharashtra hit by major cyber fraud, Rs 92 crore siphoned from accounts linked to BCCI and government</a></strong>
+      <p>New Delhi: Cybercriminals allegedly siphoned off nearly Rs 92 crore from Bank of Maharashtra by exploiting vulnerabilities in the bank’s online systems. The breach targeted accounts belonging to the Board of Control for Cricket in India (BCCI) and the Chief Minister Gram Sadak Yojana, Pune...</p>
     </td>
   </tr>
 </table>
@@ -505,19 +505,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/minor-among-two-shooters-held-for-punjab-congress-leader-kamal-kishore-sharma-murder-chandigarh-101797659805230.html">Minor among two held for Punjab Congress leader Kamal Kishore Sharma’s murder</a></strong>
-      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/kharge-visits-family-of-slain-punjab-congress-leader-kamal-kishore-sharma-assures-them-of-support-101797753119891.html">Kharge visits family of slain Punjab Congress leader Kamal Kishore Sharma, assures them of support</a></strong>
+      <p>Congress president Mallikarjun Kharge on Sunday met the family of the party’s Punjab unit leader, Kamal Kishore Sharma, who was shot dead in Chandigarh on December 16, assuring them of support and stressing that the party’s members would not bow down to violence and intimidation....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&amp;at_campaign=rss">Emotional testimony and an apology: Inside Luigi Mangione’s sentencing</a></strong>
-      <p>Luigi Mangione has been sentenced to more than 35 years in prison after admitting to stalking and shooting healthcare chief executive Brian Thompson outside a Manhattan hotel in 2024. The court heard statements from Thompson&#x27;s closest family, including his widow, children and mother, who described...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss">Romania accuses Russia of attacking three cargo ships in Nato country&#x27;s waters</a></strong>
+      <p>The Turkish captain of the most damaged ship, the Oris Sofi, is reportedly still missing Russia is to blame for Friday&#x27;s drone attacks on three cargo ships off the coast of Romania, the Nato country&#x27;s president has said amid growing concern across Europe over Russian...</p>
     </td>
   </tr>
 </table>
@@ -529,33 +529,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426877.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426900/426952.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS">Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance</a></strong>
-      <p>At tea on day three, Australia were seven down and trailed by 94 runs</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567751.html?ex_cid=OTC-RSS">Carey and Starc head for scans as Australia injury worries mount</a></strong>
+      <p>Inglis stepped into keep after Carey copped a blow on the ring finger while keeping up to the stumps to Boland, before Starc limped off before lunch after pulling up sore in his follow through</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426882.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426900/426954.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567632.html?ex_cid=OTC-RSS">Owen and Meredith likely to miss rest of the BBL through injury</a></strong>
-      <p>Mitchell Owen suffered an ankle injury while Riley Meredith injured his shoulder during Hobart Hurricanes&#x27; first BBL game of the season, against Brisbane Heat</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567753.html?ex_cid=OTC-RSS">Conway&#x27;s 86 builds New Zealand&#x27;s lead as Australia suffer injury concerns</a></strong>
+      <p>Conway made his third straight half-century as New Zealand lead by 222 with five wickets in hand while Carey and Starc have injury worries</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/420200/420256.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426900/426920.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS">Middlesex fined after former chief executive found guilty of misconduct</a></strong>
-      <p>Andrew Cornish was &quot;overly familiar and flirtatious&quot;, suggested junior employees could &quot;sit on his lap&quot;</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS">&#x27;Didn&#x27;t want them to even have a sniff at the win&#x27; - Gill on partnership with Kohli</a></strong>
+      <p>India&#x27;s captain has indicated that the players in the squad for the Test series against Australia are unlikely to play the ODIs against Zimbabwe</p>
     </td>
   </tr>
 </table>
@@ -565,5 +565,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (3) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (3) · **The Hindu** (3) · **Times of India** (3) · **Zee News** (4)
-- **Archive:** [`archive/2026-12-19.md`](archive/2026-12-19.md)
+- **Archive:** [`archive/2026-12-20.md`](archive/2026-12-20.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
