@@ -1,18 +1,18 @@
 # AI Daily News Digest
 
-**Edition:** December 24, 2026 · 02:29 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** December 25, 2026 · 02:42 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** Murder Accused On The Run For Over 1 Year, Calcutta High Court Calls Him 'Mr India'
-> - **India.com:** UN urges India, Bangladesh to resolve Sheikh Hasina return issue in ‘spirit of good neighbourly relations’
+> - **NDTV:** Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon
+> - **India.com:** Delhi Christmas eve horror: Class 11 student found dead in Madhu Vihar; family alleges spine broken, shot in head
 > - **OneIndia:** PM Modi distributes 71,000 appointment letters to new recruits
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (24 Dec 2026)
+    title Stories by Topic (25 Dec 2026)
     "Business" : 14
     "General" : 28
     "Sports" : 3
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/murder-accused-prashanta-barman-on-the-run-for-over-1-year-calcutta-high-court-calls-him-mr-india-of-anil-kapoor-film-12507622#publisher=newsstand">Murder Accused On The Run For Over 1 Year, Calcutta High Court Calls Him &#x27;Mr India&#x27;</a></strong>
-      <p>The suspended BDO, Prashanta Barman, is the main accused in the murder of a gold trader, whose body was recovered from a canal-side area near Kolkata on October 29 last year.</p>
+      <strong><a href="https://www.ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485#publisher=newsstand">Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon</a></strong>
+      <p>The IMD has cautioned that commuters and holiday planners must prepare for a sharp pivot over the weekend where there could be wet spells and thunderstorms.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/world/united-nations-un-sheikh-hasina-india-bangladesh-narendra-modi-jaishankar-dhaka-new-delhi-8556464/"><img src="https://s3.india.com/wp-content/uploads/2015/06/indiacom-image-banner_01.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-christmas-eve-horror-class-11-student-saksham-found-dead-in-madhu-vihar-near-mahindra-thar-utsav-ground-family-alleges-spine-broken-shot-in-head-8556741/"><img src="https://static.india.com/wp-content/uploads/2026/12/delhi-teen-murder.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/world/united-nations-un-sheikh-hasina-india-bangladesh-narendra-modi-jaishankar-dhaka-new-delhi-8556464/">UN urges India, Bangladesh to resolve Sheikh Hasina return issue in ‘spirit of good neighbourly relations’</a></strong>
-      <p>New Delhi: With Bangladesh’s deposed prime minister Sheikh Hasina planning to return to her country soon, the UN underlined the importance of India and Bangladesh working this out “in the spirit of good neighbourly relations.” Hasina has announced she may return to Bangladesh between December...</p>
+      <strong><a href="https://www.india.com/news/india/delhi-christmas-eve-horror-class-11-student-saksham-found-dead-in-madhu-vihar-near-mahindra-thar-utsav-ground-family-alleges-spine-broken-shot-in-head-8556741/">Delhi Christmas eve horror: Class 11 student found dead in Madhu Vihar; family alleges spine broken, shot in head</a></strong>
+      <p>A 17-year-old schoolboy was shot in the head in Delhi’s Madhu Vihar area on Christmas Eve. The Class 11 student was found in a critical condition near a black Mahindra Thar parked at Utsav Ground after his family launched a search for him late on...</p>
     </td>
   </tr>
 </table>
@@ -56,8 +56,8 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/we-will-never-move-away-kanimozhi-assures-minorities-of-dmk-support-101798100186847.html">‘We will never move away’: Kanimozhi assures minorities of DMK support</a></strong>
-      <p>Thoothukudi MP Kanimozhi Karunanidhi on Tuesday promised that the Dravida Munnetra Kazhagam (DMK) will continue to be “your voices”, assuring minorities of her party’s support at a Christmas celebration in New Delhi. A poet and journalist, the Tamil Nadu leader is the DMK’s deputy general...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/indian-womans-disappearance-from-pattaya-scuba-dive-thailand-faulty-gear-unlicensed-trainer-multi-agency-search-operations-latest-news-101798187169731.html">Faulty gear, unlicensed trainer: Details in Indian woman&#x27;s disappearance from Pattaya scuba dive</a></strong>
+      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
     </td>
   </tr>
 </table>
@@ -80,10 +80,10 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/cons-products/electronics/apple-iphone-20th-anniversary-2027-birthday-product-launch-iphone-20-smart-glasses-ai-devices-home-robots-macs-ipads/articleshow/137004955.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-303110,resizemode-75,msid-137004955/industry/cons-products/electronics/apple-iphone-20th-anniversary-2027-birthday-product-launch-iphone-20-smart-glasses-ai-devices-home-robots-macs-ipads.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/sports/cricket/from-fearless-to-fragile-team-indias-strange-2026/articleshow/137035988.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-184946,resizemode-75,msid-137035988/news/sports/cricket/from-fearless-to-fragile-team-indias-strange-2026.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/cons-products/electronics/apple-iphone-20th-anniversary-2027-birthday-product-launch-iphone-20-smart-glasses-ai-devices-home-robots-macs-ipads/articleshow/137004955.cms">Apple plans a mega birthday bash for iPhone at 20</a></strong>
+      <strong><a href="https://economictimes.indiatimes.com/news/sports/cricket/from-fearless-to-fragile-team-indias-strange-2026/articleshow/137035988.cms">Fearless to fragile, Team India’s strange 2026</a></strong>
       <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
@@ -91,22 +91,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/wellness-nutraceuticals-deals-acquisitions-india-11798054499543.html"><img src="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/headache-pain-pills-medication-159211_1729932236026_1798097964844_d1S4_a9445028-ece6-4171-8811-2040213fb636_Uzbw.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/poland-india-poland-relations-155-mm-ammunition-defence-cooperation-ukraine-war-nato-piotr-antoni-switalski-11798168325246.html"><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/PHOTO-2026-11-18-23-14-27_1798174295482_NFot_1798174306343_TjTD_38937c6e-fe8c-41a5-9a78-f8ee15d82fac_5Qyu.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/wellness-nutraceuticals-deals-acquisitions-india-11798054499543.html">Wellness, nutraceutical space gears up for a deal-making spree in 2027</a></strong>
-      <p>Earlier this week, Aurobindo Pharma announced a deal to acquire a 70% stake in US vitamins, minerals and supplements company Lightning Intermediate. Industry executives say the broader wellness and nutraceuticals space is bringing science and digital-first marketing together and shaping up for a busy season,...</p>
+      <strong><a href="https://www.livemint.com/news/poland-india-poland-relations-155-mm-ammunition-defence-cooperation-ukraine-war-nato-piotr-antoni-switalski-11798168325246.html">Poland looks to India for 155 mm ammunition as defence ties deepen</a></strong>
+      <p>Poland is looking to source large-calibre 155 mm ammunition for howitzers from India and build a supply chain, head of Polish mission in India Piotr Antoni Switalski said in an interview. The move comes as the Nato member, which shares a border with Ukraine and...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/finance/news/fm-tables-bill-to-raise-fdi-in-psu-banks-referred-to-standing-committee-126122400416_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/24/9343/full/1797954846-295.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/25/9343/full/1780250689-5414.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/finance/news/fm-tables-bill-to-raise-fdi-in-psu-banks-referred-to-standing-committee-126122400416_1.html">FM tables Bill to raise FDI in PSU banks; referred to Standing Committee</a></strong>
-      <p>As Opposition members raised various concerns about the bill before its introduction, Sitharaman said she would be happy for the Standing Committee on Finance to look at the bill (Photo: PTI) The government on Thursday introduced a bill to raise the FDI limit in state-owned...</p>
+      <strong><a href="https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html">Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit</a></strong>
+      <p>Sundaram-Clayton makes aluminium die-cast components for trucks and cars, with its clients including global majors such as BMW, Hyundai, Cummins, Volvo and Daimler (Representative image from file) Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
     </td>
   </tr>
 </table>
@@ -124,33 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/noida-customer-purchases-21-phones-at-once-while-bengaluru-buyer-orders-1779-diet-cokes-report-reveals-indias-most-unusual-deliveries-of-2026/articleshow/137007651.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-210199,resizemode-75,msid-137007651/news/new-updates/noida-customer-purchases-21-phones-at-once-while-bengaluru-buyer-orders-1779-diet-cokes-report-reveals-indias-most-unusual-deliveries-of-2026.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms"><img src="https://img.etimg.com/thumb/width-1200,height-675,imgsize-269288,resizemode-75,msid-136983255/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/noida-customer-purchases-21-phones-at-once-while-bengaluru-buyer-orders-1779-diet-cokes-report-reveals-indias-most-unusual-deliveries-of-2026/articleshow/137007651.cms">B&#x27;luru man orders 1,779 Diet Cokes, Noida man 21 phones</a></strong>
-      <p>Madhya Pradesh farmer bought a bull from Belapur for Rs 15,000, fed it cashews, almonds and desi ghee; three years later, it sells for Rs 15.51 lakh (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking...</p>
+      <strong><a href="https://economictimes.indiatimes.com/world/us/whats-open-and-closed-on-christmas-2026-walmart-target-costco-grocery-stores-restaurants-banks/articleshow/136983255.cms">What&#x27;s open and closed on Christmas Day 2026?</a></strong>
+      <p>Listen to this article in summarized format</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/fiitjee-in-fresh-trouble-parents-win-92-lakh-refund-case-against-coaching-institute-here-s-what-happened-11798093738591.html"><img src="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/FIITJEE_AI_1798094135392_UXzs_1798094143075_iv9l_6ad14563-e867-4ca1-a239-e4018d425ce7_qqBj.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/us-news/uschina-tech-war-escalates-as-trump-prepares-to-sign-bill-tightening-ai-chip-exports-to-beijing-11798168589123.html"><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/USA-TRUMP--26_1798168744426_DyBL_1798168760772_S40n_499bca03-7fb7-463a-b558-32aefaa358cd_magn.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/fiitjee-in-fresh-trouble-parents-win-92-lakh-refund-case-against-coaching-institute-here-s-what-happened-11798093738591.html">FIITJEE in fresh trouble: Parents win  ₹92 lakh refund case against coaching institute; here’s what happened</a></strong>
-      <p>A consumer commission in Chennai has directed coaching institute FIITJEE to refund ₹ 92 lakh. The money must be returned to 92 parents along with 12% annual interest. Each parent paid ₹ 1 lakh as a caution deposit, The Chenab Times reported. Their children enrolled...</p>
+      <strong><a href="https://www.livemint.com/news/us-news/uschina-tech-war-escalates-as-trump-prepares-to-sign-bill-tightening-ai-chip-exports-to-beijing-11798168589123.html">US-China tech war escalates as Trump prepares to sign bill tightening AI chip exports to Beijing</a></strong>
+      <p>US President Donald Trump has announced plans to sign a new bill that would tighten China&#x27;s access to advanced American artificial intelligence (AI) chips, escalating tensions between Washington and Beijing over technology exports. Trump made the announcement on Thursday, December 24, 2026, during an interview...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/air-india-double-international-flights-mumbai-april-2027-chandrasekaran-126122400456_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/24/9343/full/1789615646-6611.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/anand-mahindra-new-year-letter-2027-ai-it-services-electric-vehicles-126122500305_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/30/full/1785434561-6674.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/companies/news/air-india-double-international-flights-mumbai-april-2027-chandrasekaran-126122400456_1.html">Air India to double international flights from Mumbai from April 2027</a></strong>
-      <p>Air India will increase its long-haul international flights from Mumbai from seven to 16 and short-haul services from 14 to 27 from April 2027, Tata Sons Chairman N Chandrasekaran said</p>
+      <strong><a href="https://www.business-standard.com/companies/news/anand-mahindra-new-year-letter-2027-ai-it-services-electric-vehicles-126122500305_1.html">AI will reshape IT services, not make them disappear: Anand Mahindra</a></strong>
+      <p>Highlighting the group’s automotive business, Mahindra said the XEV 9S had emerged as one of India’s highest-selling electric vehicles (EVs) by volume Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
     </td>
   </tr>
 </table>
@@ -168,33 +168,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district/articleshow/137008173.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-88730,resizemode-75,msid-137008173/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/daughter-of-south-korean-president-wins-rs-6565-crore-divorce-settlement-from-her-billionaire-husband-rs-90-lakh-interest-for-every-day-he-delays/articleshow/137035933.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-68326,resizemode-75,msid-137035933/news/new-updates/daughter-of-south-korean-president-wins-rs-6565-crore-divorce-settlement-from-her-billionaire-husband-rs-90-lakh-interest-for-every-day-he-delays.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/international/world-news/pakistan-funeral-bombing-13-killed-in-suspected-suicide-attack-in-khyber-district/articleshow/137008173.cms">13 killed in bombing at a funeral in Pakistan</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the US News , UK News , Canada News , International Breaking News Events, and Latest News Updates on The Economic Times.) Download The Economic...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/daughter-of-south-korean-president-wins-rs-6565-crore-divorce-settlement-from-her-billionaire-husband-rs-90-lakh-interest-for-every-day-he-delays/articleshow/137035933.cms">SK prez&#x27; daughter wins Rs 6,565 crore divorce payout</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/sheikh-hasina-s-bangldesh-return-plan-gather-at-tungipara-by-dec-26-dhaka-warns-against-illegal-entry-11798089526127.html"><img src="https://www.livemint.com/lm-img/img/2026/12/24/1600x900/logo/FILES-BANGLADESH-POLITICS-HASINA-4_1798089569624_RHzb_1798089591030_yJRp_ddae109e-2075-4b12-810d-0144250d5ef0_V8sb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-25-check-fuel-rates-in-delhi-mumbai-noida-gurugram-bengaluru-other-cities-11798164446995.html"><img src="https://www.livemint.com/lm-img/img/2026/12/25/1600x900/logo/petrol_1798164945431_Un5L_1798164945557_nVrE_296418e7-3431-4e72-a47b-7ce2e5eccaa6_lQnc.jpeg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/world/sheikh-hasina-s-bangldesh-return-plan-gather-at-tungipara-by-dec-26-dhaka-warns-against-illegal-entry-11798089526127.html">Sheikh Hasina’s Bangladesh return plan: ‘Gather at Tungipara by Dec 26’; Dhaka warns against illegal entry</a></strong>
-      <p>Bangladesh&#x27;s ousted Prime Minister Sheikh Hasina plans to end her exile in India and return to her country by Saturday (December 26) night through a land border, the Associated Press reported. Hasina, 79, has been living in India since August 2024, after she was ousted...</p>
+      <strong><a href="https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-25-check-fuel-rates-in-delhi-mumbai-noida-gurugram-bengaluru-other-cities-11798164446995.html">Petrol and diesel prices today, December 25: Check fuel rates in Delhi, Mumbai, Noida, Gurugram, Bengaluru, other cities</a></strong>
+      <p>Petrol and diesel prices in Delhi, Mumbai, Chennai, Bengaluru and other major cities remained unchanged on Friday, December 25. According to GoodReturns , petrol is priced at ₹ 102.12 per litre in New Delhi, while diesel costs ₹ 95.20 per litre. In Mumbai, petrol stands...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/industry/aviation/grounded-spicejet-faces-loss-of-all-six-of-its-boeing-jets-within-weeks-126122400434_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/24/9343/full/1797965514-012.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/25/9343/full/1793555484-921.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/industry/aviation/grounded-spicejet-faces-loss-of-all-six-of-its-boeing-jets-within-weeks-126122400434_1.html">Grounded SpiceJet faces loss of all six of its Boeing jets within weeks</a></strong>
-      <p>SpiceJet, which has struggled to raise fresh funds, has extended its cancellations through Dec. 31, marking another extension of its suspension (Photo: Shutterstock) Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
+      <strong><a href="https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html">CDSL, NSDL expand consolidated account statements to show bank deposits</a></strong>
+      <p>Participation is voluntary, and investors can withdraw or pause consent | Illustration: Ajaya Mohanty Don&#x27;t miss the most important news and views of the day. Get them on our Telegram channel</p>
     </td>
   </tr>
 </table>
@@ -211,11 +211,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/137001450.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-135872,resizemode-75,msid-137001450/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/jobs/exams-results/govt-weighs-lowering-neet-pg-qualifying-percentile-as-20000-seats-lie-vacant/articleshow/137035635.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-177408,resizemode-75,msid-137035635/jobs/exams-results/govt-weighs-lowering-neet-pg-qualifying-percentile-as-20000-seats-lie-vacant.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/economy/policy/finance-minister-sitharaman-tables-banking-reforms-bill-in-ls-proposing-to-raise-foreign-investment-cap-in-public-sector-banks-to-49/articleshow/137001450.cms">Foreign investors may get bigger bite of PSU banks</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/jobs/exams-results/govt-weighs-lowering-neet-pg-qualifying-percentile-as-20000-seats-lie-vacant/articleshow/137035635.cms">Govt weighs lowering NEET-PG qualifying percentile</a></strong>
+      <p>Listen to this article in summarized format (Catch all the Business News , Breaking News , and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET ePaper online.</p>
     </td>
   </tr>
 </table>
@@ -229,19 +229,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/murder-accused-prashanta-barman-on-the-run-for-over-1-year-calcutta-high-court-calls-him-mr-india-of-anil-kapoor-film-12507622#publisher=newsstand">Murder Accused On The Run For Over 1 Year, Calcutta High Court Calls Him &#x27;Mr India&#x27;</a></strong>
-      <p>The suspended BDO, Prashanta Barman, is the main accused in the murder of a gold trader, whose body was recovered from a canal-side area near Kolkata on October 29 last year.</p>
+      <strong><a href="https://www.ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485#publisher=newsstand">Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon</a></strong>
+      <p>The IMD has cautioned that commuters and holiday planners must prepare for a sharp pivot over the weekend where there could be wet spells and thunderstorms.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/world/united-nations-un-sheikh-hasina-india-bangladesh-narendra-modi-jaishankar-dhaka-new-delhi-8556464/"><img src="https://s3.india.com/wp-content/uploads/2015/06/indiacom-image-banner_01.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-christmas-eve-horror-class-11-student-saksham-found-dead-in-madhu-vihar-near-mahindra-thar-utsav-ground-family-alleges-spine-broken-shot-in-head-8556741/"><img src="https://static.india.com/wp-content/uploads/2026/12/delhi-teen-murder.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/world/united-nations-un-sheikh-hasina-india-bangladesh-narendra-modi-jaishankar-dhaka-new-delhi-8556464/">UN urges India, Bangladesh to resolve Sheikh Hasina return issue in ‘spirit of good neighbourly relations’</a></strong>
-      <p>New Delhi: With Bangladesh’s deposed prime minister Sheikh Hasina planning to return to her country soon, the UN underlined the importance of India and Bangladesh working this out “in the spirit of good neighbourly relations.” Hasina has announced she may return to Bangladesh between December...</p>
+      <strong><a href="https://www.india.com/news/india/delhi-christmas-eve-horror-class-11-student-saksham-found-dead-in-madhu-vihar-near-mahindra-thar-utsav-ground-family-alleges-spine-broken-shot-in-head-8556741/">Delhi Christmas eve horror: Class 11 student found dead in Madhu Vihar; family alleges spine broken, shot in head</a></strong>
+      <p>A 17-year-old schoolboy was shot in the head in Delhi’s Madhu Vihar area on Christmas Eve. The Class 11 student was found in a critical condition near a black Mahindra Thar parked at Utsav Ground after his family launched a search for him late on...</p>
     </td>
   </tr>
 </table>
@@ -261,41 +261,41 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/we-will-never-move-away-kanimozhi-assures-minorities-of-dmk-support-101798100186847.html">‘We will never move away’: Kanimozhi assures minorities of DMK support</a></strong>
-      <p>Thoothukudi MP Kanimozhi Karunanidhi on Tuesday promised that the Dravida Munnetra Kazhagam (DMK) will continue to be “your voices”, assuring minorities of her party’s support at a Christmas celebration in New Delhi. A poet and journalist, the Tamil Nadu leader is the DMK’s deputy general...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/indian-womans-disappearance-from-pattaya-scuba-dive-thailand-faulty-gear-unlicensed-trainer-multi-agency-search-operations-latest-news-101798187169731.html">Faulty gear, unlicensed trainer: Details in Indian woman&#x27;s disappearance from Pattaya scuba dive</a></strong>
+      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss">Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment</a></strong>
-      <p>Sixteen people were killed in aerial strikes across Ukraine ahead of the ceasefire beginning A two-day Christmas ceasefire between Ukraine and Russia appears to be holding after a preceding barrage of Russian strikes killed at least 16 people and injured many more, according to authorities....</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss">Pope prays for &#x27;peace of Christmas&#x27; as Ukraine and Russia truce holds</a></strong>
+      <p>A 48-hour truce between Ukraine and Russia was largely holding on Christmas Day, ahead of its expiry on Friday night. Pope Leo XIV prayed for the &quot;peace of Christmas&quot; all over the world as he led a Christmas Eve Mass in the Vatican. &quot;May this...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/w8xlpy/article71851984.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-24%20at%2012.49.13.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/chhattisgarh//article71855957.ece"><img src="https://th-i.thgim.com/public/incoming/gc7bps/article71855968.ece/alternates/LANDSCAPE_1200/20261225055L.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece">Decapitated body of woman found in Coimbatore; police suspect ex-boyfriend of murder</a></strong>
-      <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
+      <strong><a href="https://www.thehindu.com/news/national/chhattisgarh//article71855957.ece">Tribal body seeks probe into Chhattisgarh Assembly siege, those involved to face strict action: CM</a></strong>
+      <p>Addressing a press conference in Raipur on the occasion of Good Governance Day marking the birth anniversary of Atal Bihari Vajpayee, Mr. Sai said the tribal organisation had intended to hold a peaceful demonstration</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/totally-misleading-baseless-sc-dismisses-reports-of-guru-cm-joining-cji-surya-kant-on-tirupati-visit/articleshow/137008051.cms"><img src="https://static.toiimg.com/photo/msid-137008073,imgsize-160452.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/travel-time-between-delhi-haridwar-cut-to-2-5-hrs-nhai-opens-50-km-spur-from-dehradun-eway/articleshow/137036531.cms"><img src="https://static.toiimg.com/photo/msid-137036573,imgsize-125370.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/totally-misleading-baseless-sc-dismisses-reports-of-guru-cm-joining-cji-surya-kant-on-tirupati-visit/articleshow/137008051.cms">&#x27;Totally misleading, baseless&#x27;: SC dismisses reports of guru, CM joining CJI Surya Kant on Tirupati visit</a></strong>
-      <p>&#x27;Totally misleading, baseless&#x27;: SC dismisses reports of guru, CM joining CJI Surya Kant on Tirupati visit</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/travel-time-between-delhi-haridwar-cut-to-2-5-hrs-nhai-opens-50-km-spur-from-dehradun-eway/articleshow/137036531.cms">Travel time between Delhi &amp;amp; Haridwar cut to 2.5 hrs, NHAI opens 50-km spur from Dehradun Eway</a></strong>
+      <p>Ahead of the Kumbh Mela, NHAI has opened the Rs 1,500-crore Haridwar Spur in Uttarakhand, creating a direct link from Uttar Pradesh to Haridwar and NH-58. The route features bridges, flyovers, underpasses and culverts, connecting communities along the corridor. It is expected to cut Delhi–Haridwar...</p>
     </td>
   </tr>
 </table>
@@ -304,19 +304,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/telangana-stares-at-summer-water-power-crisis-el-nino-seeks-rs-30-000-crore-aid-from-centre-12507583#publisher=newsstand">Telangana Stares At Summer Water, Power Crisis, Seeks Rs 30,000 Crore Aid</a></strong>
-      <p>Lower water availability has cut hydel generation, while rising temperatures and consumption are pushing up electricity needs in Telangana.</p>
+      <strong><a href="https://www.ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360#publisher=newsstand">Samajwadi, Congress Face-Off Over &#x27;Mohabbat Ki Dukaan&#x27; After &quot;Traitor&quot; Jibes</a></strong>
+      <p>The standoff and the terse exchange come amid complicated negotiations for seat-sharing in the Uttar Pradesh assembly elections</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/mp-shocker-woman-alleges-man-raped-her-at-knifepoint-pressured-her-to-convert-and-blackmailed-her-with-video-8556426/"><img src="https://static.india.com/wp-content/uploads/2026/12/woman-raped-2.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/world/bangladesh-on-alert-sheikh-hasina-return-via-kolkata-special-jail-ready-arrest-warning-issued-saidur-rahman-calls-it-publicity-stunt-dhaka-8556733/"><img src="https://static.india.com/wp-content/uploads/2026/12/hasina-5.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/mp-shocker-woman-alleges-man-raped-her-at-knifepoint-pressured-her-to-convert-and-blackmailed-her-with-video-8556426/">MP Shocker: Woman alleges man raped her at knifepoint, pressured her to convert and blackmailed her with video</a></strong>
-      <p>MP Shocker: A shocking incident has surfaced from Madhya Pradesh, where a woman accused her neighbour of repeatedly raping her. She claimed that the man threatened to circulate the video of the alleged assault and pressured her to convert to Islam. Police arrested the man,...</p>
+      <strong><a href="https://www.india.com/news/world/bangladesh-on-alert-sheikh-hasina-return-via-kolkata-special-jail-ready-arrest-warning-issued-saidur-rahman-calls-it-publicity-stunt-dhaka-8556733/">Special jail ready, arrest warning issued: What awaits Sheikh Hasina if she returns to Bangladesh</a></strong>
+      <p>A special jail facility has reportedly been prepared for former Bangladesh Prime Minister Sheikh Hasina, who could be arrested immediately if she returns to the country without following the required legal process, sources in the Bangladesh High Commission told News18. Hasina, who has been living...</p>
     </td>
   </tr>
 </table>
@@ -336,29 +336,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/allahabad-hc-allows-uppsc-appeals-sets-aside-order-to-redraw-pcs-apo-exam-results-101798101910158.html">Allahabad HC allows UPPSC appeals, sets aside order to redraw PCS, APO exam results</a></strong>
-      <p>The Allahabad High Court on Thursday set aside a single judge’s order that quashed the preliminary results of the Assistant Prosecution Officer (APO) -2025, the Provincial Civil Services (PCS) -2025 exams and the final results of the PCS-2024 examination. A bench of justices Saumitra Dayal...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/opposition-slams-truck-driver-rubel-sheikh-encounter-killing-in-nadia-bengal-bjp-defends-police-action-bound-to-happen-101798182063861.html">Opposition questions truck driver&#x27;s encounter in Bengal; BJP says ‘bound to happen’</a></strong>
+      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&amp;at_campaign=rss">Drone restrictions introduced at over 150 UK defence sites</a></strong>
-      <p>A photography drone seen flying in the skies New restrictions against drones come into force at more than 150 defence sites across the UK on Thursday. The sites across the country will benefit from being designated as &quot;restricted airspace&quot; and personnel guarding them will be...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss">&#x27;We&#x27;re on constant combat alert&#x27;: Unease near front line as ceasefire begins</a></strong>
+      <p>&#x27;The silence frightens us&#x27;: Ceasefire calm unsettles residents of front-line Ukrainian city It&#x27;s the morning of Christmas Eve, hours after the start of a two-day ceasefire between Russia and Ukraine. In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece"><img src="https://th-i.thgim.com/public/incoming/4jl480/article71852152.ece/alternates/LANDSCAPE_1200/25th_peer_GTBGNGB3GN4AD9.3.jpg.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece"><img src="https://th-i.thgim.com/public/incoming/pmmoia/article71855962.ece/alternates/LANDSCAPE_1200/Singur-back-on-G38GVH4HA.3.jpg.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece">Ladakh-Centre talks unlikely till re-constitution of MHA’s committee, with elected CECs as members</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece">Bengal CM launches scheme for financial aid to farmers, ₹1,610 cr to be transferred to 33 lakh</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -366,11 +366,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/nearly-18000-health-facilities-fail-to-report-heat-illness-data-in-2026/articleshow/137007826.cms"><img src="https://static.toiimg.com/photo/msid-137007849,imgsize-87056.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/pm-modi-to-chair-chief-secretaries-conference-on-december-26-27/articleshow/137035927.cms"><img src="https://static.toiimg.com/photo/msid-137036220,imgsize-75150.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/nearly-18000-health-facilities-fail-to-report-heat-illness-data-in-2026/articleshow/137007826.cms">Nearly 18,000 health facilities fail to report heat illness data in 2026</a></strong>
-      <p>Heat-related illness reporting through IHIP reached 61.2% in 2026, up from 44.6% in 2024 and 48.8% in 2025. Still, only 28,537 of 46,659 facilities submitted data during March–July. Minister of State for Health Prataprao Jadhav said every state and Union Territory reports through IHIP, with...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/pm-modi-to-chair-chief-secretaries-conference-on-december-26-27/articleshow/137035927.cms">PM Modi to chair chief secretaries&#x27; conference on December 26-27</a></strong>
+      <p>PM Modi to chair chief secretaries&#x27; conference on December 26-27</p>
     </td>
   </tr>
 </table>
@@ -379,19 +379,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/bhopal-news/bhopal-woman-raped-filmed-threatened-offered-rs-5-lakh-to-settle-12507607#publisher=newsstand">Bhopal Woman Raped, Filmed, Threatened, Offered Rs 5 Lakh To &quot;Settle&quot;</a></strong>
-      <p>The incident took place on Monday night when the survivor was wrapping up household chores while her husband was sleeping in another room.</p>
+      <strong><a href="https://www.ndtv.com/india-news/beyond-the-smartphones-how-indias-electronics-exports-are-rising-12511375#publisher=newsstand">Beyond The Smartphones: How India&#x27;s Electronics Exports Are Rising</a></strong>
+      <p>Circuit boards, network equipment and memory chips are powering the new wave of growth.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/up-assembly-elections-akhilesh-yadav-enraged-by-rahul-gandhis-labelling-of-allies-as-traitors-complains-to-priyanka-and-kharge-8556402/"><img src="https://static.india.com/wp-content/uploads/2026/12/Akhilesh_Priyanka.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/coimbatore-murder-cctv-shows-accused-boyfriend-with-cake-hours-before-it-womans-headless-body-found-ramanuja-nagar-crematorium-singanallur-8556722/"><img src="https://static.india.com/wp-content/uploads/2026/12/coimbatore-murder.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/up-assembly-elections-akhilesh-yadav-enraged-by-rahul-gandhis-labelling-of-allies-as-traitors-complains-to-priyanka-and-kharge-8556402/">Akhilesh Yadav, enraged by Rahul Gandhi’s labelling of allies as ‘traitors’, complains to Priyanka and Kharge</a></strong>
-      <p>SP vs Congress: Akhilesh Yadav has expressed deep displeasure over Rahul Gandhi calling the MPs of the alliance parties who voted in support of the delimitation bills in the Lok Sabha as ‘traitors’. He has issued a warning to the Congress leadership. He also complained...</p>
+      <strong><a href="https://www.india.com/news/india/coimbatore-murder-cctv-shows-accused-boyfriend-with-cake-hours-before-it-womans-headless-body-found-ramanuja-nagar-crematorium-singanallur-8556722/">Coimbatore murder: CCTV shows accused boyfriend with cake hours before IT woman’s headless body found</a></strong>
+      <p>Fresh CCTV footage has emerged in the murder of a 24-year-old IT professional in Tamil Nadu’s Coimbatore, showing her boyfriend, who is the prime suspect, joining her on her scooter hours before her headless body was discovered near a crematorium. The footage, reportedly recorded on...</p>
     </td>
   </tr>
 </table>
@@ -411,29 +411,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/not-a-mining-expert-spent-2-mins-row-erupts-over-rahul-gandhis-asansol-coal-mine-visit-bjp-reacts-congress-101798098940970.html">&#x27;Not a mining expert&#x27;, &#x27;spent 2 mins&#x27;: Row erupts over Rahul Gandhi&#x27;s Asansol mine visit</a></strong>
-      <p>Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/khandu-describes-vajpayee-as-a-visionary-leader-statesman-101798185186884.html">Khandu describes Vajpayee as a visionary leader, statesman</a></strong>
+      <p>Itanagar, Arunachal Pradesh Chief Minister Pema Khandu on Friday described former Prime Minister Atal Bihari Vajpayee as one of India&#x27;s most visionary leaders and statesmen, saying his words, vision and leadership continue to inspire generations and remind the country of the true meaning of good...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&amp;at_campaign=rss">Who died in 2026? Notable deaths of the year</a></strong>
-      <p>A country music superstar, a British icon of cinema, a Bollywood queen and a civil rights leader who paved the way for the first black US president - just some of the well-known people no longer with us as 2026 draws to a close. In...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&amp;at_campaign=rss">Royal Family to attend traditional service at Sandringham</a></strong>
+      <p>The King and Queen at last year&#x27;s church service The Royal Family will be at Sandringham later for their traditional Christmas celebration. King Charles III and Queen Camilla will attend the Christmas service at St Mary Magdalene Church on the estate in Norfolk for one...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"><img src="https://th-i.thgim.com/public/incoming/pz5e1z/article71851931.ece/alternates/LANDSCAPE_1200/PTI12_24_2026_000144B.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece"><img src="https://th-i.thgim.com/public/news/national/b7j4l7/article71855917.ece/alternates/LANDSCAPE_1200/UPCongress.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece">Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece">Former Uttar Pradesh RLD chief Ramashish Rai joins Congress</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -441,11 +441,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/christmas-miracle-congress-leader-says-up-seat-sharing-deal-with-sp-expected-soon/articleshow/137007649.cms"><img src="https://static.toiimg.com/photo/msid-137007705,imgsize-1094704.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/days-numbered-bjp-calls-rahul-fake-leader-of-india-bloc-amid-traitor-row-with-allies/articleshow/137036367.cms"><img src="https://static.toiimg.com/photo/msid-137036412,imgsize-90160.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/christmas-miracle-congress-leader-says-up-seat-sharing-deal-with-sp-expected-soon/articleshow/137007649.cms">Christmas miracle? Congress leader says UP seat-sharing deal with SP expected soon</a></strong>
-      <p>With Christmas approaching, Congress and the Samajwadi Party are aiming to settle their Uttar Pradesh seat-sharing arrangement, though talks over constituencies continue. Rajendra Pal Gautam said Congress has provided its preferred seats. Akhilesh Yadav and Priyanka Gandhi Vadra stressed partnership against the BJP and the...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/days-numbered-bjp-calls-rahul-fake-leader-of-india-bloc-amid-traitor-row-with-allies/articleshow/137036367.cms">&#x27;Days numbered&#x27;: BJP calls Rahul &#x27;fake leader&#x27; of INDIA bloc amid &#x27;traitor&#x27; row with allies</a></strong>
+      <p>&#x27;Days numbered&#x27;: BJP calls Rahul &#x27;fake leader&#x27; of INDIA bloc amid &#x27;traitor&#x27; row with allies</p>
     </td>
   </tr>
 </table>
@@ -454,19 +454,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/opinion/threats-warnings-execution-why-does-hasina-still-want-to-return-to-dhaka-12507405#publisher=newsstand">Opinion: Opinion | Why Sheikh Hasina Is So Desperate To Return To Dhaka On Her Own Terms</a></strong>
-      <p>For Hasina, the distinction between &#x27;extradition&#x27; and voluntary &#x27;return&#x27; is politically consequential.</p>
+      <strong><a href="https://www.ndtv.com/india-news/air-india-employee-nitin-agarwal-who-killed-wife-with-hammer-wanted-son-dowry-12511365#publisher=newsstand">Air India Employee Who Killed Wife With Hammer Wanted Son, Dowry</a></strong>
+      <p>The woman&#x27;s father claimed that the couple&#x27;s frequent arguments stemmed from Nitin&#x27;s demands for a son and dowry.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/world/bangladesh-suspends-india-cargo-train-services-ahead-of-sheikh-hasinas-return-tightens-bengal-border-security-8556389/"><img src="https://static.india.com/wp-content/uploads/2026/12/hasina.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/nadia-school-van-accident-accused-truck-driver-shot-dead-by-police-during-escape-bid-he-snatched-cops-gun-fired-2-rounds-8556717/"><img src="https://static.india.com/wp-content/uploads/2026/12/nadia-.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/world/bangladesh-suspends-india-cargo-train-services-ahead-of-sheikh-hasinas-return-tightens-bengal-border-security-8556389/">Bangladesh suspends Indian cargo train services ahead of Sheikh Hasina’s return, tightens Bengal border security</a></strong>
-      <p>Bangladesh Suspended India Cargo Trains: Amid violent protests and political unrest over ousted prime minister Sheikh Hasina’s planned return, Bangladesh on Thursday halted all cargo train operations from India until December 31. The neighbouring country cited intensified security alerts. Bangladesh Railway wrote a letter to...</p>
+      <strong><a href="https://www.india.com/news/india/nadia-school-van-accident-accused-truck-driver-shot-dead-by-police-during-escape-bid-he-snatched-cops-gun-fired-2-rounds-8556717/">Nadia school van accident: Accused truck driver shot dead by police during escape bid, he snatched cop’s Gun, fired 2 rounds</a></strong>
+      <p>Rubel Sheikh, the truck driver accused of causing a deadly accident involving a school vehicle in West Bengal’s Nadia district, died after being shot by police during an alleged escape attempt on Friday morning. According to police, Rubel was being taken to a hospital after...</p>
     </td>
   </tr>
 </table>
@@ -486,29 +486,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/govt-has-no-immediate-plans-for-comprehensive-regulatory-framework-for-ai-india-says-it-ministry-101798097834738.html">Govt has no immediate plans for comprehensive regulatory framework for AI, says IT ministry</a></strong>
-      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/prime-minister-narendra-modi-to-chair-6th-national-conference-of-chief-secretaries-101798185151005.html">Prime Minister Narendra Modi to chair 6th National Conference of Chief Secretaries</a></strong>
+      <p>Sanjeev K Jha is a senior journalist with nearly three decades of experience covering a wide range of beats, including bureaucracy, politics, and security issues such as ISI-linked activities in border regions. His reporting also extends to culture, with work on music and Bollywood. Currently...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d04/live/80fd2c70-fed9-11f1-839e-310ed0f73c2d.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&amp;at_campaign=rss">One in four Church of England senior bishop posts vacant at Christmas</a></strong>
-      <p>Salisbury is without a lead bishop while complaints against Stephen Lake (pictured third from left) are investigated Senior clergy have called the system for appointing bishops &quot;clogged&quot; and &quot;dysfunctional&quot;, with one in four diocesan bishop roles vacant as the Church of England heads into Christmas....</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&amp;at_campaign=rss">&#x27;Best Christmas present&#x27;: Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling</a></strong>
+      <p>The stepson of Sir Ranulph Fiennes has described how visiting the British explorer for the first time in more than two years &quot;was the best Christmas present&quot;. Alex Millington-Cotes visited the 82-year-old at a care home on Wednesday days after a judge suspended Sir Ranulph&#x27;s...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-keeping-mum-on-lakshadweep-crisis-says-mv-govindan/article71851955.ece"><img src="https://th-i.thgim.com/public/news/national/kerala/mcsicq/article71852136.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-24%20at%2013.20.48.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/cities/Mangalore/fisherfolk-in-mangaluru-urge-government-to-develop-three-islands-near-malpe-as-an-outer-port/article71855837.ece"><img src="https://th-i.thgim.com/public/incoming/5ae96c/article71855908.ece/alternates/LANDSCAPE_1200/UDGVP_22-11-2012_18-1-47_23UDUGP2.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-keeping-mum-on-lakshadweep-crisis-says-mv-govindan/article71851955.ece">Keralam CM Satheesan keeping mum on Lakshadweep crisis, says M.V. Govindan</a></strong>
+      <strong><a href="https://www.thehindu.com/news/cities/Mangalore/fisherfolk-in-mangaluru-urge-government-to-develop-three-islands-near-malpe-as-an-outer-port/article71855837.ece">Fisherfolk in Mangaluru urge government to develop three islands near Malpe as an ‘outer port’</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -516,11 +516,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/no-blockade-no-supply-ban-centre-debunks-claims-over-lakshadweep-cargo-movement/articleshow/137006494.cms"><img src="https://static.toiimg.com/photo/msid-137006666,imgsize-7977836.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/rbi-net-sells-23-8bn-in-oct-re-less-undervalued-in-nov/articleshow/137035132.cms"><img src="https://static.toiimg.com/photo/msid-137035179,imgsize-95798.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/no-blockade-no-supply-ban-centre-debunks-claims-over-lakshadweep-cargo-movement/articleshow/137006494.cms">No blockade, no supply ban: Centre debunks claims over Lakshadweep cargo movement</a></strong>
-      <p>The Centre has denied claims of a blockade in Lakshadweep, saying essential goods and construction supplies continue to arrive through regulated cargo operations. An administration fact sheet recorded activity across eight islands from December 19 to 22. Private vessels need prior sailing permission for security...</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/rbi-net-sells-23-8bn-in-oct-re-less-undervalued-in-nov/articleshow/137035132.cms">RBI net sells $23.8bn in Oct, Re less undervalued in Nov</a></strong>
+      <p>RBI net sells $23.8bn in Oct, Re less undervalued in Nov</p>
     </td>
   </tr>
 </table>
@@ -532,33 +532,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427000/427005.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426809.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS">Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout</a></strong>
-      <p>Jake Weatherald is set for a recall after Renshaw&#x27;s saw him sidelined for the Melbourne Test, but signs were promising for Alex Carey, Pat Cummins and Josh Hazlewood</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS">Asa Tribe ruled out of South Africa tour after eye operation</a></strong>
+      <p>Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568195.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427100/427143.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568247.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426800/426850.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1568195.html?ex_cid=OTC-RSS">Pay disparity between overseas and local players - PSL under scrutiny</a></strong>
-      <p>&quot;It looks like we&#x27;re under-rating our own players,&quot; Mohammad Hafeez says after PSL franchises shell out massive amounts to bring on board big-ticket overseas stars</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1568247.html?ex_cid=OTC-RSS">Archer sees no need to wobble, as England&#x27;s quicks begin to gel</a></strong>
+      <p>Fast bowler brings his own attributes to the table, as he relishes his senior status within the squad</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427100/427138.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426900/426983.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS">Robinson savours &#x27;surreal&#x27; No.1 ranking after triumphant Test return</a></strong>
-      <p>Bowler&#x27;s commitment to greater fitness has reaped rewards but he hasn&#x27;t upped his pace</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS">Can upbeat England breach South Africa&#x27;s fortress?</a></strong>
+      <p>South Africa have won 25 out of 31 Tests at SuperSport Park, with three draws and three defeats - the most recent of which came against India in 2021</p>
     </td>
   </tr>
 </table>
@@ -568,5 +568,5 @@ pie showData
 ## Edition Metadata
 
 - **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (4) · **The Hindu** (4) · **Times of India** (4)
-- **Archive:** [`archive/2026-12-24.md`](archive/2026-12-24.md)
+- **Archive:** [`archive/2026-12-25.md`](archive/2026-12-25.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
