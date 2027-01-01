@@ -1,21 +1,21 @@
 # AI Daily News Digest
 
-**Edition:** December 31, 2026 · 03:06 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** January 01, 2027 · 03:25 PM IST &nbsp;|&nbsp; **Stories:** 44 &nbsp;|&nbsp; **Sources:** 11 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** 28 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez
-> - **India.com:** ICICI Bank app down: Bank faces major outage, users report problems accessing mobile app, online services
+> - **NDTV:** Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42
+> - **India.com:** 2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power
 > - **OneIndia:** PM Modi distributes 71,000 appointment letters to new recruits
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (31 Dec 2026)
-    "Business" : 14
+    title Stories by Topic (01 Jan 2027)
+    "Business" : 12
     "General" : 28
-    "Sports" : 3
+    "Sports" : 4
 ```
 
 ## Lead Stories
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand">28 Dead, Many Missing As Massive Avalanche Buries Village In J&amp;K&#x27;s Gurez</a></strong>
-      <p>The avalanche has buried Gund Gul Sheikh village in Gurez near the Line of Control in Jammu and Kashmir. It is not clear when exactly did the avalanche hit the village.</p>
+      <strong><a href="https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand">Jammu &amp; Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42</a></strong>
+      <p>Jammu &amp; Kashmir Avalanche Updates: Chief Minister Omar Abdullah&#x27;s Office, in a post on X, said he is &quot;closely monitoring&quot; the situation and that coordination teams are on the ground to facilitate rescue operations.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/icici-bank-app-down-bank-faces-major-outage-users-report-problems-accessing-mobile-app-online-services-8558503/"><img src="https://static.india.com/wp-content/uploads/2026/12/icici-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/"><img src="https://static.india.com/wp-content/uploads/2027/01/akhilesh-yadav-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/icici-bank-app-down-bank-faces-major-outage-users-report-problems-accessing-mobile-app-online-services-8558503/">ICICI Bank app down: Bank faces major outage, users report problems accessing mobile app, online services</a></strong>
-      <p>ICICI Bank App Down: In the latest spate of banking sector outages, ICICI Bank on Thursday reported that its services were down, with users reporting issues accessing digital banking services. Most users stated that ICICI Bank’s mobile app was not working and transactions were being...</p>
+      <strong><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/">2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power</a></strong>
+      <p>2027 UP Polls: Samajwadi Party chief Akhilesh Yadav on Friday promised the people of Uttar Pradesh that if his party forms the government and he becomes the chief minister, he will make sure that his government provides Rs 40,000 in financial assistance to women, jobs...</p>
     </td>
   </tr>
 </table>
@@ -56,8 +56,8 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/rbi-framework-against-coercive-loan-recovery-by-microfinance-companies-from-january-1-centre-101798708485103.html">RBI framework against coercive loan recovery by microfinance companies from January 1: Centre</a></strong>
-      <p>Surendra P. Gangan is an Associate Editor with the Mumbai Edition of the Hindustan Times, covering politics, social and economic issues, and Maharashtra affairs. With more than three decades of experience in journalism, he has reported extensively on Maharashtra’s political landscape, its evolving power equations...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html">Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police</a></strong>
+      <p>A 36-year-old Kumaoni folk singer, his mother and sister-in-law were killed, while his one-year-old nephew and the car driver were injured after a dumper rammed into their vehicle near the Paheniya toll plaza in Uttarakhand’s Udham Singh Nagar district on Friday morning, police said. Police...</p>
     </td>
   </tr>
 </table>
@@ -65,7 +65,7 @@ pie showData
 ## Browse by Category
 
 <details>
-  <summary><strong>Business</strong> (14 stories)</summary>
+  <summary><strong>Business</strong> (12 stories)</summary>
 
 <table>
   <tr>
@@ -80,32 +80,22 @@ pie showData
 
 <table>
   <tr>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-71586,resizemode-75,msid-137216461/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/politics-and-nation/year-end-council-of-ministers-meet-modi-asks-ministries-to-work-with-states-to-tap-fta-opportunities-and-boost-exports/articleshow/137180011.cms">Modi asks ministries to tap FTA opportunities</a></strong>
-      <p>(You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET ePaper online.</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms">Gurez avalanche: Army, IAF evacuate 84 people</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/who-are-jhon-arockiasamy-and-vishnu-reddy-tamil-nadu-cm-vijay-s-close-aides-appointed-as-special-advisers-11798707338527.html"><img src="https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/Tam_1798707535402_8IwN_1798707541709_XWcf_05ff397e-79f3-4d82-9051-b843a2a764fc_b89L.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/iit-placements-2026-iit-placement-season-11798775319296.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/EU-AI--0_1777541371444_1777541381748_1798795767556_hWdz_c112588b-e45f-4080-b57c-4f11757f276b_iKCg.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/who-are-jhon-arockiasamy-and-vishnu-reddy-tamil-nadu-cm-vijay-s-close-aides-appointed-as-special-advisers-11798707338527.html">Who are Jhon Arockiasamy and Vishnu Reddy? Tamil Nadu CM Vijay’s close aides appointed as Special Advisers</a></strong>
-      <p>An RTI reply revealed details about the controversial appointment of B Jhon Arockiasamy and Y Vishnu Reddy as Special Advisers to Tamil Nadu Chief Minister C Joseph Vijay. Arockiasamy and Reddy&#x27;s appointments were not publicised, leading to political discussion around their official status. Earlier, the...</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/31/9343/full/1791274342-0883.jpg" width="180" alt="" /></a></td>
-    <td valign="top">
-      <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html">ICICI Bank customers report issues accessing digital banking services</a></strong>
-      <p>ICICI Bank customers reported difficulties accessing its iMobile app and internet banking services on Thursday. It remains unclear whether the outage is linked to a cybersecurity incident</p>
+      <strong><a href="https://www.livemint.com/news/india/iit-placements-2026-iit-placement-season-11798775319296.html">Mint Explainer: What’s changing in IIT placements as AI reshapes tech hiring?</a></strong>
+      <p>The Indian Institutes of Technology (IIT) placement season is an important barometer of India’s technology hiring market, offering an early look at which skills companies value and how much they are willing to pay for them. The first phase of the 2026-27 recruitment drive pointed...</p>
     </td>
   </tr>
 </table>
@@ -123,33 +113,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/mumbai-man-earning-18lpa-gave-up-rs-2-crore-bank-balance-home-loans-and-moved-to-a-village-in-ratnagiri-he-and-his-wife-built-a-20-acre-farmstay-there-that-now-earns-over-rs-25-lakh-a-year/articleshow/137192028.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-198091,resizemode-75,msid-137192028/news/new-updates/mumbai-man-earning-18lpa-gave-up-rs-2-crore-bank-balance-home-loans-and-moved-to-a-village-in-ratnagiri-he-and-his-wife-built-a-20-acre-farmstay-there-that-now-earns-over-rs-25-lakh-a-year.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-155396,resizemode-75,msid-137220628/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/mumbai-man-earning-18lpa-gave-up-rs-2-crore-bank-balance-home-loans-and-moved-to-a-village-in-ratnagiri-he-and-his-wife-built-a-20-acre-farmstay-there-that-now-earns-over-rs-25-lakh-a-year/articleshow/137192028.cms">Mumbai man gives up ₹2 cr for ₹25 l/yr village life</a></strong>
-      <p>(You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET ePaper online.</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms">Man orders Rs 1.02l 24-karat gold coin on New Year</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/jammu-and-kashmir-avalanche-60-feared-dead-in-gurez-ndrf-teams-being-mobilised-says-cm-omar-abdullah-11798703258257.html"><img src="https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/jK_1798705120694_3hqk_1798705124458_axwf_66fd8e78-017e-472a-96b8-2b4409d4eeac_ygVg.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html"><img src="https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news_3_1733464427658_1733464446564.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/jammu-and-kashmir-avalanche-60-feared-dead-in-gurez-ndrf-teams-being-mobilised-says-cm-omar-abdullah-11798703258257.html">Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah</a></strong>
-      <p>Jammu and Kashmir Chief Minister Omar Abdullah on Thursday said the death toll from the avalanche in Gurez’s GG Sheikh village was yet to be confirmed, although initial indications suggested it could be around 60. He said local MLA Nazir Gurezi was at the site...</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/flipkart-group-cfo-sriram-venkataraman-to-continue-in-role-reverses-planned-exit-126123100453_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/31/9343/full/1790235363-9321.jpg" width="180" alt="" /></a></td>
-    <td valign="top">
-      <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/companies/news/flipkart-group-cfo-sriram-venkataraman-to-continue-in-role-reverses-planned-exit-126123100453_1.html">Flipkart retains CFO Sriram Venkataraman months after announcing his exit</a></strong>
-      <p>Interim CEO tells staff his focus on strong governance will be invaluable in next chapter</p>
+      <strong><a href="https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html">Trump Signs Order to Prohibit Money Transfers to Somalia</a></strong>
+      <p>President Donald Trump on Wednesday signed an executive order prohibiting money transfers to Somalia, the latest step by the administration singling out migrants from that country. The order would apply to transfers to Somalia from or through the US or from a US person, wherever...</p>
     </td>
   </tr>
 </table>
@@ -167,33 +146,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/wealth/invest/6-smart-money-resolutions-for-2027-prepare-for-ai-job-uncertainty-repay-loans-rebalance-investments-and-more/articleshow/137188805.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-188308,resizemode-75,msid-137188805/wealth/invest/6-smart-money-resolutions-for-2027-prepare-for-ai-job-uncertainty-repay-loans-rebalance-investments-and-more.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-82076,resizemode-75,msid-137213522/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/wealth/invest/6-smart-money-resolutions-for-2027-prepare-for-ai-job-uncertainty-repay-loans-rebalance-investments-and-more/articleshow/137188805.cms">6 smart money resolutions to follow in 2027</a></strong>
-      <p>Listen to this article in summarized format (Join our ETWealth WhatsApp channel for all the latest updates) (Catch all the Personal Finance News , Breaking News , Budget 2025 Events and Latest News Updates on The Economic Times .) Subscribe to ET Prime and read...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms">India&#x27;s tax office is swamped with a new question</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/who-is-m-saikumar-tamil-nadu-chief-secretary-could-get-state-planning-commission-vice-chairman-post-after-retirement-11798702051683.html"><img src="https://www.livemint.com/lm-img/img/2026/12/31/1600x900/logo/Tamil_1798702042444_ugg9_1798702045870_vDnM_a24e285d-c63a-4ddd-aa82-4d0af893300f_2iJZ.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Punjab-s-cumulative-gross-GST-revenue-registered-a_1798790556782_9bcy_1798790556928_E7EX_470c9fa7-ca3b-4d7f-a628-a276163a40b5_NX5Q.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/who-is-m-saikumar-tamil-nadu-chief-secretary-could-get-state-planning-commission-vice-chairman-post-after-retirement-11798702051683.html">Who is M Saikumar? Tamil Nadu Chief Secretary may become State Planning Commission vice-chairman after retirement</a></strong>
-      <p>Tamil Nadu Chief Secretary M Saikumar is reportedly being considered for the post of Vice Chairman of the State Planning Commission (SPC) after his retirement on 28 February 2027, as Chief Minister C Joseph Vijay seeks to tap his administrative experience and expertise in development...</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="190" valign="top"><a href="https://www.business-standard.com/india-news/avalanche-hits-jammu-and-kashmir-s-gurez-region-dozens-feared-trapped-126123100431_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2026-12/31/9343/full/1798445157-0959.jpg" width="180" alt="" /></a></td>
-    <td valign="top">
-      <sub>BUSINESS · Business Standard</sub><br />
-      <strong><a href="https://www.business-standard.com/india-news/avalanche-hits-jammu-and-kashmir-s-gurez-region-dozens-feared-trapped-126123100431_1.html">28 killed as avalanche hits Jammu and Kashmir&#x27;s Gurez; Air Force deployed</a></strong>
-      <p>The IAF task force is coordinating with local authorities in Gurez as IAF and Army teams have been deployed in the sector to carry out humanitarian assistance operations</p>
+      <strong><a href="https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html">GST collections rise 15.8% in April-December, December mop-up jumps 24%</a></strong>
+      <p>India&#x27;s gross goods and services tax (GST) collections reached ₹ 19.10 trillion during April-December 2026, up 15.8% from ₹ 16.50 trillion in the corresponding period of 2025. This puts the current fiscal year on course to surpass the record full-year collection of ₹ 22.27 trillion...</p>
     </td>
   </tr>
 </table>
@@ -210,11 +178,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission/articleshow/137192485.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-216258,resizemode-75,msid-137192485/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-46310,resizemode-75,msid-137217109/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/wealth/legal/will/man-found-bank-was-charging-17-55-instead-of-10-on-rs-20-lakh-loan-ends-up-paying-rs-22-lakh-more-83-extra-emis-he-fought-back-and-won-relief-in-consumer-commission/articleshow/137192485.cms">Bank charged 17.55% not 10%: Delhi man wins relief</a></strong>
-      <p>Listen to this article in summarized format (Join our ETWealth WhatsApp channel for all the latest updates) (Catch all the Personal Finance News , Breaking News , Budget 2025 Events and Latest News Updates on The Economic Times .) Subscribe to ET Prime and read...</p>
+      <strong><a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms">Deals &amp;amp; bills drive Rs 32.4 lakh cr e-trade in Dec</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/mint-explainer-why-treds-platforms-are-bringing-in-a-second-layer-of-financiers-11798780395727.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/TReDS_1795500862678_2JGz_1795500897586_WY7m_732bfe_1798784186883_nrDT_1798784187039_mCU7_ef460407-a3ac-45de-9901-76c0f97d10dd_BuBs.png" width="180" alt="" /></a></td>
+    <td valign="top">
+      <sub>BUSINESS · Livemint</sub><br />
+      <strong><a href="https://www.livemint.com/news/mint-explainer-why-treds-platforms-are-bringing-in-a-second-layer-of-financiers-11798780395727.html">Mint explainer: why TReDS platforms are bringing in a second layer of financiers</a></strong>
+      <p>Two of India&#x27;s four RBI-registered Trade Receivables Discounting System (TReDS) platforms have begun using securitization to bring in a second layer of financiers for MSME invoices, following an announcement in the FY27 Union budget. TReDS platforms help micro, small and medium enterprises (MSMEs) get paid...</p>
     </td>
   </tr>
 </table>
@@ -228,19 +207,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983#publisher=newsstand">28 Dead, Many Missing As Massive Avalanche Buries Village In J&amp;K&#x27;s Gurez</a></strong>
-      <p>The avalanche has buried Gund Gul Sheikh village in Gurez near the Line of Control in Jammu and Kashmir. It is not clear when exactly did the avalanche hit the village.</p>
+      <strong><a href="https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand">Jammu &amp; Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42</a></strong>
+      <p>Jammu &amp; Kashmir Avalanche Updates: Chief Minister Omar Abdullah&#x27;s Office, in a post on X, said he is &quot;closely monitoring&quot; the situation and that coordination teams are on the ground to facilitate rescue operations.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/icici-bank-app-down-bank-faces-major-outage-users-report-problems-accessing-mobile-app-online-services-8558503/"><img src="https://static.india.com/wp-content/uploads/2026/12/icici-1.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/"><img src="https://static.india.com/wp-content/uploads/2027/01/akhilesh-yadav-2.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/icici-bank-app-down-bank-faces-major-outage-users-report-problems-accessing-mobile-app-online-services-8558503/">ICICI Bank app down: Bank faces major outage, users report problems accessing mobile app, online services</a></strong>
-      <p>ICICI Bank App Down: In the latest spate of banking sector outages, ICICI Bank on Thursday reported that its services were down, with users reporting issues accessing digital banking services. Most users stated that ICICI Bank’s mobile app was not working and transactions were being...</p>
+      <strong><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/">2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power</a></strong>
+      <p>2027 UP Polls: Samajwadi Party chief Akhilesh Yadav on Friday promised the people of Uttar Pradesh that if his party forms the government and he becomes the chief minister, he will make sure that his government provides Rs 40,000 in financial assistance to women, jobs...</p>
     </td>
   </tr>
 </table>
@@ -260,29 +239,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/rbi-framework-against-coercive-loan-recovery-by-microfinance-companies-from-january-1-centre-101798708485103.html">RBI framework against coercive loan recovery by microfinance companies from January 1: Centre</a></strong>
-      <p>Surendra P. Gangan is an Associate Editor with the Mumbai Edition of the Hindustan Times, covering politics, social and economic issues, and Maharashtra affairs. With more than three decades of experience in journalism, he has reported extensively on Maharashtra’s political landscape, its evolving power equations...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html">Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police</a></strong>
+      <p>A 36-year-old Kumaoni folk singer, his mother and sister-in-law were killed, while his one-year-old nephew and the car driver were injured after a dumper rammed into their vehicle near the Paheniya toll plaza in Uttarakhand’s Udham Singh Nagar district on Friday morning, police said. Police...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&amp;at_campaign=rss">Wallace &amp; Gromit&#x27;s Nick Park, Strictly&#x27;s Shirley Ballas and F1 star Lando Norris lead New Year Honours list</a></strong>
-      <p>The creator of Wallace and Gromit, Nick Park, Strictly Come Dancing&#x27;s Shirley Ballas and F1 driver Lando Norris are among those honoured this year Wallace &amp; Gromit creator Nick Park has received a knighthood and Strictly Come Dancing judge Shirley Ballas has become an MBE...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss">Watch: Fireworks, drones and bell tolling at new year celebrations across the world</a></strong>
+      <p>New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by enormous displays of fireworks and drones in the night skies. In Kyoto, Japan, monks rang a bell in a temple to welcome 2027. Meanwhile, in Thailand&#x27;s Chiang Mai...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"><img src="https://th-i.thgim.com/public/news/national/v8wzku/article71876152.ece/alternates/LANDSCAPE_1200/avalanche2.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece"><img src="https://th-i.thgim.com/public/incoming/kln1mb/article71879739.ece/alternates/LANDSCAPE_1200/iStock-2252308970.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece">Jammu and Kashmir avalanche LIVE: 28 killed, 63 missing as massive avalanche strikes Gurez area</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece">Tamil Nadu government announces Pongal bonus for employees, teachers, and pensioners</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -290,11 +269,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/haryana-governor-ashim-kumar-ghosh-ceases-to-hold-office-punjab-governor-gulab-chand-kataria-given-additional-charge/articleshow/137194852.cms"><img src="https://static.toiimg.com/photo/msid-137195124,imgsize-1296167.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/tgt-pgt-exam-row-yogi-steps-in-after-week-long-protests-orders-expert-panel/articleshow/137220712.cms"><img src="https://static.toiimg.com/photo/msid-137221149,imgsize-310458.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/haryana-governor-ashim-kumar-ghosh-ceases-to-hold-office-punjab-governor-gulab-chand-kataria-given-additional-charge/articleshow/137194852.cms">Haryana governor Ashim Kumar Ghosh ceases to hold office; Punjab governor Gulab Chand Kataria given additional charge</a></strong>
-      <p>President Murmu directed Ashim Kumar Ghosh to leave his post as Haryana governor on Thursday. The Rashtrapati Bhavan announced on Thursday that Ghosh’s tenure had ended under the President’s direction. Punjab Governor Gulab Chand Kataria was appointed to discharge Haryana governor’s functions upon assuming office....</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/tgt-pgt-exam-row-yogi-steps-in-after-week-long-protests-orders-expert-panel/articleshow/137220712.cms">TGT-PGT exam row: Yogi steps in after week-long protests, orders expert panel</a></strong>
+      <p>TGT-PGT exam row: Yogi steps in after week-long protests, orders expert panel</p>
     </td>
   </tr>
 </table>
@@ -303,19 +282,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/world-news/us-intelligence-contradicts-trumps-cuba-developing-missiles-claim-report-12533480#publisher=newsstand">US Intelligence Contradicts Trump&#x27;s &#x27;Cuba Developing Missiles&#x27; Claim: Report</a></strong>
-      <p>US intelligence agencies have not determined that Cuba has a missile development program, said the three people, on the condition of anonymity.</p>
+      <strong><a href="https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand">AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India&#x27;s Future</a></strong>
+      <p>Identifying energy, infrastructure and intelligence as the new currency of national power, Gautam Adani highlighted India&#x27;s opportunity to emerge as a global force in industries that will shape the coming decades.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/delhi-cm-rekha-gupta-announces-uniform-civil-code-rollout-ucc-in-2027-focus-on-womens-rights-nari-shakti-vandan-varsh-8558500/"><img src="https://static.india.com/wp-content/uploads/2026/09/rekha-Gupta.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/telangana-human-egg-racket-case-lookout-notice-issued-against-ktrs-wife-kalvakuntla-shailima-8558723/"><img src="https://static.india.com/wp-content/uploads/2027/01/ktr.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/delhi-cm-rekha-gupta-announces-uniform-civil-code-rollout-ucc-in-2027-focus-on-womens-rights-nari-shakti-vandan-varsh-8558500/">Delhi CM Rekha Gupta announces Uniform Civil Code rollout in 2027, focus on women’s rights</a></strong>
-      <p>Delhi Chief Minister Rekha Gupta on Thursday announced that her government plans to implement the Uniform Civil Code (UCC) in the national capital in 2027. She also said the year would be observed as ‘Nari Shakti Vandan Varsh’, with a special focus on women’s rights,...</p>
+      <strong><a href="https://www.india.com/news/india/telangana-human-egg-racket-case-lookout-notice-issued-against-ktrs-wife-kalvakuntla-shailima-8558723/">Telangana Human Egg Racket Case: Lookout notice issued against KTR’s wife Kalvakuntla Shailima</a></strong>
+      <p>Telangana Human Egg Racket Case: In the latest development in the Telangana IVF racket case, the state police have issued a lookout notice against Kalvakuntla Shailima, wife of Bharat Rashtra Samithi (BRS) working president KT Rama Rao (KTR). The lookout notice has been issued against...</p>
     </td>
   </tr>
 </table>
@@ -335,29 +314,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/andhra-advances-technology-driven-governance-in-2026-rtgs-ceo-101798709069629.html">Andhra advances technology-driven governance in 2026: RTGS CEO</a></strong>
-      <p>Amaravati, From expanding digital public services and strengthening disaster preparedness to deploying artificial intelligence in governance and integrating government databases, Andhra Pradesh has made significant strides in technology-driven administration during 2026. Real Time Governance Society CEO Prakhar Jain said that the state&#x27;s digital governance initiatives...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/centre-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-101798794203171.html">Centre brings iron and steel sector under carbon credit trading scheme</a></strong>
+      <p>Jasjeev Gandhiok is an Assistant Editor with Hindustan Times, where he covers environment, climate change, the clean energy transition and wildlife at the National Bureau. Gandhiok has over a decade of experience in journalism and is based in Delhi. He has reported extensively on Delhi...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss">Dozens feared dead after avalanche buries Kashmir village</a></strong>
-      <p>Kashmir has witnessed heavy snowfall over the past week Dozens of people are feared dead after a massive avalanche struck a remote village in Indian-administered Kashmir, the region&#x27;s chief minister has said. The avalanche buried a number of homes on Thursday in GG Sheikh village...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss">Energy bills rise for millions as higher prices kick in</a></strong>
+      <p>Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay - despite extra government support. Regulator Ofgem&#x27;s new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/dmk-lodges-breach-of-privilege-complaints-against-tamil-nadu-ministers-aadhav-arjuna-nirmal-kumar/article71875914.ece"><img src="https://th-i.thgim.com/public/incoming/6dlnj7/article71876129.ece/alternates/LANDSCAPE_1200/9712_6_6_2025_19_54_25_1__DSC5235.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/72upn4/article68553501.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-08-22%20at%2012.09.19.jpeg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/dmk-lodges-breach-of-privilege-complaints-against-tamil-nadu-ministers-aadhav-arjuna-nirmal-kumar/article71875914.ece">DMK lodges breach of privilege complaints against Tamil Nadu Ministers Aadhav Arjuna, Nirmal Kumar</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece">Kallakurichi sexual harassment case involving TVK MLA: complete coverage</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -365,11 +344,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/who-is-satish-chandra-sharma-retired-sc-judge-heading-the-delimitation-commission/articleshow/137194513.cms"><img src="https://static.toiimg.com/photo/msid-137194615,imgsize-29850.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms"><img src="https://static.toiimg.com/photo/msid-137221051,imgsize-51622.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/who-is-satish-chandra-sharma-retired-sc-judge-heading-the-delimitation-commission/articleshow/137194513.cms">Who is Satish Chandra Sharma, retired SC judge heading the Delimitation Commission</a></strong>
-      <p>Who is Satish Chandra Sharma, retired SC judge heading the Delimitation Commission</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms">India urges Pakistan to release 196 civilian prisoners, fishermen who completed sentences</a></strong>
+      <p>India urges Pakistan to release 196 civilian prisoners, fishermen who completed sentences</p>
     </td>
   </tr>
 </table>
@@ -378,19 +357,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/10-dead-in-meghalaya-coal-mine-blast-family-waits-for-missing-father-12534374#publisher=newsstand">10 Dead In Meghalaya Coal Mine Blast, Family Waits For Missing Father</a></strong>
-      <p>Police have arrested four individuals linked to the suspected illegal mining operation.</p>
+      <strong><a href="https://www.ndtv.com/world-news/uk-enters-new-year-with-law-barring-cigarettes-to-anyone-born-after-2008-12538051#publisher=newsstand">UK Enters New Year With Law Barring Cigarettes To Anyone Born After 2008</a></strong>
+      <p>In 2025, the UK had around 4.9 million adult smokers, nearly 10 percent of the population, according to the Office for National Statistics (ONS).</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/visuals-speeding-scorpio-rams-bike-on-busy-haryana-highway-drags-it-for-metres-3-killed-8558475/"><img src="https://static.india.com/wp-content/uploads/2026/12/haryana-accident.gif" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/pahalgam-terror-attack-court-begins-trial-against-hafiz-saeed-other-pakistan-based-handlers-8558717/"><img src="https://static.india.com/wp-content/uploads/2027/01/pahalgam.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/visuals-speeding-scorpio-rams-bike-on-busy-haryana-highway-drags-it-for-metres-3-killed-8558475/">Visuals: Speeding Scorpio rams bike on busy Haryana highway, drags it for metres, 3 killed</a></strong>
-      <p>Speeding Scorpio Rammed Bike On Haryana Highway: A tragic incident has surfaced from Haryana, where three persons died after a speeding Scorpio SUV rammed into their motorbike, dragging them along the highway. The entire incident was caught on CCTV, which shows the car taking an...</p>
+      <strong><a href="https://www.india.com/news/india/pahalgam-terror-attack-court-begins-trial-against-hafiz-saeed-other-pakistan-based-handlers-8558717/">Pahalgam Terror Attack: Court begins trial against Hafiz Saeed, other Pakistan-based handlers</a></strong>
+      <p>Pahalgam Terror Attack: In the latest development in the Pahalgam terror attack case, a trial in absentia has started against Lashkar-e-Taiba (LeT) chief Hafiz Saeed and other Pakistan-based perpetrators and handlers, the National Investigation Agency (NIA) has said. At least 26 people were killed in...</p>
     </td>
   </tr>
 </table>
@@ -410,29 +389,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/iaf-task-force-coordinating-with-local-admin-to-tackle-situation-in-avalanche-hit-j-k-village-101798708936950.html">IAF task force coordinating with local admin to tackle situation in avalanche-hit J&amp;K village</a></strong>
-      <p>An Indian Air Force (IAF) Task Force set up to deal with the adverse weather in the Kashmir valley is coordinating with the local administration to tackle the situation in avalanche-hit GG Sheikh village in Gurez, news agency ANI reported on Thursday. The agency cited...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/indias-new-generation-believes-in-real-over-reel-bjp-president-nitin-nabin-extends-new-years-greetings-101798787764931.html">&#x27;India&#x27;s new generation believes in real over reel&#x27;: BJP president Nitin Nabin extends New Year&#x27;s greetings</a></strong>
+      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9420/live/44911d40-05bf-11f2-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss">Trump signs legislation to ban Chinese cars from US market</a></strong>
-      <p>US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said. It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively...</p>
+      <strong><a href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss">Storm Eric brings New Year&#x27;s Day snow and wind warnings for parts of UK</a></strong>
+      <p>A picture of a snowy street in Ebbw Vale in south Wales Cold and potentially disruptive weather across parts of the UK has marked the start of 2027, with snow, ice and severe gales threatening New Year&#x27;s Day travel plans. The Met Office has issued...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece"><img src="https://th-i.thgim.com/public/incoming/gdfjno/article71875756.ece/alternates/LANDSCAPE_1200/9864_16-7-2018_17-11-24_1_NEUTRINO-4.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-mla-woman-ias-officer-sexual-harassment-case-timeline-of-key-developments/article71746164.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/72upn4/article68553501.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-08-22%20at%2012.09.19.jpeg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/sci-tech/science/the-idea-behind-the-proposed-observatory-was-to-study-the-properties-of-the-neutrino-using-cosmic-ray-produced-atmospheric-neutrinos-develop-skilled-human-resources-for-experimental-programmes-in-part/article71875680.ece">What the Neutrino Observatory meant to the future of basic sciences; how constant opposition led to its shelving | Explained</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-mla-woman-ias-officer-sexual-harassment-case-timeline-of-key-developments/article71746164.ece">Kallakurichi harassment case against MLA by woman IAS officer in Tamil Nadu: a timeline</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -440,11 +419,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/delhi-to-implement-ucc-in-2027-to-better-serve-womens-interests-says-cm-rekha-gupta/articleshow/137194323.cms"><img src="https://static.toiimg.com/photo/msid-137194435,imgsize-78738.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms"><img src="https://static.toiimg.com/photo/msid-137220784,imgsize-127060.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/delhi-to-implement-ucc-in-2027-to-better-serve-womens-interests-says-cm-rekha-gupta/articleshow/137194323.cms">Delhi to implement UCC in 2027 to better serve women&#x27;s interests, says CM Rekha Gupta</a></strong>
-      <p>Delhi to implement UCC in 2027 to better serve women&#x27;s interests, says CM Rekha Gupta</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms">‘Beloved brother and relative’: Family appeals to EAM S Jaishankar after Hyderabad man dies in Australia</a></strong>
+      <p>Hyderabad native Zakeer Hussain drowned during a family picnic at Melbourne&#x27;s Carrum Beach in Australia. His brother asked Jaishankar to expedite visas for relatives to attend funeral rites in Melbourne. Police said CPR failed, the death was not suspicious, and a coroner&#x27;s report would follow....</p>
     </td>
   </tr>
 </table>
@@ -453,19 +432,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/adani-winds-new-5-mw-turbine-secures-place-in-governments-approved-list-12534077#publisher=newsstand">Adani Wind&#x27;s New 5 MW Turbine Secures Place In Government&#x27;s Approved List</a></strong>
-      <p>With all major components localised, the &#x27;MWL-185-5.0 MW&#x27; platform is a strong example of made-in-India engineering and boosts India&#x27;s energy self-reliance, the company said in a statement.</p>
+      <strong><a href="https://www.ndtv.com/business-news/internet-will-never-be-the-same-again-ashwini-vaishnaws-ai-warning-12537975#publisher=newsstand">Internet Will Never Be The Same Again: Ashwini Vaishnaw&#x27;s AI Warning</a></strong>
+      <p>Vaishnaw said the threat extended beyond conventional cyberattacks, with increasingly powerful AI models potentially capable of identifying weaknesses in security mechanisms developed over decades.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/jammu-and-kashmir-avalanche-latest-update-december-31-death-toll-tulail-gurez-bandipora-avalanche-rescue-ops-details-8558453/"><img src="https://static.india.com/wp-content/uploads/2026/12/avalanche-.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/new-year-horror-couples-car-rams-ambulance-carrying-accident-victim-in-gurugram-four-injured-8558704/"><img src="https://static.india.com/wp-content/uploads/2027/01/accident.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/jammu-and-kashmir-avalanche-latest-update-december-31-death-toll-tulail-gurez-bandipora-avalanche-rescue-ops-details-8558453/">Jammu &amp; Kashmir: Massive avalanche buries village, army base in Gurez, over 60 feared dead</a></strong>
-      <p>A massive avalanche struck GG Sheikh village in the Tulail Valley of Jammu and Kashmir’s Gurez region on Thursday, burying parts of the village and an Army unit base under thick layers of snow. Several people are feared missing, while many others remain stranded in...</p>
+      <strong><a href="https://www.india.com/news/india/new-year-horror-couples-car-rams-ambulance-carrying-accident-victim-in-gurugram-four-injured-8558704/">New Year Horror: Couple’s car rams ambulance carrying accident victim in Gurugram, four injured</a></strong>
+      <p>New Year Horror: A speeding car rammed an ambulance in Gurugram early Friday while it was rushing road accident victims to a hospital. At least four people, including a road accident victim, were injured in the road accident, which took place at Sohna Chowk in...</p>
     </td>
   </tr>
 </table>
@@ -485,29 +464,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/aap-punjab-announces-new-general-secretaries-secretaries-in-punjab-unit-101798708685994.html">AAP Punjab announces new General Secretaries, Secretaries in Punjab unit</a></strong>
-      <p>The Aam Aadmi Party (AAP) on Thursday announced a set of organisational appointments for its Punjab unit, naming leaders to head key wings alongside general secretaries and secretaries. In a post on X, the Aam Aadmi Party Punjab said, “The Aam Aadmi Party announces the...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/no-cancer-but-advised-eight-chemotherapy-doses-14-year-old-gujarat-boys-family-seeks-justice-101798792527022.html">No cancer, but advised eight chemotherapy doses: 14-year-old Gujarat boy&#x27;s family seeks justice</a></strong>
+      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss">Cubans tell BBC in Havana they want want lives to improve but question whether US strikes will help</a></strong>
-      <p>Iliana Sarabia RamÃ­rez is among Cubans calling for a change of government Sitting on the quayside in the Port of Havana, fishing with homemade rods and lines, Miguel RamÃ­rez and his friend, Alexis Otero, are exhausted from what 2026 has brought to Cuba. It has...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&amp;at_campaign=rss">Lifelong smoking ban for under-18s starts in UK</a></strong>
+      <p>The ban aims to stop young people taking up smoking for the rest of their lives, but it doesn&#x27;t apply to sales of vapes A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece"><img src="https://th-i.thgim.com/public/incoming/oiw3kh/article71876136.ece/alternates/LANDSCAPE_1200/15-member-panelGT2GVQIMQ.3.jpg.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-vettri-thiruvizha-festival-a-diplomatic-move-to-defuse-bitterness-with-karnataka-durai-vaiko/article71879632.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/4aftnc/article71879689.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2012.33.13.jpeg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/karnataka/centres-drought-relief-a-drop-of-buttermilk-for-an-elephant-karnataka-congress-chief-bk-hariprasad/article71876003.ece">Centre’s drought relief a drop of buttermilk for an elephant: Karnataka Congress chief B.K. Hariprasad</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-vettri-thiruvizha-festival-a-diplomatic-move-to-defuse-bitterness-with-karnataka-durai-vaiko/article71879632.ece">Tamil Nadu’s Vettri Thiruvizha festival a diplomatic move to defuse bitterness with Karnataka: Durai Vaiko</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -515,11 +494,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/ex-sc-judge-sc-sharma-takes-charge-as-delimitation-panel-chief-in-presence-of-cec-amid-flak-from-congress/articleshow/137192791.cms"><img src="https://static.toiimg.com/photo/msid-137193081,imgsize-83938.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms"><img src="https://static.toiimg.com/photo/msid-137220401,imgsize-38788.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/ex-sc-judge-sc-sharma-takes-charge-as-delimitation-panel-chief-in-presence-of-cec-amid-flak-from-congress/articleshow/137192791.cms">Ex-SC judge SC Sharma takes charge as delimitation panel chief in presence of CEC amid flak from Congress</a></strong>
-      <p>Ex-SC judge SC Sharma takes charge as delimitation panel chief in presence of CEC amid flak from Congress</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms">&#x27;If SP wins in Uttar Pradesh&#x27;: Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare</a></strong>
+      <p>The SP chief took a swipe at the BJP-led state government&#x27;s financial assistance scheme for women, saying that it was giving Rs 10,000 &quot;out of fear.&quot;</p>
     </td>
   </tr>
 </table>
@@ -527,37 +506,48 @@ pie showData
 </details>
 
 <details>
-  <summary><strong>Sports</strong> (3 stories)</summary>
+  <summary><strong>Sports</strong> (4 stories)</summary>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/417700/417722.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427500/427538.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS">Sir Kane Williamson: Former NZ captain set to receive knighthood</a></strong>
-      <p>He becomes the second New Zealand cricketer to receive a knighthood, after Richard Hadlee</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS">Starc wants more Test cricket but might quit ODIs after 2027 World Cup</a></strong>
+      <p>&quot;If I get to the World Cup, I don&#x27;t expect to be playing white-ball cricket past it,&quot; Mitchell Starc says as he goes through the grind to make Australia&#x27;s XI for the final Test against New Zealand</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1568988.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427400/427491.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/394700/394783.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1568988.html?ex_cid=OTC-RSS">Nathan Smith&#x27;s landmark year capped with &#x27;quickest spell I&#x27;ve bowled in my life&#x27;</a></strong>
-      <p>The allrounder has finished 2026 as the leading Test wicket-taker in the world and, despite his workload, has shown no signs of slowing down</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS">Pakistan add Alex Ross to coaching staff</a></strong>
+      <p>Australian set to join as fielding coach in a consultant capacity</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569768.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/420800/420827.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569768.html?ex_cid=OTC-RSS">Allan Border Medal on fifth day of Sydney Test as CA make award voting changes</a></strong>
-      <p>From 2027, awards will move to calendar-year voting and be made public in real time</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS">India, Australia, SA, Great Britain, USA secure direct qualification for men&#x27;s 2028 LA Olympics</a></strong>
+      <p>The sixth and final place will be decided at the Olympic qualifiers in 2028</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426400/426426.jpg" width="180" alt="" /></a></td>
+    <td valign="top">
+      <sub>SPORTS · ESPNcricinfo</sub><br />
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS">England set to pick Liam Patterson-White for Cape Town decider</a></strong>
+      <p>Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery</p>
     </td>
   </tr>
 </table>
@@ -566,6 +556,6 @@ pie showData
 
 ## Edition Metadata
 
-- **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (4) · **The Hindu** (4) · **Times of India** (4)
-- **Archive:** [`archive/2026-12-31.md`](archive/2026-12-31.md)
+- **Sources:** **BBC News** (4) · **ESPNcricinfo** (4) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (4) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (4) · **The Hindu** (4) · **Times of India** (4)
+- **Archive:** [`archive/2027-01-01.md`](archive/2027-01-01.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
