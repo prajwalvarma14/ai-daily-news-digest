@@ -1,21 +1,21 @@
 # AI Daily News Digest
 
-**Edition:** January 01, 2027 · 03:25 PM IST &nbsp;|&nbsp; **Stories:** 44 &nbsp;|&nbsp; **Sources:** 11 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
+**Edition:** January 02, 2027 · 02:50 PM IST &nbsp;|&nbsp; **Stories:** 45 &nbsp;|&nbsp; **Sources:** 12 &nbsp;|&nbsp; **Model:** Groq `llama-3.3-70b-versatile`
 
 > [!NOTE]
 > **Executive Brief**
-> - **NDTV:** Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42
-> - **India.com:** 2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power
+> - **NDTV:** US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks
+> - **India.com:** Will a US attack on Iran cause havoc in India? From oil, LPG gas to fertilizer, here are five major threats
 > - **OneIndia:** PM Modi distributes 71,000 appointment letters to new recruits
 
 ## Coverage Breakdown
 
 ```mermaid
 pie showData
-    title Stories by Topic (01 Jan 2027)
-    "Business" : 12
+    title Stories by Topic (02 Jan 2027)
+    "Business" : 14
     "General" : 28
-    "Sports" : 4
+    "Sports" : 3
 ```
 
 ## Lead Stories
@@ -24,19 +24,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand">Jammu &amp; Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42</a></strong>
-      <p>Jammu &amp; Kashmir Avalanche Updates: Chief Minister Omar Abdullah&#x27;s Office, in a post on X, said he is &quot;closely monitoring&quot; the situation and that coordination teams are on the ground to facilitate rescue operations.</p>
+      <strong><a href="https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand">US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks</a></strong>
+      <p>Air raid sirens rang throughout the night in Israel and across the Gulf region as Iran retaliated, with one person killed in Dubai by the debris of an intercepted projectile, as the US-Israeli conflict with Iran continued to be felt well beyond their borders.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/"><img src="https://static.india.com/wp-content/uploads/2027/01/akhilesh-yadav-2.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/will-a-us-attack-on-iran-cause-havoc-in-india-from-oil-lpg-gas-to-fertilizer-here-are-five-major-threats-8558982/"><img src="https://static.india.com/wp-content/uploads/2026/08/7-59.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/">2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power</a></strong>
-      <p>2027 UP Polls: Samajwadi Party chief Akhilesh Yadav on Friday promised the people of Uttar Pradesh that if his party forms the government and he becomes the chief minister, he will make sure that his government provides Rs 40,000 in financial assistance to women, jobs...</p>
+      <strong><a href="https://www.india.com/news/india/will-a-us-attack-on-iran-cause-havoc-in-india-from-oil-lpg-gas-to-fertilizer-here-are-five-major-threats-8558982/">Will a US attack on Iran cause havoc in India? From oil, LPG gas to fertilizer, here are five major threats</a></strong>
+      <p>Iran-US war: The recent US and Israeli attacks in the Middle East have raised global concerns. The last war affected India. This time too, its impact could be felt from Indian kitchens to farms and petrol pumps. If the conflict with Iran continues for a...</p>
     </td>
   </tr>
 </table>
@@ -56,8 +56,8 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html">Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police</a></strong>
-      <p>A 36-year-old Kumaoni folk singer, his mother and sister-in-law were killed, while his one-year-old nephew and the car driver were injured after a dumper rammed into their vehicle near the Paheniya toll plaza in Uttarakhand’s Udham Singh Nagar district on Friday morning, police said. Police...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/sc-to-hear-surendra-gadling-s-plea-for-early-listing-of-bail-petition-in-2016-arson-case-on-jan-4-101798880946938.html">SC to hear Surendra Gadling&#x27;s plea for early listing of bail petition in 2016 arson case on Jan 4</a></strong>
+      <p>New Delhi, The Supreme Court is scheduled to hear on January 4 a plea by Surendra Pundalik Gadling seeking early listing of his bail plea in the 2016 Surjagarh iron ore mine arson case. A bench comprising Chief Justice Surya Kant and Justices Joymalya Bagchi...</p>
     </td>
   </tr>
 </table>
@@ -65,7 +65,7 @@ pie showData
 ## Browse by Category
 
 <details>
-  <summary><strong>Business</strong> (12 stories)</summary>
+  <summary><strong>Business</strong> (14 stories)</summary>
 
 <table>
   <tr>
@@ -80,10 +80,10 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-71586,resizemode-75,msid-137216461/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-378882,resizemode-75,msid-137236729/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms">Gurez avalanche: Army, IAF evacuate 84 people</a></strong>
+      <strong><a href="https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms">America drops &#x27;Mother of all bombs&#x27; on Iran</a></strong>
       <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
@@ -91,11 +91,22 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/iit-placements-2026-iit-placement-season-11798775319296.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/EU-AI--0_1777541371444_1777541381748_1798795767556_hWdz_c112588b-e45f-4080-b57c-4f11757f276b_iKCg.JPG" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/india/indian-railways-irctc-ordered-to-pay-35-000-to-passenger-over-poor-water-facilities-on-telangana-express-11798879826542.html"><img src="https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/Train_basin_AI_1798881317770_okgJ_1798881323181_O9vD_3d522d52-4c0c-4bba-96e5-b6bd4beec88d_WTns.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/india/iit-placements-2026-iit-placement-season-11798775319296.html">Mint Explainer: What’s changing in IIT placements as AI reshapes tech hiring?</a></strong>
-      <p>The Indian Institutes of Technology (IIT) placement season is an important barometer of India’s technology hiring market, offering an early look at which skills companies value and how much they are willing to pay for them. The first phase of the 2026-27 recruitment drive pointed...</p>
+      <strong><a href="https://www.livemint.com/news/india/indian-railways-irctc-ordered-to-pay-35-000-to-passenger-over-poor-water-facilities-on-telangana-express-11798879826542.html">Indian Railways, IRCTC ordered to pay  ₹35,000 to passenger over poor water facilities on Telangana Express</a></strong>
+      <p>A consumer commission in Hyderabad has ordered Indian Railways and IRCTC to compensate a passenger. The passenger faced inadequate water facilities during a nearly 24-hour journey aboard the Telangana Express. The District Consumer Disputes Redressal Commission-I passed the order on December 23, 2026. The commission...</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/companies/news/pc-jeweller-raises-468-crore-through-qip-plans-to-expand-business-127010200220_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/09/full/1794247283-9181.jpg" width="180" alt="" /></a></td>
+    <td valign="top">
+      <sub>BUSINESS · Business Standard</sub><br />
+      <strong><a href="https://www.business-standard.com/companies/news/pc-jeweller-raises-468-crore-through-qip-plans-to-expand-business-127010200220_1.html">PC Jeweller raises ₹468 crore through QIP, plans to expand business</a></strong>
+      <p>The company allotted over 367.3 million shares to five institutional investors at ₹12.74 apiece, following a ₹520 crore fundraise through the same route last month</p>
     </td>
   </tr>
 </table>
@@ -113,22 +124,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-155396,resizemode-75,msid-137220628/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-indian-airports-issue-passenger-advisories-as-middle-east-airspace-restrictions-disrupt-international-flights/articleshow/137242665.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-1312565,resizemode-75,msid-137242665/nri/latest-updates/us-iran-war-indian-airports-issue-passenger-advisories-as-middle-east-airspace-restrictions-disrupt-international-flights.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/new-updates/delhi-customer-buys-rs-132999-samsung-galaxy-s26-ultra-while-another-buyer-orders-rs-1-02-lakh-24-karat-gold-coin-and-instant-popcorn-in-same-order-report-reveals-indias-most-unusual-purchases-on-new-year/articleshow/137220628.cms">Man orders Rs 1.02l 24-karat gold coin on New Year</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-indian-airports-issue-passenger-advisories-as-middle-east-airspace-restrictions-disrupt-international-flights/articleshow/137242665.cms">Indian airports issue passenger advisories</a></strong>
+      <p>Listen to this article in summarized format (Join our ETNRI WhatsApp channel for all the latest updates) (Catch all the Business News , Breaking News , and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html"><img src="https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/news_3_1733464427658_1733464446564.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/iranus-war-air-india-to-etihad-full-list-of-airlines-affected-will-you-get-refund-how-to-to-file-claims-online-11798872476886.html"><img src="https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/Iran_1798872972900_C0Q4_1798872975746_AvRk_a2f212ec-49c3-4735-8737-63a72a39d9c0_95Lz.png" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/us-news/trump-signs-order-to-prohibit-money-transfers-to-somalia-11798791554056.html">Trump Signs Order to Prohibit Money Transfers to Somalia</a></strong>
-      <p>President Donald Trump on Wednesday signed an executive order prohibiting money transfers to Somalia, the latest step by the administration singling out migrants from that country. The order would apply to transfers to Somalia from or through the US or from a US person, wherever...</p>
+      <strong><a href="https://www.livemint.com/news/world/iranus-war-air-india-to-etihad-full-list-of-airlines-affected-will-you-get-refund-how-to-to-file-claims-online-11798872476886.html">Iran-US war: Air India to Etihad, full list of airlines affected – Will you get refund? How to to file claims online</a></strong>
+      <p>International flights faced disruptions on Saturday as the US and Israel launched fresh strikes against Iran. From Air India and IndiGo to Emirates and Etihad Airways, several airlines said their flights were either diverted, delayed or cancelled. Flight operations were disrupted due to airspace restrictions...</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/india-news/gurez-avalanche-army-steps-up-search-for-10-missing-plans-mass-evacuation-127010200218_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2027-01/02/9343/full/1798870576-0143.jpg" width="180" alt="" /></a></td>
+    <td valign="top">
+      <sub>BUSINESS · Business Standard</sub><br />
+      <strong><a href="https://www.business-standard.com/india-news/gurez-avalanche-army-steps-up-search-for-10-missing-plans-mass-evacuation-127010200218_1.html">Gurez avalanche: Army steps up search for 10 missing, plans mass evacuation</a></strong>
+      <p>Army deploys NDRF team to Gund Gul Sheikh and plans to airlift bulldozer for burial ground; evacuation of 2,164 civilians to Bandipora prioritised ahead of fresh snowfall</p>
     </td>
   </tr>
 </table>
@@ -146,22 +168,33 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-82076,resizemode-75,msid-137213522/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran/articleshow/137239281.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-30950,resizemode-75,msid-137239281/news/international/world-news/us-iran-war-a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/news/economy/policy/fast-ds-leaves-several-questions-unanswered-tax-experts-seek-clarity/articleshow/137213522.cms">India&#x27;s tax office is swamped with a new question</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran/articleshow/137239281.cms">US hits Iran with 21,000-pound destructive munition</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the US News , UK News , Canada News , International Breaking News Events, and Latest News Updates on The Economic Times.) Download The Economic...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/Punjab-s-cumulative-gross-GST-revenue-registered-a_1798790556782_9bcy_1798790556928_E7EX_470c9fa7-ca3b-4d7f-a628-a276163a40b5_NX5Q.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.livemint.com/news/world/usiran-crisis-india-issues-advisories-for-citizens-in-israel-uae-qatar-and-oman-check-emergency-helplines-11798871481042.html"><img src="https://www.livemint.com/lm-img/img/2027/01/02/1600x900/logo/TOPSHOT-ISRAEL-IRAN-US-WAR-9_1798872001907_eBqK_1798872017411_y3Wu_2634f8a9-4e3a-449c-a304-ba55568191b0_A6O8.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html">GST collections rise 15.8% in April-December, December mop-up jumps 24%</a></strong>
-      <p>India&#x27;s gross goods and services tax (GST) collections reached ₹ 19.10 trillion during April-December 2026, up 15.8% from ₹ 16.50 trillion in the corresponding period of 2025. This puts the current fiscal year on course to surpass the record full-year collection of ₹ 22.27 trillion...</p>
+      <strong><a href="https://www.livemint.com/news/world/usiran-crisis-india-issues-advisories-for-citizens-in-israel-uae-qatar-and-oman-check-emergency-helplines-11798871481042.html">US-Iran crisis: India issues advisories for citizens in Israel, UAE, Qatar and Oman; check emergency helplines</a></strong>
+      <p>India has issued safety advisories for its citizens across several West Asian countries amid escalating tensions between Iran and the United States. Indian diplomatic missions have urged citizens to remain vigilant and follow local safety instructions. The advisories come amid renewed US and Israeli strikes...</p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="190" valign="top"><a href="https://www.business-standard.com/external-affairs-defence-security/news/india-issues-advisory-for-nationals-in-iran-israel-amid-us-israel-strikes-127010200172_1.html"><img src="https://bsmedia.business-standard.com/_media/bs/img/hp/home-page/2027-01/02/9343/full/1719120079-6206.jpg" width="180" alt="" /></a></td>
+    <td valign="top">
+      <sub>BUSINESS · Business Standard</sub><br />
+      <strong><a href="https://www.business-standard.com/external-affairs-defence-security/news/india-issues-advisory-for-nationals-in-iran-israel-amid-us-israel-strikes-127010200172_1.html">Iran-Israel conflict: Indian embassies issue fresh advisories for nationals</a></strong>
+      <p>Indian nationals in Israel have been advised to exercise utmost caution, stay near shelters and not travel to Ben Gurion Airport in view of new US-Israel strikes on Iran, the embassy said on Saturday. The Indian Embassy in Tel Aviv also advised ...</p>
     </td>
   </tr>
 </table>
@@ -171,29 +204,18 @@ pie showData
     <td valign="top">
       <sub>BUSINESS · Moneycontrol</sub><br />
       <strong><a href="https://www.moneycontrol.com/news/recommendations/buy-bajaj-finance-targetrs-9000-emkay-global-financial_17531631.html">Buy Bajaj Finance; target of Rs 9000: Emkay Global Financial</a></strong>
-      <p>Invest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks &amp; ETFs. Start from just ₹1. Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields Bank Nifty crashes 1.3% to trade near 62,000; Yes Bank, PSBs lead losses:...</p>
+      <p>Invest in Apple, Nvidia, Microsoft, Tesla and 9,000+ U.S. stocks &amp; ETFs. Start from just ₹1. Markets end almost flat in final week of 2026; rupee extends losing streak Sensex, Nifty log steepest weekly losses in two months amid FII selling, rising US bond yields...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-46310,resizemode-75,msid-137217109/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://economictimes.indiatimes.com/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/articleshow/137243054.cms"><img src="https://img.etimg.com/thumb/width-1200,height-900,imgsize-159866,resizemode-75,msid-137243054/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>BUSINESS · The Economic Times</sub><br />
-      <strong><a href="https://economictimes.indiatimes.com/industry/banking/finance/banking/upi-transactions-hit-record-high-of-rs-32-4-lakh-cr-in-dec/articleshow/137217109.cms">Deals &amp;amp; bills drive Rs 32.4 lakh cr e-trade in Dec</a></strong>
-      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the Business News , Breaking News and Latest News Updates on The Economic Times .) Subscribe to The Economic Times Prime and read the ET...</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="190" valign="top"><a href="https://www.livemint.com/news/mint-explainer-why-treds-platforms-are-bringing-in-a-second-layer-of-financiers-11798780395727.html"><img src="https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/TReDS_1795500862678_2JGz_1795500897586_WY7m_732bfe_1798784186883_nrDT_1798784187039_mCU7_ef460407-a3ac-45de-9901-76c0f97d10dd_BuBs.png" width="180" alt="" /></a></td>
-    <td valign="top">
-      <sub>BUSINESS · Livemint</sub><br />
-      <strong><a href="https://www.livemint.com/news/mint-explainer-why-treds-platforms-are-bringing-in-a-second-layer-of-financiers-11798780395727.html">Mint explainer: why TReDS platforms are bringing in a second layer of financiers</a></strong>
-      <p>Two of India&#x27;s four RBI-registered Trade Receivables Discounting System (TReDS) platforms have begun using securitization to bring in a second layer of financiers for MSME invoices, following an announcement in the FY27 Union budget. TReDS platforms help micro, small and medium enterprises (MSMEs) get paid...</p>
+      <strong><a href="https://economictimes.indiatimes.com/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/articleshow/137243054.cms">Iran war: US suspends Hormuz transit support</a></strong>
+      <p>Listen to this article in summarized format (You can now subscribe to our Economic Times WhatsApp channel ) (Catch all the US News , UK News , Canada News , International Breaking News Events, and Latest News Updates on The Economic Times.) Download The Economic...</p>
     </td>
   </tr>
 </table>
@@ -207,19 +229,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand">Jammu &amp; Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 42</a></strong>
-      <p>Jammu &amp; Kashmir Avalanche Updates: Chief Minister Omar Abdullah&#x27;s Office, in a post on X, said he is &quot;closely monitoring&quot; the situation and that coordination teams are on the ground to facilitate rescue operations.</p>
+      <strong><a href="https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand">US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks</a></strong>
+      <p>Air raid sirens rang throughout the night in Israel and across the Gulf region as Iran retaliated, with one person killed in Dubai by the debris of an intercepted projectile, as the US-Israeli conflict with Iran continued to be felt well beyond their borders.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/"><img src="https://static.india.com/wp-content/uploads/2027/01/akhilesh-yadav-2.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/will-a-us-attack-on-iran-cause-havoc-in-india-from-oil-lpg-gas-to-fertilizer-here-are-five-major-threats-8558982/"><img src="https://static.india.com/wp-content/uploads/2026/08/7-59.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/2027-up-polls-akhilesh-yadav-promises-rs-40000-for-women-free-healthcare-jobs-if-voted-to-power-8558743/">2027 UP polls: Akhilesh Yadav promises Rs 40,000 for women, free healthcare, jobs if voted to power</a></strong>
-      <p>2027 UP Polls: Samajwadi Party chief Akhilesh Yadav on Friday promised the people of Uttar Pradesh that if his party forms the government and he becomes the chief minister, he will make sure that his government provides Rs 40,000 in financial assistance to women, jobs...</p>
+      <strong><a href="https://www.india.com/news/india/will-a-us-attack-on-iran-cause-havoc-in-india-from-oil-lpg-gas-to-fertilizer-here-are-five-major-threats-8558982/">Will a US attack on Iran cause havoc in India? From oil, LPG gas to fertilizer, here are five major threats</a></strong>
+      <p>Iran-US war: The recent US and Israeli attacks in the Middle East have raised global concerns. The last war affected India. This time too, its impact could be felt from Indian kitchens to farms and petrol pumps. If the conflict with Iran continues for a...</p>
     </td>
   </tr>
 </table>
@@ -239,29 +261,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/kumaoni-folk-singer-mother-and-sister-in-law-killed-as-dumper-rams-car-in-uttarakhand-101798795472217.html">Kumaoni folk singer, mother and sister-in-law killed as dumper rams car in Uttarakhand: Police</a></strong>
-      <p>A 36-year-old Kumaoni folk singer, his mother and sister-in-law were killed, while his one-year-old nephew and the car driver were injured after a dumper rammed into their vehicle near the Paheniya toll plaza in Uttarakhand’s Udham Singh Nagar district on Friday morning, police said. Police...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/sc-to-hear-surendra-gadling-s-plea-for-early-listing-of-bail-petition-in-2016-arson-case-on-jan-4-101798880946938.html">SC to hear Surendra Gadling&#x27;s plea for early listing of bail petition in 2016 arson case on Jan 4</a></strong>
+      <p>New Delhi, The Supreme Court is scheduled to hear on January 4 a plea by Surendra Pundalik Gadling seeking early listing of his bail plea in the 2016 Surjagarh iron ore mine arson case. A bench comprising Chief Justice Surya Kant and Justices Joymalya Bagchi...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14d4/live/be93ab60-05a8-11f2-8af9-4b6c6cc2187e.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&amp;at_campaign=rss">Watch: Fireworks, drones and bell tolling at new year celebrations across the world</a></strong>
-      <p>New Year celebrations across large parts of Asia, the Middle East, Africa and Europe were marked by enormous displays of fireworks and drones in the night skies. In Kyoto, Japan, monks rang a bell in a temple to welcome 2027. Meanwhile, in Thailand&#x27;s Chiang Mai...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&amp;at_campaign=rss">Analysis: Trump reignites Iran war and readies for fight with Congress</a></strong>
+      <p>In the aftermath of November&#x27;s bruising midterm elections, it appeared that President Donald Trump had backed away from the prospect of launching a renewed military campaign against Iran. American voters had given his Republican Party a sweeping rebuke, and polls indicated that the economic costs...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece"><img src="https://th-i.thgim.com/public/incoming/kln1mb/article71879739.ece/alternates/LANDSCAPE_1200/iStock-2252308970.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/palaniswami-to-address-aiadmk-functionaries-at-perundurai-meeting-on-jan-2/article71883005.ece"><img src="https://th-i.thgim.com/public/incoming/miumah/article71883071.ece/alternates/LANDSCAPE_1200/EPS1.JPG" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-announces-pongal-bonus-for-employees-teachers-and-pensioners/article71879656.ece">Tamil Nadu government announces Pongal bonus for employees, teachers, and pensioners</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/palaniswami-to-address-aiadmk-functionaries-at-perundurai-meeting-on-jan-2/article71883005.ece">Palaniswami to address AIADMK functionaries at Perundurai meeting on Jan. 2</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -269,11 +291,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/tgt-pgt-exam-row-yogi-steps-in-after-week-long-protests-orders-expert-panel/articleshow/137220712.cms"><img src="https://static.toiimg.com/photo/msid-137221149,imgsize-310458.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/shia-community-stages-protest-in-jammu-against-us-strikes-on-iran/articleshow/137243895.cms"><img src="https://static.toiimg.com/photo/msid-137243905,imgsize-109072.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/tgt-pgt-exam-row-yogi-steps-in-after-week-long-protests-orders-expert-panel/articleshow/137220712.cms">TGT-PGT exam row: Yogi steps in after week-long protests, orders expert panel</a></strong>
-      <p>TGT-PGT exam row: Yogi steps in after week-long protests, orders expert panel</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/shia-community-stages-protest-in-jammu-against-us-strikes-on-iran/articleshow/137243895.cms">Shia community stages protest in Jammu against US strikes on Iran</a></strong>
+      <p>Shia community stages protest in Jammu against US strikes on Iran</p>
     </td>
   </tr>
 </table>
@@ -282,19 +304,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand">AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India&#x27;s Future</a></strong>
-      <p>Identifying energy, infrastructure and intelligence as the new currency of national power, Gautam Adani highlighted India&#x27;s opportunity to emerge as a global force in industries that will shape the coming decades.</p>
+      <strong><a href="https://www.ndtv.com/world-news/us-iran-war-iran-tracking-president-donald-trumps-daily-movements-to-target-him-claims-us-spy-chiefs-12541517#publisher=newsstand">Iran Tracking Trump&#x27;s Daily Movements To Target Him, Claims US Spy Chiefs</a></strong>
+      <p>The statement came hours after the US and Israel launched a renewed military offensive against Iran and the White House made public intelligence assessments concerning Tehran&#x27;s alleged overseas operations and weapons programmes.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/telangana-human-egg-racket-case-lookout-notice-issued-against-ktrs-wife-kalvakuntla-shailima-8558723/"><img src="https://static.india.com/wp-content/uploads/2027/01/ktr.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/gurez-dras-avalanches-rescue-teams-search-for-10-missing-evacuate-over-2300-civilians-amid-weather-alert-8558954/"><img src="https://static.india.com/wp-content/uploads/2027/01/avalanche-1.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/telangana-human-egg-racket-case-lookout-notice-issued-against-ktrs-wife-kalvakuntla-shailima-8558723/">Telangana Human Egg Racket Case: Lookout notice issued against KTR’s wife Kalvakuntla Shailima</a></strong>
-      <p>Telangana Human Egg Racket Case: In the latest development in the Telangana IVF racket case, the state police have issued a lookout notice against Kalvakuntla Shailima, wife of Bharat Rashtra Samithi (BRS) working president KT Rama Rao (KTR). The lookout notice has been issued against...</p>
+      <strong><a href="https://www.india.com/news/india/gurez-dras-avalanches-rescue-teams-search-for-10-missing-evacuate-over-2300-civilians-amid-weather-alert-8558954/">Gurez, Dras Avalanches: Rescue teams search for 10 missing, evacuate over 2,300 civilians amid weather alert</a></strong>
+      <p>Gurez, Dras Avalanches: Avalanches have created havoc in parts of Ladakh and Kashmir after several people lost their lives in the natural calamity. As many as 183 people stranded in parts of Minamarg and Dras were safely evacuated by the rescue teams on Friday. Joint...</p>
     </td>
   </tr>
 </table>
@@ -314,29 +336,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/centre-brings-iron-and-steel-sector-under-carbon-credit-trading-scheme-101798794203171.html">Centre brings iron and steel sector under carbon credit trading scheme</a></strong>
-      <p>Jasjeev Gandhiok is an Assistant Editor with Hindustan Times, where he covers environment, climate change, the clean energy transition and wildlife at the National Bureau. Gandhiok has over a decade of experience in journalism and is based in Delhi. He has reported extensively on Delhi...</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/delhi-boutique-worker-21-found-murdered-with-throat-slit-in-dwarka-police-101798879202178.html">Delhi boutique worker, 21, found murdered with throat slit in Dwarka: Police</a></strong>
+      <p>A 21-year-old woman working at a boutique was found murdered with her throat slit near a temple in southwest Delhi&#x27;s Dwarka on Saturday morning, police said. The victim, identified as Vandana, had left her home around 10.30 pm on Friday, telling her family that she...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&amp;at_campaign=rss">Energy bills rise for millions as higher prices kick in</a></strong>
-      <p>Higher energy bills have kicked in for millions of households with charities warning that many will struggle to pay - despite extra government support. Regulator Ofgem&#x27;s new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss">What we know about US and Israel&#x27;s latest strikes on Iran</a></strong>
+      <p>A fireball erupts into the sky following an explosion in Tehran The US and Israel have launched a series of strikes on Iran, reigniting the war that began last February, with Tehran responding by attacking countries across the Middle East. Explosions were heard in capital...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/72upn4/article68553501.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-08-22%20at%2012.09.19.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"><img src="https://th-i.thgim.com/public/news/national/252qvv/article71882681.ece/alternates/LANDSCAPE_1200/iStock-157588454.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mla-sexual-harassment-charges-by-woman-ias-officer-compilation/article71761071.ece">Kallakurichi sexual harassment case involving TVK MLA: complete coverage</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece">Indian airlines cancel 194 flights to Gulf region and beyond</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -344,11 +366,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms"><img src="https://static.toiimg.com/photo/msid-137221051,imgsize-51622.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/no-personal-grievance-ex-union-minister-karan-singh-resigns-from-congress/articleshow/137243662.cms"><img src="https://static.toiimg.com/photo/msid-137243691,imgsize-70344.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/india-urges-pakistan-to-release-196-civilian-prisoners-fishermen-who-completed-sentences/articleshow/137221021.cms">India urges Pakistan to release 196 civilian prisoners, fishermen who completed sentences</a></strong>
-      <p>India urges Pakistan to release 196 civilian prisoners, fishermen who completed sentences</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/no-personal-grievance-ex-union-minister-karan-singh-resigns-from-congress/articleshow/137243662.cms">&#x27;No personal grievance&#x27;: Ex-Union minister Karan Singh resigns from Congress</a></strong>
+      <p>&#x27;No personal grievance&#x27;: Ex-Union minister Karan Singh resigns from Congress</p>
     </td>
   </tr>
 </table>
@@ -357,19 +379,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/world-news/uk-enters-new-year-with-law-barring-cigarettes-to-anyone-born-after-2008-12538051#publisher=newsstand">UK Enters New Year With Law Barring Cigarettes To Anyone Born After 2008</a></strong>
-      <p>In 2025, the UK had around 4.9 million adult smokers, nearly 10 percent of the population, according to the Office for National Statistics (ONS).</p>
+      <strong><a href="https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076#publisher=newsstand">Jammu &amp; Kashmir Avalanche Updates: J&amp;K Lt Governor Orders 24x7 Rescue Coordination Centre After Gurez Avalanches</a></strong>
+      <p>Jammu &amp; Kashmir Avalanche Updates: The Army said the Indian Air Force&#x27;s Chinook helicopter is being employed to induct NDRF team from Sonarwain to Gund Gul Sheikh village to reinforce search and rescue efforts</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/pahalgam-terror-attack-court-begins-trial-against-hafiz-saeed-other-pakistan-based-handlers-8558717/"><img src="https://static.india.com/wp-content/uploads/2027/01/pahalgam.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/safety-of-indians-highest-priority-pm-modis-message-amid-escalating-west-asia-conflict-calls-for-diplomacy-us-israel-iran-conflict-war-8558951/"><img src="https://static.india.com/wp-content/uploads/2026/12/modi-5.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/pahalgam-terror-attack-court-begins-trial-against-hafiz-saeed-other-pakistan-based-handlers-8558717/">Pahalgam Terror Attack: Court begins trial against Hafiz Saeed, other Pakistan-based handlers</a></strong>
-      <p>Pahalgam Terror Attack: In the latest development in the Pahalgam terror attack case, a trial in absentia has started against Lashkar-e-Taiba (LeT) chief Hafiz Saeed and other Pakistan-based perpetrators and handlers, the National Investigation Agency (NIA) has said. At least 26 people were killed in...</p>
+      <strong><a href="https://www.india.com/news/india/safety-of-indians-highest-priority-pm-modis-message-amid-escalating-west-asia-conflict-calls-for-diplomacy-us-israel-iran-conflict-war-8558951/">PM Modi’s 3-point message as US-Israel-Iran conflict intensifies: Restraint, dialogue, safety</a></strong>
+      <p>Prime Minister Narendra Modi on Saturday expressed serious concern over the renewed fighting in West Asia after the United States and Israel launched fresh attacks on Iran. He warned that the latest developments could threaten peace across the region and affect global energy supplies and...</p>
     </td>
   </tr>
 </table>
@@ -389,29 +411,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/indias-new-generation-believes-in-real-over-reel-bjp-president-nitin-nabin-extends-new-years-greetings-101798787764931.html">&#x27;India&#x27;s new generation believes in real over reel&#x27;: BJP president Nitin Nabin extends New Year&#x27;s greetings</a></strong>
-      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html">Dubai attack news LIVE: Indian killed in UAE city amid fresh US-Israel strikes on Iran; PM Modi to chair security meet</a></strong>
+      <p>Dubai attack news LIVE: The conflict in West Asia has taken a fresh turn after the United States and Israel launched renewed strikes on Iran, triggering retaliatory attacks across the region and raising concerns about the safety of Indians living and working in the Gulf....</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9420/live/44911d40-05bf-11f2-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss">Storm Eric brings New Year&#x27;s Day snow and wind warnings for parts of UK</a></strong>
-      <p>A picture of a snowy street in Ebbw Vale in south Wales Cold and potentially disruptive weather across parts of the UK has marked the start of 2027, with snow, ice and severe gales threatening New Year&#x27;s Day travel plans. The Met Office has issued...</p>
+      <strong><a href="https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss">Burnham urged alternative to Iran strikes in Trump call, No 10 says</a></strong>
+      <p>Prime Minister Andy Burnham &quot;pressed for all alternatives to military action&quot; in the Middle East to be considered in a phone call with Donald Trump on Friday evening, Downing Street says. The US and Israel struck Iran with missiles, bombs and drones on Friday night,...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-mla-woman-ias-officer-sexual-harassment-case-timeline-of-key-developments/article71746164.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/72upn4/article68553501.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202024-08-22%20at%2012.09.19.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece"><img src="https://th-i.thgim.com/public/news/national/kerala/bm663n/article71883049.ece/alternates/LANDSCAPE_1200/cm.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-mla-woman-ias-officer-sexual-harassment-case-timeline-of-key-developments/article71746164.ece">Kallakurichi harassment case against MLA by woman IAS officer in Tamil Nadu: a timeline</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece">Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -419,11 +441,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms"><img src="https://static.toiimg.com/photo/msid-137220784,imgsize-127060.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/kejriwals-corruption-ended-in-delhi-now-he-has-gone-to-punjab-amit-shah-targets-aap-chief/articleshow/137242572.cms"><img src="https://static.toiimg.com/photo/msid-137243111,imgsize-75880.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/beloved-brother-and-relative-family-appeals-to-eam-s-jaishankar-after-hyderabad-man-dies-in-australia/articleshow/137220593.cms">‘Beloved brother and relative’: Family appeals to EAM S Jaishankar after Hyderabad man dies in Australia</a></strong>
-      <p>Hyderabad native Zakeer Hussain drowned during a family picnic at Melbourne&#x27;s Carrum Beach in Australia. His brother asked Jaishankar to expedite visas for relatives to attend funeral rites in Melbourne. Police said CPR failed, the death was not suspicious, and a coroner&#x27;s report would follow....</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/kejriwals-corruption-ended-in-delhi-now-he-has-gone-to-punjab-amit-shah-targets-aap-chief/articleshow/137242572.cms">&#x27;Kejriwal&#x27;s corruption ended in Delhi, now he has gone to Punjab&#x27;: Amit Shah targets AAP chief</a></strong>
+      <p>&#x27;Kejriwal&#x27;s corruption ended in Delhi, now he has gone to Punjab&#x27;: Amit Shah targets AAP chief</p>
     </td>
   </tr>
 </table>
@@ -432,19 +454,19 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · NDTV</sub><br />
-      <strong><a href="https://www.ndtv.com/business-news/internet-will-never-be-the-same-again-ashwini-vaishnaws-ai-warning-12537975#publisher=newsstand">Internet Will Never Be The Same Again: Ashwini Vaishnaw&#x27;s AI Warning</a></strong>
-      <p>Vaishnaw said the threat extended beyond conventional cyberattacks, with increasingly powerful AI models potentially capable of identifying weaknesses in security mechanisms developed over decades.</p>
+      <strong><a href="https://www.ndtv.com/business-news/used-claude-anthropic-admits-your-chat-titles-may-have-been-shared-12541469#publisher=newsstand">Used Claude? Anthropic Admits Your Chat Titles May Have Been Shared</a></strong>
+      <p>Anthropic disclosed that it shared the titles of conversations, projects and artefacts created using Claude with Sift.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.india.com/news/india/new-year-horror-couples-car-rams-ambulance-carrying-accident-victim-in-gurugram-four-injured-8558704/"><img src="https://static.india.com/wp-content/uploads/2027/01/accident.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.india.com/news/india/us-iran-war-indian-airlines-including-air-india-and-indigo-cancel-commercial-flights-to-middle-east-as-conflict-resumes-8558931/"><img src="https://static.india.com/wp-content/uploads/2027/01/dubai-1.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · India.com</sub><br />
-      <strong><a href="https://www.india.com/news/india/new-year-horror-couples-car-rams-ambulance-carrying-accident-victim-in-gurugram-four-injured-8558704/">New Year Horror: Couple’s car rams ambulance carrying accident victim in Gurugram, four injured</a></strong>
-      <p>New Year Horror: A speeding car rammed an ambulance in Gurugram early Friday while it was rushing road accident victims to a hospital. At least four people, including a road accident victim, were injured in the road accident, which took place at Sohna Chowk in...</p>
+      <strong><a href="https://www.india.com/news/india/us-iran-war-indian-airlines-including-air-india-and-indigo-cancel-commercial-flights-to-middle-east-as-conflict-resumes-8558931/">US-Iran War: Indian airlines, Including Air India and IndiGo, cancel commercial flights to Middle East as conflict resumes</a></strong>
+      <p>US-Iran War: Air traffic from India to Middle Eastern countries was hit on Saturday after the United States and Israel carried out fresh airstrikes in several parts of Iran, including Tehran. This military action has also drawn retaliatory barrages from Iran. The development has resulted...</p>
     </td>
   </tr>
 </table>
@@ -464,29 +486,29 @@ pie showData
   <tr>
     <td valign="top">
       <sub>GENERAL · Hindustan Times</sub><br />
-      <strong><a href="https://www.hindustantimes.com/india-news/no-cancer-but-advised-eight-chemotherapy-doses-14-year-old-gujarat-boys-family-seeks-justice-101798792527022.html">No cancer, but advised eight chemotherapy doses: 14-year-old Gujarat boy&#x27;s family seeks justice</a></strong>
-      <p>Aveek Banerjee is a Senior Content Producer at the Hindustan Times, based in Greater Noida West. With more than five years of experience in digital journalism, Aveek has worked extensively in covering national politics and international affairs, including elections, high-profile diplomatic engagements and geopolitical conflicts....</p>
+      <strong><a href="https://www.hindustantimes.com/india-news/6000-pentazocine-injections-3-000-alprazolam-tablets-seized-in-gurugram-man-held-101798876322001.html">6,000 pentazocine injections, 3,000 alprazolam tablets seized in Gurugram; man held</a></strong>
+      <p>Sampurna Panigrahi is a Correspondent at the Gurugram Bureau of Hindustan Times, where she covers crime, health, civic issues, traffic, and pollution. With over three years of experience in the field, Sampurna&#x27;s journalism is driven by passion. She joined the Gurugram team in March 2026...</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&amp;at_campaign=rss"><img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f71/live/3c26c2f0-0645-11f2-b1a7-45fae369868f.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · BBC News</sub><br />
-      <strong><a href="https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&amp;at_campaign=rss">Lifelong smoking ban for under-18s starts in UK</a></strong>
-      <p>The ban aims to stop young people taking up smoking for the rest of their lives, but it doesn&#x27;t apply to sales of vapes A new law banning the sale of cigarettes and tobacco to anyone born on or after 1 January 2009 has come...</p>
+      <strong><a href="https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&amp;at_campaign=rss">We&#x27;re hearing sirens and seeing flares:  BBC reporter in Jerusalem</a></strong>
+      <p>Iran has vowed a response to US-Israel strikes and air raid sirens have been heard across Israel.</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-vettri-thiruvizha-festival-a-diplomatic-move-to-defuse-bitterness-with-karnataka-durai-vaiko/article71879632.ece"><img src="https://th-i.thgim.com/public/news/national/tamil-nadu/4aftnc/article71879689.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202027-01-01%20at%2012.33.13.jpeg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.thehindu.com/news/national/jammu-and-kashmir/jk-relief-from-cold-conditions-as-night-temperatures-improves-across-kashmir/article71883028.ece"><img src="https://th-i.thgim.com/public/incoming/ne8kp/article71883038.ece/alternates/LANDSCAPE_1200/PTI01_02_2027_000055B.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · The Hindu</sub><br />
-      <strong><a href="https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-vettri-thiruvizha-festival-a-diplomatic-move-to-defuse-bitterness-with-karnataka-durai-vaiko/article71879632.ece">Tamil Nadu’s Vettri Thiruvizha festival a diplomatic move to defuse bitterness with Karnataka: Durai Vaiko</a></strong>
+      <strong><a href="https://www.thehindu.com/news/national/jammu-and-kashmir/jk-relief-from-cold-conditions-as-night-temperatures-improves-across-kashmir/article71883028.ece">J&amp;K: Relief from cold conditions as night temperatures improves across Kashmir</a></strong>
       <p>Subscribed with another email? Logout and Login with that one. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the...</p>
     </td>
   </tr>
@@ -494,11 +516,11 @@ pie showData
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms"><img src="https://static.toiimg.com/photo/msid-137220401,imgsize-38788.cms" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://timesofindia.indiatimes.com/india/we-do-not-want-to-become-third-front-rohit-pawar-rules-out-forming-new-party/articleshow/137242902.cms"><img src="https://static.toiimg.com/photo/msid-137242910,imgsize-160382.cms" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>GENERAL · Times of India</sub><br />
-      <strong><a href="https://timesofindia.indiatimes.com/india/if-sp-wins-in-uttar-pradesh-akhilesh-yadav-promises-rs-40000-for-women-jobs-and-free-healthcare/articleshow/137219923.cms">&#x27;If SP wins in Uttar Pradesh&#x27;: Akhilesh Yadav promises Rs 40,000 for women, jobs and free healthcare</a></strong>
-      <p>The SP chief took a swipe at the BJP-led state government&#x27;s financial assistance scheme for women, saying that it was giving Rs 10,000 &quot;out of fear.&quot;</p>
+      <strong><a href="https://timesofindia.indiatimes.com/india/we-do-not-want-to-become-third-front-rohit-pawar-rules-out-forming-new-party/articleshow/137242902.cms">&#x27;We do not want to become third front&#x27;: Rohit Pawar rules out forming new party</a></strong>
+      <p>&#x27;We do not want to become third front&#x27;: Rohit Pawar rules out forming new party</p>
     </td>
   </tr>
 </table>
@@ -506,48 +528,37 @@ pie showData
 </details>
 
 <details>
-  <summary><strong>Sports</strong> (4 stories)</summary>
+  <summary><strong>Sports</strong> (3 stories)</summary>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427500/427538.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426500/426548.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS">Starc wants more Test cricket but might quit ODIs after 2027 World Cup</a></strong>
-      <p>&quot;If I get to the World Cup, I don&#x27;t expect to be playing white-ball cricket past it,&quot; Mitchell Starc says as he goes through the grind to make Australia&#x27;s XI for the final Test against New Zealand</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1570064.html?ex_cid=OTC-RSS">Rohit&#x27;s 300th ODI to kick off Zimbabwe&#x27;s historic tour of India</a></strong>
+      <p>Belgium-born Antum Naqvi is in line to make his ODI debut for Zimbabwe</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/394700/394783.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427100/427186.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS">Pakistan add Alex Ross to coaching staff</a></strong>
-      <p>Australian set to join as fielding coach in a consultant capacity</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS">Head has no ambition to be Australia&#x27;s next Test captain</a></strong>
+      <p>&quot;I want to achieve everything I possibly can in cricket, but also it&#x27;s important to have a balance within that&quot;</p>
     </td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg" width="180" alt="" /></a></td>
+    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1570052.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/427500/427553.jpg" width="180" alt="" /></a></td>
     <td valign="top">
       <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS">India, Australia, SA, Great Britain, USA secure direct qualification for men&#x27;s 2028 LA Olympics</a></strong>
-      <p>The sixth and final place will be decided at the Olympic qualifiers in 2028</p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="190" valign="top"><a href="https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS"><img src="http://p.imgci.com/db/PICTURES/CMS/426400/426426.jpg" width="180" alt="" /></a></td>
-    <td valign="top">
-      <sub>SPORTS · ESPNcricinfo</sub><br />
-      <strong><a href="https://www.cricinfo.com/ci/content/story/1569832.html?ex_cid=OTC-RSS">England set to pick Liam Patterson-White for Cape Town decider</a></strong>
-      <p>Spinner expected to make debut in third Test; Tribe reveals sight loss worry before surgery</p>
+      <strong><a href="https://www.cricinfo.com/ci/content/story/1570052.html?ex_cid=OTC-RSS">Chaudhary injury adds to Hobart Hurricanes&#x27; woes</a></strong>
+      <p>Brisbane Heat comfortably chased their target with Hugh Weibgen playing the major hand</p>
     </td>
   </tr>
 </table>
@@ -556,6 +567,6 @@ pie showData
 
 ## Edition Metadata
 
-- **Sources:** **BBC News** (4) · **ESPNcricinfo** (4) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (4) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (4) · **The Hindu** (4) · **Times of India** (4)
-- **Archive:** [`archive/2027-01-01.md`](archive/2027-01-01.md)
+- **Sources:** **BBC News** (4) · **Business Standard** (3) · **ESPNcricinfo** (3) · **Hindustan Times** (4) · **India.com** (4) · **Livemint** (3) · **Moneycontrol** (4) · **NDTV** (4) · **OneIndia** (4) · **The Economic Times** (4) · **The Hindu** (4) · **Times of India** (4)
+- **Archive:** [`archive/2027-01-02.md`](archive/2027-01-02.md)
 - **Schedule:** Automated daily at **7:30 AM IST** via GitHub Actions.
